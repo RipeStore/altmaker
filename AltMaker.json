@@ -9,9 +9,9 @@
   "patreonURL": "https://ripestore.github.io/",
   "tintColor": "#6156e2",
   "featuredApps": [
-    "io.narl.protonstream",
-    "com.brewlog.app",
-    "moe.itoapp.ito"
+    "io.github.saschb2b.cyberworldendless",
+    "com.mxfia19.TwitchUnblock.test",
+    "com.leccheck.app"
   ],
   "apps": [
     {
@@ -1701,10 +1701,10 @@
       "versions": [
         {
           "version": "1.1.0",
-          "date": "2026-11-29T01:16:24Z",
-          "localizedDescription": "Built from bdb98b7 on main. Windows: HandTracker--portable.exe (no install). Mac: HandTracker--mac-arm64.dmg (Apple silicon) or HandTracker--mac-x64.dmg (Intel); the first time, open it from System Settings → Privacy \u0026 Security → Open Anyway. Linux: hand-tracker_amd64.deb (sudo apt install ./hand-trackeramd64.deb). Raspberry Pi 4/5 and other 64-bit ARM Linux: hand-trackerarm64.deb. Android: HandTracker-.apk. iPhone and iPad: HandTracker--ios-unsigned.ipa, installed with Sideloadly or AltStore and your Apple ID (re-install every 7 days with a free Apple ID). Chrome (the hand mouse for web pages): HandTracker--chrome-extension.zip, unzipped and loaded in chrome://extensions with Developer mode on (Load unpacked). Apps of their own, for each of these the same way: Hand Mouse (the hand mouse alone): HandMouse-; Remote Recording (controlling camera rigs, or being one): RemoteRecording-; Recording Converter (opening and converting recordings and videos): RecordingConverter-; Cluster (your Raspberry Pis in one place: health, camera rigs, updates; each Pi joins with cluster/setup.sh): Cluster-* (Windows, Mac, Linux, Android, iPhone; PiCluster-*.apk and .ipa are the same, for phones whose Cluster app is from before its rename); on Linux hand-mouse.deb, remote-recording_.deb, recording-converter_.deb and hand-tracker-cluster_.deb.",
+          "date": "2026-11-29T14:13:34Z",
+          "localizedDescription": "Built from 3b91899 on main. Windows: HandTracker--portable.exe (no install). Mac: HandTracker--mac-arm64.dmg (Apple silicon) or HandTracker--mac-x64.dmg (Intel); the first time, open it from System Settings → Privacy \u0026 Security → Open Anyway. Linux: hand-tracker_amd64.deb (sudo apt install ./hand-trackeramd64.deb). Raspberry Pi 4/5 and other 64-bit ARM Linux: hand-trackerarm64.deb. Android: HandTracker-.apk. iPhone and iPad: HandTracker--ios-unsigned.ipa, installed with Sideloadly or AltStore and your Apple ID (re-install every 7 days with a free Apple ID). Chrome (the hand mouse for web pages): HandTracker--chrome-extension.zip, unzipped and loaded in chrome://extensions with Developer mode on (Load unpacked). Apps of their own, for each of these the same way: Hand Mouse (the hand mouse alone): HandMouse-; Remote Recording (controlling camera rigs, or being one): RemoteRecording-; Recording Converter (opening and converting recordings and videos): RecordingConverter-; Cluster (your Raspberry Pis in one place: health, camera rigs, updates; each Pi joins with cluster/setup.sh): Cluster-* (Windows, Mac, Linux, Android, iPhone; PiCluster-*.apk and .ipa are the same, for phones whose Cluster app is from before its rename); on Linux hand-mouse.deb, remote-recording_.deb, recording-converter_.deb and hand-tracker-cluster_.deb.",
           "downloadURL": "https://github.com/alexandermulholland92/hand-tracker/releases/download/latest-build/HandMouse-1.1.0-ios-unsigned.ipa",
-          "size": 14817787,
+          "size": 14818633,
           "minOSVersion": "15.0"
         }
       ],
@@ -1955,11 +1955,11 @@
       ],
       "versions": [
         {
-          "version": "0.24.1",
-          "date": "2026-11-25T16:28:49Z",
-          "localizedDescription": "The New 3DS and the PS Vita ran slower since 0.24.0:\n\nThe new PET menu's picture asked the game where it stood on every frame drawn, whether the menu was open or not. On the systems where the GBA runs on a processor core of its own, each of those questions held the drawing back until the game's next frame was done: dropped frames and broken sound everywhere, slower than before 0.22.0. Measured on a New 3DS in the city, 0.24.0 showed 54 frames a second at the median and as few as 24; this version shows 59 to 60. The layer's map on the bottom screen, SELECT's map left open, the team's HP on a dark layer and the other divers' names in the week's DeepNet held the drawing back the same way, and no longer do (issue #897).\n\nThe Net Square crawled on a New 3DS:\n\nThe Square read two small files from the SD card on every frame, 20 ms of each one, and showed 25 frames a second. They are read once a visit now.\n\nThe start menu lagged on a New 3DS in the net:\n\nWith the menu open on a layer the 3DS showed 45 to 53 frames a second, in the town 60. Once the menu stands still the game no longer draws BN6's own PET screen under ours each frame. While it waits, the net seen through the menu's top band stands still with the rest of the field.\n\nA New 3DS reads BN5's and BN4's ROMs together:\n\nUntil now a New 3DS read one of them beside BN6's, BN5's where both were there, and said the other was found with no room for it. The game needs far less memory for a layer than it did when that limit was set, and both fit: BN4's areas, viruses, chips, Navis and Souls join a 3DS's runs beside BN5's. Its NetPass is every other system's now: full with both games, it trades and the week's DeepNet opens. With one game it holds the Square's stamp alone, where it held a Trade pass before, so add the other ROM to trade again. NetBattles are still not offered on a 3DS.\n\nIn a SOUL BN4 run seven more Navis leave their Soul, each as BN4 plays it:\n\n• FireSoul: a flame for his charged shot, Fire chips charged, grass laid as he unites, lava that heals him.\n• MetlSoul: a punch that knocks back, Break chips charged at double.\n• WoodSoul: a tornado, and no status sticks to him.\n• WindSoul: AirShot and WindRack, his wind through the fight.\n• ProtSoul: WideSwrd, Sword chips charged at double, a shield on B and Left.\n• RollSoul: the arrow, and a heal after every chip but Recovery.\n• JunkSoul: Poltrgst, the foes confused as he unites.\n\nThey join ThunSoul, GutsSoul, AquaSoul, SrchSoul and NumSoul.",
-          "downloadURL": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.24.1/cyberworld-endless.ipa",
-          "size": 2826644,
+          "version": "0.24.2",
+          "date": "2026-11-29T18:13:19Z",
+          "localizedDescription": "The Net Dealer sold HPMemory that counted for nothing:\n\nBN6 stops counting HPMemory at 1000 max HP, and a dealer still took zenny for one there. At 1000 he no longer lists it. Past 1000, max HP grows with the NaviCust's HP+ programs alone. A guardian's Guardian Data still names its five there; they cost nothing and count for nothing (issue #934).\n\nA guardian could wait on an ordinary walkway:\n\nA guardian's layer could be made without its arena, so he stood on a walkway and was fought from there, as NumberMan did on layer 18 of one of BN5's areas. Every guardian's layer holds its arena now (issue #932).\n\nAsterLand's colour counter let Lan walk away, and garbled its price:\n\nWith the clerk's question for a palette left open for a minute, Lan could walk off with the box still on screen; and the question's second line read as stray letters where \"6000 Zenny. OK?\" belongs. He stays at the counter, and the price reads whole (issues #928 and #927).\n\nBN6's own DarkChips had no description:\n\nThe cards of DrkSword, DarkThnd, DrkRecov, DarkInvs and DarkPlus showed an empty text in Folder Edit, as BN6's ROM keeps none for them. They show BN5's own text where BN5's ROM is there, and a short one of ours otherwise (issue #912).\n\nThe Judge Tree Comp's warp pads had no lit centre:\n\nA pad there was a bare ring with the bark floor running through it. The centre of the comp's own pad is drawn inside the ring now (issue #913).\n\nThe layer's name showed cut under the PET's menu:\n\nWith the start menu open on a layer, \"Layer 1\" stood half hidden under the menu's strip. It is not drawn while the menu is open, with MegaMan walking or standing still (issue #887).\n\nThe DeepNet's portal flickered once a loop:\n\nThe purple vortex in the Net Square's plaza drew one flat frame in every turn of its animation (issue #807).",
+          "downloadURL": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.24.2/cyberworld-endless.ipa",
+          "size": 2828406,
           "minOSVersion": "14.0"
         }
       ],
@@ -4306,11 +4306,11 @@
       "category": "other",
       "versions": [
         {
-          "version": "0.35.1",
-          "date": "2026-11-27T07:45:10Z",
-          "localizedDescription": "Offdesk Dev v0.35.1: every component at 0.35.1, built from the same commit.",
-          "downloadURL": "https://github.com/zalify/offdesk/releases/download/v0.35.1/offdesk-0.35.1.ipa",
-          "size": 11162188,
+          "version": "0.36.0",
+          "date": "2026-11-29T15:20:47Z",
+          "localizedDescription": "Offdesk Dev v0.36.0: every component at 0.36.0, built from the same commit.",
+          "downloadURL": "https://github.com/zalify/offdesk/releases/download/v0.36.0/offdesk-0.36.0.ipa",
+          "size": 11178871,
           "minOSVersion": "15.0"
         }
       ],
@@ -5298,11 +5298,11 @@
       ],
       "versions": [
         {
-          "version": "0.23.1",
-          "date": "2026-11-28T09:07:45Z",
-          "localizedDescription": "New Features:\n\n• You can now open multiple browser windows on iPadOS.\n• You can now customize the toolbar by adding more buttons or replacing existing ones.\n• Videos now play in the native iOS video player when in full screen, with Picture-in-Picture support for videos that allow it.\n• Added more DNS over HTTPS providers, including Quad9 and AdGuard (by @SingularHomology).\n\nBug Fixes \u0026 Improvements:\n\n• Improved GPU performance significantly by launching the GPU process as foreground, in which iOS does not impose GPU resource limits.\n• Improved the reliability of iCloud Passwords autofill when switching between fields on a login form.\n• The tab overview, tab bar, and sidebar now respect the Reduce Motion accessibility setting.\n• Reordering tabs by dragging them in the tab bar is now easier.\n• The media controls on the Lock Screen and in Control Center now show a Live status for livestreams.\n• Page rendering is no longer throttled when the device is hot, as this was triggered too often.\n• Navigating back or forward is now more reliable, and opening a link from a link preview no longer causes the previous page to reload when going back.\n\nAdded Korean translation.",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.1/Reynard.ipa",
-          "size": 115485870,
+          "version": "0.23.3",
+          "date": "2026-11-29T13:40:49Z",
+          "localizedDescription": "Bug Fixes:\n\n• Fixed a crash on launch on iPadOS 26 and later.\n• Fixed a crash when closing tabs on some older iOS versions.",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.3/Reynard.ipa",
+          "size": 115468532,
           "minOSVersion": "13.0"
         }
       ],
@@ -5988,10 +5988,10 @@
       "versions": [
         {
           "version": "0.1.0",
-          "date": "2026-11-28T16:00:05Z",
+          "date": "2026-11-29T16:02:50Z",
           "localizedDescription": "Automated nightly build from main @ 052389f.\n\nRecent all changes so far:\n\n• fix(background): full console surface on the headless SW global (#478) (052389f).\n• fix(extensions): gate runtime.getBrowserInfo to Firefox builds only (#477) (26e0e1c).\n• feat(extensions): expose chrome.tabs enums on page + background (#476) (1aa4120).\n• feat(sandbox): add chrome.action.onUserSettingsChanged page event (#475) (dff8ebd).\n• feat(sandbox): add tabs static constants for Chrome parity (#474) (217fb37).\n• feat(browser): more free-proxy sources + live health-check before listing (#473) (d15f5b8).\n• fix(extensions): link ALL module scripts in an MV2 background page (Sidebery) (#471) (6191a4a).\n• feat(extensions): Firefox sessions values + theme/contextualIdentities (Sidebery) (#470) (08967e3).\n• fix(extensions): tabs.getCurrent returns the page's tab (OneTab) (#469) (4186545).\n• fix(engine): live-binding rewrite falls back to snapshot if uncompilable (#468) (08cad32).\n• fix(extensions): failed page module stays failed (Momentum newtab) (#467) (68f4706).\n• fix(extensions): content bridge survives LavaMoat scuttling (Phantom on pages) (#466) (e5eeb66).\n• fix(extensions): page bridge survives LavaMoat scuttling (MetaMask popup) (#465) (2de2394).\n• fix(extensions): inert MediaSource on extension pages (MetaMask UI boot) (#464) (37d8acc).\n• fix(engine): live ES-module import bindings (Phantom SW boot) (#463) (57c39d4).\n• feat(extensions): add runtime.onSuspendCanceled + management enums (#462) (ee4cea2).\n• fix(browser): toggles use the themed toggleOn tint (dark-mode match) (#461) (ee66a83).\n• feat(browser): force translation + target-language picker (#460) (ea36f49).\n• fix(extensions): give executeScript-injected code the extension's chrome (#459) (680e193).\n• feat(browser): in-page translation UI + Apple on-device backend (#458) (747168f).\n• fix(extensions): read web-accessible helpers natively, not via fetch (#457) (a6de0a7).\n• feat(browser): in-page translation foundation (engine + native core) (#456) (5db29ec).\n• feat(extensions): add chrome.tabs.removeCSS (pairs with insertCSS) (#455) (481ace8).\n• fix(extensions): run web-accessible helpers past page CSP (#454) (bf7a658).\n• fix(browser): restore chrome-extension:// page tabs across relaunch (#453) (6935d96).\n• fix(extensions): persist extension-page window.localStorage (#452) (6919d69).\n• fix(browser): keep a tab's URL across renderer reclamation (#451) (27f4799).\n• feat(extensions): expose chrome.storage area quota constants (#450) (c23150e).\n• feat(sandbox): GM_addStyle/GM_addElement return a thenable element (#449) (fc30535).\n• fix(extensions): chrome.alarms returns Promises in the MV3 worker shim (#448) (7859357).\n• feat(extensions): serve web_accessible_resources to pages (fail-closed) (#447) (a147f08).\n• feat(sandbox): stream GM_xhr responseText on progress (TM/VM parity) (#446) (8ff1d5a).\n• feat(extensions): implement chrome.identity.launchWebAuthFlow (iOS 17.4+) (#445) (20e2f24).\n• fix(sandbox): GM_addElement('style') gets the GM_addStyle CSP fallback (#444) (fc2932f).\n• feat(sandbox): live-sync dashboard value delete/clear to open pages (#443) (fae3f0e).\n• fix(sandbox): GM_getResourceURL returns a blob: URL for img-src parity (#442) (2b0edaf).\n• feat(browser): proxy quick-toggle + config in the browser menu (#441) (6f768b7).\n• feat(browser): browse \u0026 activate free proxies by country (#440) (83efdf7).\n• feat(browser): add an HTTP/HTTPS/SOCKS5 browser proxy (iOS 17+) (#439) (7415474).\n• fix(engine): GMAssetCache eviction must never wipe the lone cached asset (#438) (f81f54e).\n• feat(extensions): crypto.subtle RSA (PKCS1v15/PSS/OAEP) in the worker (#437) (975c214).\n• feat(extensions): auto-run ScriptCat-class managers in one isolated world (#436) (ae0ad4a).\n• feat(extensions): opt-in IndexedDB persistence for extension pages (#435) (981adb7).\n• feat(engine): bound GMAssetCache with a size cap + LRU eviction (#434) (b2a8b13).\n• feat(extensions): All-Isolated single-world mode for ScriptCat compat (#433) (3299e23).\n• feat(extensions): probe whether ScriptCat's runner fires an injected body (#432) (439348a).\n• fix(extensions): gate verbose .debug runtime logs behind a flag (#430) (cfa31fb).\n• test(extensions): perf-bridge carries a 90KB+ pageLoad reply intact (#431) (8346c22).\n• chore(extensions): on-device eval/CSP probe for ScriptCat eval-loader (#429) (2bdc7b9).",
           "downloadURL": "https://github.com/DudeAint/brownbear/releases/download/nightly/BrownBear-nightly.ipa",
-          "size": 7484767,
+          "size": 7484763,
           "minOSVersion": "16.4"
         }
       ],
@@ -6512,11 +6512,11 @@
       ],
       "versions": [
         {
-          "version": "1.6.42",
-          "date": "2026-11-29T06:10:30Z",
-          "localizedDescription": "iGhostVT 1.6.42 lets Ghost Remote's bottom edge sit just above the Home indicator on an iPad and an iPhone Duo; it connects to devices on any 1.6 release.\n\n• In the sidebar layout, the terminal's last row and the settings gear now end as far above the Home indicator as the tab bar's capsule stands below the status bar, 16 pt on an iPad, instead of leaving a wider empty band at the bottom. The part of a row the terminal cannot fill now goes above the first row instead of below the last.\n• On an iPhone Duo's inner display held sideways, where there is no Home indicator, the terminal and sidebar now run past the unused bottom inset.\n• The phone layout, Mac, and any layout with the keyboard up are unchanged.\n\nChoose iphoneos-arm64e for roothide, iphoneos-arm64 for a rootless bootstrap, iGhostVT-1.6.42-macos-notarized.zip for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or GhostRemote-1.6.42.ipa for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached compose.yml; the image is ghcr.io/owngoal-dev/ighostvt-relay, and the digest is in relay-image.txt. SHA-256 sums are in SHA256SUMS, and the Mac app's in SHA256SUMS.macos.",
-          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.42/GhostRemote-1.6.42.ipa",
-          "size": 7316184,
+          "version": "1.6.43",
+          "date": "2026-11-29T15:20:34Z",
+          "localizedDescription": "iGhostVT 1.6.43-456 moves the iPhone's bottom bar down to just above the Home indicator, so the terminal gets more of the screen; it connects to devices on any 1.6 release.\n\n• On an iPhone with a Home indicator, the bottom bar's tabs and buttons sat 26 pt above the indicator. They now end 8 pt above it, and the terminal above them gains the 17 pt.\n• Held sideways, the bar was closer to the terminal's text on the right than on the left. It now stays 16 pt from the screen's left edge and ends 16 pt short of where the terminal's text ends on the right.\n• An iPhone with a Home button, the iPad, the sidebar layout, the accessory bar and the software keyboard are unchanged.\n\nChoose iphoneos-arm64e for roothide, iphoneos-arm64 for a rootless bootstrap, iGhostVT-1.6.43-456-macos-notarized.zip for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or GhostRemote-1.6.43-456.ipa for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached compose.yml; the image is ghcr.io/owngoal-dev/ighostvt-relay, and the digest is in relay-image.txt. SHA-256 sums are in SHA256SUMS, and the Mac app's in SHA256SUMS.macos.",
+          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.43-456/GhostRemote-1.6.43-456.ipa",
+          "size": 7328410,
           "minOSVersion": "15.0"
         }
       ],
@@ -6647,7 +6647,7 @@
           "date": "2026-11-28T11:00:46Z",
           "localizedDescription": "Added:\n\n• Dim page, in the reader's Layout settings for clips and notes and in Settings › Reading: a slider that darkens the page for reading in the dark, the bars a little less. It works in the app and the web copy.\n• In a note, the Draw bar can be tucked away with the small arrow tab on its top edge. It shrinks to one round button in the corner, showing a pen and your colour, and the pen keeps drawing. Tap the button to bring the bar back. The button is small and can be dragged anywhere; it snaps to the nearer side and stays there. Waypage remembers which you chose.\n• Highlights: hold a tag (or right-click it) to rename it everywhere or delete it. Rename changes the tag on every highlight and comment bubble that has it, and a name another tag already has merges the two. Delete takes the tag off every highlight and keeps the highlights; Undo puts it back. The tag on a bubble inside a PDF or note changes in Highlights at once, and in the file the next time it opens.\n• Highlights: the colour chips work like the tag chips. Pick several colours at once, with a filter button for any of them or none of them. Hold a colour to give it a label of your own (such as \"Important\", shown wherever the colour's name is, kept on this device and not synced) or to remove it: its highlights turn yellow and stay, with Undo.\n• Highlights: hold a highlight (or right-click it) to pick several. Select all picks every highlight the filters show; Tags adds or removes tags on all picked highlights (a tag on some shows how many); Delete removes them, with Undo. On a computer, Ctrl or ⌘ + A picks all, Shift-click picks a range, Delete deletes and Esc leaves.\n\nChanged:\n\n• Every clip in a collection now has its own number, and sorting only changes the view: sort by title or date and each one keeps its number. Newest, Continue and Last read always go by the numbers.\n\n• Sort's Custom drags clips to new numbers or lets you type one (2.5 sits between 2 and 3; a number that's taken swaps). Edit has Renumber from 1 to close the gaps.\n• Reading on, listening on, reading on in a file opened from outside Waypage, and opening Feeds now sync as a small progress file instead of the whole library, so sync uses much less data. A device on an older Waypage still gets your progress, a little later.\n\nFixed:\n\nInstalling: open this page on your phone, tap Waypage.apk, and allow your browser to install apps the first time it asks. Updates install over the top and keep your data.\n\niPhone: Waypage.ipa is added here a few minutes later. It's unsigned: install it with AltStore or SideStore, which sign it with your own Apple ID.",
           "downloadURL": "https://github.com/danielnoam/waypage/releases/download/app-v1.72.0/Waypage.ipa",
-          "size": 22665506,
+          "size": 22668108,
           "minOSVersion": "15.5"
         }
       ],
@@ -7160,7 +7160,7 @@
       "bundleIdentifier": "com.leccheck.app",
       "developerName": "Emanuel4100",
       "subtitle": "Track the lectures, practices and labs you attend — fast, offline-first, live-synced. Flutter + Cloudflare. Android, iPhone, Linux",
-      "localizedDescription": "LecCheck:\n\nMark every lecture, practice and lab you attend, and see your semester at a glance. Fast, offline-first, and synced live between your phone and computer — for free.\n\nAndroid · iPhone · Linux · Windows (experimental).\n\nLecCheck 2 is a from-scratch rebuild of LecCheck v1. v1 saved the whole app as one JSON blob and rebuilt every screen on each tap; v2 keeps a local SQLite database on every device, redraws only what changed, and syncs individual fields in the background — so it is instant, works offline, and never loses edits.\n\nFeatures:\n\n• Today — what's on now or next with a live countdown, one-tap Attended / Missed / Watched, and a \"needs marking\" queue (swipe right = attended, left = missed, with undo).",
+      "localizedDescription": "LecCheck:\n\nMark every lecture, practice and lab you attend, and see your semester at a glance. Fast, offline-first, and synced live between your phone and computer — for free.\n\nAndroid · iPhone · Linux · Windows (experimental).\n\nWebsite and downloads.\n\nLecCheck 2 is a from-scratch rebuild of LecCheck v1. v1 saved the whole app as one JSON blob and rebuilt every screen on each tap; v2 keeps a local SQLite database on every device, redraws only what changed, and syncs individual fields in the background — so it is instant, works offline, and never loses edits.\n\nFeatures:\n\n• Today — what's on now or next with a live countdown, one-tap Attended / Missed / Watched, and a \"needs marking\" queue (swipe right = attended, left = missed, with undo).",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.leccheck.app.png",
       "tintColor": "#5367d1",
       "category": "other",
@@ -7173,10 +7173,10 @@
       "versions": [
         {
           "version": "2.0.0",
-          "date": "2026-11-18T22:56:03Z",
-          "localizedDescription": "Beta. Not yet verified on every device: reminders and their buttons, the Android widget, the iPhone build and Windows. Please report problems in Issues.\n\nWhat's new:\n\n• More colors, and your own. Settings → Appearance has Teal, Amber and Indigo, and Custom: slide to any color and LecCheck builds its theme from it. Each device keeps its own choice.\n• Find a class's recording in Panopto right away. A search button by the recording link looks for that class now. When several groups were recorded, it asks which one is yours and remembers it; it asks before replacing a link you pasted; and when nothing fits it says why and lets you pick from that day's recordings. On the course page, Change switches a class to another group's recordings.\n\nDownloads:\n\n• Android: LecCheck-2.0.0-beta.22-android-arm64.apk for most phones, or the universal LecCheck-2.0.0-beta.22-android.apk.\n• iPhone: in AltStore or SideStore, add this source: https://raw.githubusercontent.com/Emanuel4100/LecCheck2/altstore/altstore-source.json\n• Linux: install the Flatpak, then it updates itself: flatpak install --user https://emanuel4100.github.io/LecCheck2/leccheck.flatpakref (or open leccheck.flatpakref in your software center). Installed with install.sh before? 2.0.0-beta.15 offers Move to the Flatpak; from an older one, install the Flatpak as above and sign in or import a backup.\n• Windows (experimental; 64-bit Windows 10 or 11): run LecCheck-2.0.0-beta.22-windows-setup.exe, then LecCheck updates itself. The setup isn't signed yet, so Windows may say it protected your PC: choose More info, then Run anyway. No reminders on Windows yet.",
-          "downloadURL": "https://github.com/Emanuel4100/LecCheck2/releases/download/v2.0.0-beta.22/LecCheck-2.0.0-beta.22-ios.ipa",
-          "size": 11763678,
+          "date": "2026-11-29T17:12:01Z",
+          "localizedDescription": "Beta. Not yet verified on every device: reminders and their buttons, the Android widget, the iPhone build and Windows. Please report problems in Issues.\n\nWhat's new:\n\n• Cloud sync is in a closed beta, by invitation. Signing in with an account that isn't on the list yet says so, instead of a connection error, and LecCheck keeps working on your device as before.\n\nDownloads:\n\nThe website has a button for your device: https://emanuel4100.github.io/LecCheck2/\n\n• Android: LecCheck-2.0.0-beta.23-android-arm64.apk for most phones, or the universal LecCheck-2.0.0-beta.23-android.apk.\n• iPhone: in AltStore or SideStore, add this source: https://raw.githubusercontent.com/Emanuel4100/LecCheck2/altstore/altstore-source.json\n• Linux: install the Flatpak, then it updates itself: flatpak install --user https://emanuel4100.github.io/LecCheck2/leccheck.flatpakref (or open leccheck.flatpakref in your software center). Installed with install.sh before? 2.0.0-beta.15 offers Move to the Flatpak; from an older one, install the Flatpak as above and sign in or import a backup.\n• Windows (experimental; 64-bit Windows 10 or 11): run LecCheck-2.0.0-beta.23-windows-setup.exe, then LecCheck updates itself. The setup isn't signed yet, so Windows may say it protected your PC: choose More info, then Run anyway. No reminders on Windows yet.",
+          "downloadURL": "https://github.com/Emanuel4100/LecCheck2/releases/download/v2.0.0-beta.23/LecCheck-2.0.0-beta.23-ios.ipa",
+          "size": 11761228,
           "minOSVersion": "15.0"
         }
       ],
@@ -8906,10 +8906,10 @@
       "versions": [
         {
           "version": "1.6.0",
-          "date": "2026-11-29T10:24:59Z",
-          "localizedDescription": "Automated unsigned dev build from main at commit 3d0d127. This build is for testing and may be unstable.",
-          "downloadURL": "https://github.com/AtiinLabs/Ito/releases/download/dev-280/Ito-1.6.0-dev.280-unsigned.ipa",
-          "size": 15253193,
+          "date": "2026-11-29T16:43:43Z",
+          "localizedDescription": "Automated unsigned dev build from main at commit c9285ed. This build is for testing and may be unstable.",
+          "downloadURL": "https://github.com/AtiinLabs/Ito/releases/download/dev-281/Ito-1.6.0-dev.281-unsigned.ipa",
+          "size": 15253192,
           "minOSVersion": "15.4"
         }
       ],
@@ -10563,10 +10563,10 @@
       "versions": [
         {
           "version": "1.1.0",
-          "date": "2026-11-29T01:16:24Z",
-          "localizedDescription": "Built from bdb98b7 on main. Windows: HandTracker--portable.exe (no install). Mac: HandTracker--mac-arm64.dmg (Apple silicon) or HandTracker--mac-x64.dmg (Intel); the first time, open it from System Settings → Privacy \u0026 Security → Open Anyway. Linux: hand-tracker_amd64.deb (sudo apt install ./hand-trackeramd64.deb). Raspberry Pi 4/5 and other 64-bit ARM Linux: hand-trackerarm64.deb. Android: HandTracker-.apk. iPhone and iPad: HandTracker--ios-unsigned.ipa, installed with Sideloadly or AltStore and your Apple ID (re-install every 7 days with a free Apple ID). Chrome (the hand mouse for web pages): HandTracker--chrome-extension.zip, unzipped and loaded in chrome://extensions with Developer mode on (Load unpacked). Apps of their own, for each of these the same way: Hand Mouse (the hand mouse alone): HandMouse-; Remote Recording (controlling camera rigs, or being one): RemoteRecording-; Recording Converter (opening and converting recordings and videos): RecordingConverter-; Cluster (your Raspberry Pis in one place: health, camera rigs, updates; each Pi joins with cluster/setup.sh): Cluster-* (Windows, Mac, Linux, Android, iPhone; PiCluster-*.apk and .ipa are the same, for phones whose Cluster app is from before its rename); on Linux hand-mouse.deb, remote-recording_.deb, recording-converter_.deb and hand-tracker-cluster_.deb.",
+          "date": "2026-11-29T14:13:34Z",
+          "localizedDescription": "Built from 3b91899 on main. Windows: HandTracker--portable.exe (no install). Mac: HandTracker--mac-arm64.dmg (Apple silicon) or HandTracker--mac-x64.dmg (Intel); the first time, open it from System Settings → Privacy \u0026 Security → Open Anyway. Linux: hand-tracker_amd64.deb (sudo apt install ./hand-trackeramd64.deb). Raspberry Pi 4/5 and other 64-bit ARM Linux: hand-trackerarm64.deb. Android: HandTracker-.apk. iPhone and iPad: HandTracker--ios-unsigned.ipa, installed with Sideloadly or AltStore and your Apple ID (re-install every 7 days with a free Apple ID). Chrome (the hand mouse for web pages): HandTracker--chrome-extension.zip, unzipped and loaded in chrome://extensions with Developer mode on (Load unpacked). Apps of their own, for each of these the same way: Hand Mouse (the hand mouse alone): HandMouse-; Remote Recording (controlling camera rigs, or being one): RemoteRecording-; Recording Converter (opening and converting recordings and videos): RecordingConverter-; Cluster (your Raspberry Pis in one place: health, camera rigs, updates; each Pi joins with cluster/setup.sh): Cluster-* (Windows, Mac, Linux, Android, iPhone; PiCluster-*.apk and .ipa are the same, for phones whose Cluster app is from before its rename); on Linux hand-mouse.deb, remote-recording_.deb, recording-converter_.deb and hand-tracker-cluster_.deb.",
           "downloadURL": "https://github.com/alexandermulholland92/hand-tracker/releases/download/latest-build/HandTracker-1.1.0-ios-unsigned.ipa",
-          "size": 48138703,
+          "size": 48154877,
           "minOSVersion": "15.0"
         }
       ],
@@ -11332,24 +11332,27 @@
       ],
       "versions": [
         {
-          "version": "0.12.2",
-          "date": "2026-11-16T20:59:30Z",
-          "localizedDescription": "What's new in v0.12.2:\n\nSame code as the old 0.12.0 release, versioned 0.12.2 to line up with TestFlight. Everything below is what changed since v0.11.3.\n\nBig one. 119 pull requests, a lot of you showing up with fixes, and a few things I'm genuinely glad to finally ship. Grab a tea, this list is long.\n\nBefore you update:\n\n• The app recalculates your days once after updating, with a batch of scoring fixes. First open can take a little longer than usual. Let it cook, it only happens once.\n• Android now comes as one APK per CPU type, plus a portable one that works on everything. Not sure which? Most phones want the arm64-v8a file.\n\nHelp, built in:\n\n• Help now lives in Profile, and it's not a wall of text. Eight live guides point at the real controls while you do the thing: log a nap, fix your sleep times, set an alarm (or a different time per day), start a workout, log a past workout, delete a workout, remove a detected activity, and heart-rate zones. Stuck once, never stuck twice.\n\nSleep:\n\n• Smart wake got smarter. It watches your heart rate and movement for a light-sleep moment before your wake time, so you wake up less like a fire alarm. The band still buzzes at your wake time either way, so you won't oversleep on its account.\n• A second, experimental sleep stager you can switch on in Settings. Off by default. Curious people only.\n• Home shows today's sleep as soon as it's there. No more \"still being worked out\" for an hour after you wake up.\n• A past night is read against its own sleep need, not today's. Fair is fair.\n• New setting to log clear naps automatically. Confirmed naps go to Apple Health as daytime sleep (naps are capped at 3 hours, so no 5 hour \"nap\" on the books).\n• The app only says a night's recordings were removed when they actually were.\n• The sleep coach keeps your target bedtime and wake time on your local clock after a time zone change. Jet lag is bad enough already.\n• An interrupted main sleep is kept, without counting old naps twice.\n• Nights staged by another device (a ring, for example) show their real minutes per stage. They used to read as zero, which was awkward.\n\nSteps:\n\n• The live step counter on WHOOP now calibrates to you.\n• On days the band's own step counter answered, the Steps screen shows the band's total, not the phone's smaller one.\n• The app now says plainly that a WHOOP 4.0 only counts steps while the app is getting its live data. No more wondering where your steps went.\n\nPairing and sync:\n\n• Pairing is reworked, top to bottom. A band is no longer saved as a heart-rate sensor by mistake, scans stick to the band you picked, adding a device is one shared flow, a failed replacement keeps your old band, first run offers the supported bands, and there's reset help and a WHOOP 5 source.\n• A band is confirmed as paired only after a working Bluetooth handshake. No more \"paired\" that wasn't.\n• Fixes for stuck syncs, overlapping sync taps and manual sync refresh. Please stop mashing the button, but also, we fixed it.\n• If the band's firmware (50.43) is holding its data back, the app now says so instead of suggesting a charger cycle that was never going to help.\n\nCoach:\n\n• When a database answer is cut off at 200 rows, the coach is told, so it doesn't pass off a partial page as the whole answer.\n• A tool call with broken arguments no longer runs, so it can't write something you didn't ask for.\n• The morning briefing only arms when last night's data exists, timed after your usual wake.\n\nHome, graphs and screens:\n\n• Rings say why they need attention, right on the ring card.\n• Home opens on today when you come back to the app.\n• Graphs: scrubbing no longer fights scrolling, and the reading panel is always there.\n• Usual range fixes: never-negative metrics start at 0 (naps no longer read \"47m to 25m\"), and sleep efficiency and SpO2 stop at 100%. Yes, it was possible to be 103% efficient. Not anymore.\n• Day strain has a day stepper, so an earlier day's curve is reachable.\n• When a screen can't read your data, it says so and offers Try again, instead of a confident \"nothing recorded today\" or \"No zones yet\".\n• Wear time says when it was last updated instead of freezing without a word.\n• Many text-at-large-size overflows fixed. If you run big text, thank you for your patience.\n• Stress \"nerd stats\" show the index, level and score behind the score, for the people who like to check the maths.\n• Weight trend includes weighings from your scale.\n\nActivity:\n\n• Pickleball is in the activity picker, and your most-used sports sit at the top of the quick row.\n• Strength workouts take custom weight and reps, and you can edit sets.\n\nLanguages:\n\n• Thai is new. German is complete.\n• Spanish, French, Chinese and Hindi each got roughly 600 to 650 missing strings translated, and text that showed in English in every language now follows yours.\n\nHealth, backups and data:\n\n• Backups carry your settings and bring them back on import. The app's own backup is recognised by its content, not only its file name, and restoring is up to 8 times faster.\n• Apple Health and Health Connect: weight export, and leftover step samples written by older versions are cleaned up (retried if the store refuses).\n• Faster all round: Home loads quicker with a long history, the database is smaller, idle syncs are faster, screens stay responsive during a sync, unchanged days aren't recalculated on every pass, and a night in progress picks up where the last sync stopped.\n• Mi Body Composition Scale 2 syncs when it wakes up (Android).\n• Reports have an optional contact field and name the band and its firmware.\n\nUnder the hood:\n\n• Groundwork for triathlon and Hyrox workouts. Nothing to see yet, but it's coming.\n\nThanks:\n\nThis release is mostly your work. 119 pull requests from @kurexw, @mikenrafter, @BucciMobile, @KuljeetSinghXDA, @Riedel-David, @DropTabl, @chayapats, @therealslurp, @TheHangMan97, @namahsea, @MouryB and @Eyadmb. Legends, all of you.\n\nFound something off? Open an issue. It's how half of this list got written.\n\nWhich file for my Android device?:\n\n• Most phones: openstrap-edge-v0.12.2-arm64-v8a.apk.\n• Older 32-bit phones: openstrap-edge-v0.12.2-armeabi-v7a.apk.\n• Emulators and Chromebooks: openstrap-edge-v0.12.2-x86_64.apk.\n• Portable: openstrap-edge-v0.12.2.apk works on all three CPU types.\n• The unsigned .ipa is for iOS sideloading.",
-          "downloadURL": "https://github.com/OpenStrap/edge/releases/download/v0.12.2/openstrap-edge-v0.12.2-unsigned.ipa",
-          "size": 22504223,
+          "version": "0.13.0",
+          "date": "2026-11-29T14:54:11Z",
+          "localizedDescription": "new:\n\n• zepp / huami devices (beta, off until you switch them on): mi band 4 to 7, amazfit gtr 3 / gtr 3 pro / gts 3, the older amazfit watches, and the amazfit scale.\n• amazfit helio strap: strain and readiness from its own data.\n• apple health / health connect sub-screen: see and manage per-type write permissions.\n• whoop heart rate broadcast switch in settings.\n• workouts: share section at the bottom (upload to strava, export gpx, system share), route colored by effort, ghost run (race your past self on a route), interval workouts with band buzz at every change, heat and altitude note for outdoor sessions.\n• map on workouts is a switch in settings, off by default (single start pin).\n\n• apple's on-device model as a keyless ai provider.\n• one main device at a time.\n• units: skin temperature in fahrenheit for imperial users.\n• alarm: copy one wake time to every day in one tap.\n• opt-in hybrid sleep staging (experimental, off by default).\n\nbetter numbers:\n\n• derive keeps up with big histories (no recalculating unchanged days, resumes after an app restart).\n• sleep: a night still going at midnight belongs to the day it ends; dst nights counted in elapsed minutes; breathing lane in sleep matches the nightly estimate; other sleep shown under the total.\n• hrv timeline no longer jumps across recording gaps; cross-day ranking only uses tonight when tonight exists.\n• stress score reads low nights properly instead of 0; usual ranges cap at 100%.\n• restlessness and wear time fixed for minute-cadence wearables.\n\nWhich file?:\n\n• Most phones: openstrap-edge-v0.13.0-arm64-v8a.apk.\n• Older 32-bit phones: openstrap-edge-v0.13.0-armeabi-v7a.apk.\n• Emulators and Chromebooks: openstrap-edge-v0.13.0-x86_64.apk.\n• Portable: openstrap-edge-v0.13.0.apk works on all three CPU types.\n• The unsigned .ipa is for iOS sideloading.",
+          "downloadURL": "https://github.com/OpenStrap/edge/releases/download/v0.13.0/openstrap-edge-v0.13.0-unsigned.ipa",
+          "size": 23550638,
           "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSBluetoothAlwaysUsageDescription": "OpenStrap connects to your WHOOP band over Bluetooth to sync your health data.",
-          "NSBluetoothPeripheralUsageDescription": "OpenStrap connects to your WHOOP band over Bluetooth to sync your health data.",
+          "NSBluetoothAlwaysUsageDescription": "OpenStrap connects to your wearables and sensors over Bluetooth to sync your health data.",
+          "NSBluetoothPeripheralUsageDescription": "OpenStrap connects to your wearables and sensors over Bluetooth to sync your health data.",
+          "NSCalendarsFullAccessUsageDescription": "When you turn on Calendar in Connected apps, the AI coach can read your upcoming events to plan training and rest around them, and add events you approve.",
+          "NSCalendarsUsageDescription": "When you turn on Calendar in Connected apps, the AI coach can read your upcoming events to plan training and rest around them, and add events you approve.",
           "NSCameraUsageDescription": "OpenStrap uses the camera to read the barcode on a food packet, so logging a meal does not mean typing its nutrition panel out by hand. It reads the barcode digits and nothing else — no photo is taken, kept, or sent anywhere.",
           "NSHealthShareUsageDescription": "OpenStrap reads your height, weight, date of birth and sex to set up your profile; your resting heart rate so it has a starting baseline; any blood pressure, blood glucose or body temperature readings, so a device that is cleared to measure those can sit beside your own data with that device's name on it — never blended into an OpenStrap number; and your workouts and their routes, so a run recorded by another app can be listed and drawn on a map here, named with the app that recorded it and never counted as one OpenStrap measured. It also reads back its own recent samples so it never writes duplicates.",
           "NSHealthUpdateUsageDescription": "OpenStrap writes your sleep, resting heart rate, HRV, respiratory rate, energy and workouts, and the weighings of a scale you have paired, into Apple Health.",
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "OpenStrap never needs always-on location and does not ask for it. It records your route only while a run, ride or walk is actively running — including when your screen is locked — and stops as soon as you finish. Your route stays on this device and is never uploaded.",
-          "NSLocationWhenInUseUsageDescription": "OpenStrap records your route during a run, ride or walk so you can see it, colored by heart-rate zone, when the workout ends. Recording continues while your screen is locked or you switch apps, but only while a workout is running — it stops the moment you finish. Your route stays on this device and is never uploaded.",
+          "NSLocalNetworkUsageDescription": "OpenStrap talks to your Philips Hue bridge on your home network to brighten the lights before your alarm and dim them at wind-down.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "OpenStrap never needs always-on location and does not ask for it. It records your route only while a run, ride or walk is actively running — including when your screen is locked — and stops as soon as you finish. Your route stays on this device unless you send a workout to intervals.icu or export it.",
+          "NSLocationWhenInUseUsageDescription": "OpenStrap records your route during a run, ride or walk so you can see it, colored by heart-rate zone, when the workout ends. Recording continues while your screen is locked or you switch apps, but only while a workout is running — it stops the moment you finish. Your route stays on this device unless you send a workout to intervals.icu or export it. If you turn on weather for the coach, your location rounded to about 11 km is used to look it up.",
           "NSMotionUsageDescription": "OpenStrap counts your daily steps from this iPhone's own motion chip, because a band on your wrist cannot tell walking from stirring a pot, and the phone in your pocket can. It reads step counts only — never your location or anything else the motion chip records — and only the last few days of them. Your steps stay on this device and are never uploaded.",
           "NSPhotoLibraryUsageDescription": "OpenStrap does not access your photo library. This permission is linked by a dependency but unused — importing your own exported WHOOP data uses the Files app, not Photos."
         }
@@ -13612,11 +13615,11 @@
       "category": "other",
       "versions": [
         {
-          "version": "1.0.27",
-          "date": "2026-11-26T14:45:47Z",
-          "localizedDescription": "What's New:\n\n• Saved Custom Routes: Save custom routes for reuse, rename or delete them in Saved Places, and reload their waypoints, coordinate mode and speed in one tap.\n• Recent Map Searches: Show recent searches below the map search bar for quick reuse without retyping.\n\n• Standard（SideStore 推荐）：WrapPin-Standard-1.0.27-build106-unsigned.ipa.\n\n• SHA-256: e4391ec3f1c0bdc04d90551363fd85212e593cb74a0a40a1b4fec27611ecac1a.\n\n• Tunnel（内置隧道，需匹配 Packet Tunnel 签名配置）：WrapPin-Tunnel-1.0.27-build106-unsigned.ipa.\n\n• SHA-256: 4c20b5b1438e4da4aba38bc1cf0ddac716d008715f6d6d1330c51d260e665653.",
-          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.27/WrapPin-Standard-1.0.27-build106-unsigned.ipa",
-          "size": 7254821,
+          "version": "1.0.28",
+          "date": "2026-11-29T14:42:45Z",
+          "localizedDescription": "What's New:\n\n• Liquid Glass Back \u0026 Close Button Fixes (#70): Fixed back and close buttons failing to trigger in the custom route editor, location selection card, and route preview card on iOS 26+, and restored full 44×44 tap targets on icon buttons.\n• iPhone Duo \u0026 Landscape Split-Sidebar Adaptation (#71): Adapted layouts and orientations for iPhone Duo (outer display, unfolded inner display, and book/tabletop hinge postures) and enabled landscape sidebar layouts on iPhone, iPad, and custom route editing.\n\n• Standard（SideStore 推荐）：WrapPin-Standard-1.0.28-build107-unsigned.ipa.\n\n• SHA-256: 8921ecb36b825e95c6b406467f1ecbc61e0a601df215c913df2bbf06d7892ee8.\n\n• Tunnel（内置隧道，需匹配 Packet Tunnel 签名配置）：WrapPin-Tunnel-1.0.28-build107-unsigned.ipa.\n\n• SHA-256: 5b3d3f3ba22a483b9906b02231ce921573c9529ed25b4abd8494c62d0c205423.",
+          "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.28/WrapPin-Standard-1.0.28-build107-unsigned.ipa",
+          "size": 7290189,
           "minOSVersion": "18.0"
         }
       ],
@@ -13785,27 +13788,30 @@
       }
     },
     {
-      "name": "TwitchUnblock",
-      "bundleIdentifier": "com.mxfia19.TwitchUnblockTV",
+      "name": "TU Test",
+      "bundleIdentifier": "com.mxfia19.TwitchUnblock.test",
       "developerName": "MXFia19",
       "subtitle": "Watch Twitch without a subscription, at full quality, with the real chat",
       "localizedDescription": "TwitchUnblock:\n\nWatch Twitch without a subscription, at full quality, with the real chat. An open-source app for iPhone, iPad and Apple TV.\n\nNothing to set up: install it, sign in with Twitch if you want, and watch. Vibe-coded project: built with AI coding assistants, prompted, reviewed and tested by a human. Expect rough edges: bug reports on Discord help a lot.\n\n📺 Watching:\n\n• No subscription needed: every live and every VOD, at full quality.\n• Fewer ads: the ad segments it recognizes are cut before playback. Subscribed or on Turbo? No ads at all, through your account.\n• Live sources in your order: the Bulgaria relay (test), official Twitch, or your own source or proxy.",
-      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.mxfia19.TwitchUnblockTV.png",
-      "tintColor": "#6156e2",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.mxfia19.TwitchUnblock.test.png",
+      "tintColor": "#9b5ab8",
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.1.57",
-          "date": "2026-11-25T15:22:04Z",
-          "localizedDescription": "• VODs no longer stop with an error when Twitch has deleted the original sound of a muted part: the VOD starts again at the same place.\n• VODs with no sound on Twitch are now announced at the top of the video.\n• Other improvements and fixes.\n\nApple TV build (unsigned), built from the master branch.\n\nAutomatic updates: add this source in ATVLoadly (or another tool that reads AltStore sources): https://raw.githubusercontent.com/MXFia19/TwitchUnblock/master/apps-tv-stable.json\n\nWith Xcode: pair the Apple TV with a Mac (Xcode → Window → Devices and Simulators), run brew install xcodegen then xcodegen generate in the repository, open TwitchUnblock.xcodeproj, pick the TwitchUnblockTV target and your team in Signing \u0026 Capabilities, then Run on the Apple TV. With a free Apple account, the app expires after 7 days.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/tv-57/TwitchUnblockTV.ipa",
-          "size": 2978165,
+          "version": "1.7.67",
+          "date": "2026-11-29T17:23:18Z",
+          "localizedDescription": "Automatic build of the test-17d298 branch on 2026-11-29.\n\n• Player: a paused live or VOD no longer starts playing by itself, with sound, when the network comes back.\n• Categories: without the web session, the heart of a category followed on your Twitch account now says how to remove it there, instead of failing silently.\n• My proxy: settings imported with another proxy address no longer keep your saved password (it could be sent to the new address).\n• Apple TV: a live or VOD stopped by an error now starts again on its own, and when the network comes back. The multi-live uses your preferred quality, and Top and categories say when they couldn't load.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-437/TwitchUnblock.ipa",
+          "size": 4954387,
           "minOSVersion": "16.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
-        "privacy": {}
+        "privacy": {
+          "NSCameraUsageDescription": "Used only to scan the QR code shown by the TwitchUnblock TV app, to connect your TV. Nothing is recorded.",
+          "NSMicrophoneUsageDescription": "This app doesn't use the microphone."
+        }
       }
     }
   ]
