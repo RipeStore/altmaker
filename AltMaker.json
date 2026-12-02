@@ -9,9 +9,9 @@
   "patreonURL": "https://ripestore.github.io/",
   "tintColor": "#6156e2",
   "featuredApps": [
-    "com.zarz.mornye",
-    "com.joemattiello.iCube",
-    "dev.bluewake.BlueWake"
+    "io.linuxserver.sealskinisolation",
+    "com.mxfia19.TwitchUnblock",
+    "com.InputStreamPlayer"
   ],
   "apps": [
     {
@@ -394,7 +394,7 @@
         {
           "version": "0.27.0",
           "date": "2026-11-24T06:35:35Z",
-          "localizedDescription": "This release is available on Google Play or the App Store.\n\nHighlights::\n\n• Added portrait mode.\n• KitePlayer functions properly on all platforms. Now also supports HLS, DASH, trueHDR, Dolby Vision and 360° video.\n• Background playback support.\n\n• The room opens in the view you used last: landscape, the default, or portrait. The full-screen key turns the room to the other view and keeps that view for the next rooms. It does NOT follow the device rotation. (#243, #249).\n\n• After a reconnect or a new file, a phone that had left the app could pull the whole room back to its old position. It now takes the room's position. (#125).\n• Slightly improved colors and theming across the app. Each theme now builds its accent colours from one scale that stays readable on its background. While a video buffers, the play key turns round and its color moves along that scale.\n• On the home screen, a clock key next to the join key now shows the list of the recent rooms. Before, the recent rooms were a list under the join key.\n\n• Over video, a fading message from another person no longer disappears when your own message, or a message you have already seen, arrives. Each new message starts the fade again. (#162, fixed).\n\n• Changed some of how room messages read, for more fidelity with how Syncplay PC reads. (#216).\n\n• On a server where rooms can see each other, an opposite case also is fixed: the room operator line showed in every room. It now shows only in the operator's own room. (#213).\n\n• In German, Spanish, French, Russian and Chinese, more room messages now use the words of Syncplay PC. (#215).\n• When a server refuses you, for example because the server password is wrong, the room now shows the server's message once and stops trying. Before, it tried to join again and again without end. (#211).\n• The track selection and seek panels were only partly translated in languages other than English. They are now fully translated. (#232).\n• In a managed room, a person who is not an operator could press Play and be told to unpause again, which could never work for them. (#212).\n• Moving to another room with /room now writes a line that names the new room, for you and for the people you left. (#214).\n• A fast swipe from the top or bottom edge, to open the status bar or go home, no longer changes the volume or the brightness. (#137, reported).\n• A tap next to the tabs of the GIF panel no longer hides the room controls.\n• Leaving a room with several quick taps on Yes no longer crashes the app.\n• The home screen no longer crashes the app in a very narrow window, such as a split-screen window at its smallest size.\n• Android: switching dark mode, or changing the font size or the display size, while you are in a room with mpv or ExoPlayer no longer crashes the app.\n• Android: the text menu of a field no longer offers Autofill, because a tap on it could crash the app after the field had closed. Paste still works.\n• iOS: a failed join now says at once whether the server name was not found or the server refused. Before, it waited 10 seconds and gave a general reason. (#227).\n• iOS VLC: a file that cannot load now reports so. (#234).\n• iOS VLC: after a seek, the position could stop moving while the video played on. The app now sees a stopped position and seeks once more. (#233).\n• iOS: the engine picker now describes the engines that iOS has. (#221).\n• Android TV: video now always takes the display path that can carry HDR, also with frosted glass on. (#224).\n• Android TV: while the room controls are hidden, the remote's focus now stays on the video. A D-pad press shows the controls and lands on the play key. (#177, fixed).\n• Desktop: the picture-in-picture key is gone, because it did nothing. (#223). Instead, the room has a full-screen key next to the seek bar. It switches the window between full screen and windowed, as the F key does. (#222).\n\n• macOS: the app now fills the whole window, title bar included. The close, minimize and full-screen buttons sit in the app's top corner, next to the top bar and the message box.\n\nDependency Updates::\n\n• KitePlayer is updated to 0.4.0. It no longer pauses for a moment now and then, as it did in 0.26.0. (#178). It also supports HLS and DASH now, even 360° video.\n• iOS VLC: updated to VLCKit 4.0.0a26.\n• Android: ExoPlayer is updated to Media3 1.12.0-beta01.\n• iOS: the connection library is updated to SwiftNIO 2.105.0.\n• The app is now built with the Kotlin Toolchain instead of Gradle. Nothing changes in how the app works.\n• The ExoPlayer-only APK is reproducible again, so IzzyOnDroid can verify it. The 0.26.0 APK failed that check. (#166).\n• The licence now has an App Store exception to the AGPL, because the app ships on the App Store. (#225).\n\nHelp translate Synkplay on Weblate.",
+          "localizedDescription": "This release is available on Google Play. Not yet available on the App Store.\n\nHighlights::\n\n• Added portrait mode.\n• KitePlayer functions properly on all platforms. Now also supports HLS, DASH, trueHDR, Dolby Vision and 360° video.\n• Background playback support.\n\n• The room opens in the view you used last: landscape, the default, or portrait. The full-screen key turns the room to the other view and keeps that view for the next rooms. It does NOT follow the device rotation. (#243, #249).\n\n• After a reconnect or a new file, a phone that had left the app could pull the whole room back to its old position. It now takes the room's position. (#125).\n• Slightly improved colors and theming across the app. Each theme now builds its accent colours from one scale that stays readable on its background. While a video buffers, the play key turns round and its color moves along that scale.\n• On the home screen, a clock key next to the join key now shows the list of the recent rooms. Before, the recent rooms were a list under the join key.\n\n• Over video, a fading message from another person no longer disappears when your own message, or a message you have already seen, arrives. Each new message starts the fade again. (#162, fixed).\n\n• Changed some of how room messages read, for more fidelity with how Syncplay PC reads. (#216).\n\n• On a server where rooms can see each other, an opposite case also is fixed: the room operator line showed in every room. It now shows only in the operator's own room. (#213).\n\n• In German, Spanish, French, Russian and Chinese, more room messages now use the words of Syncplay PC. (#215).\n• When a server refuses you, for example because the server password is wrong, the room now shows the server's message once and stops trying. Before, it tried to join again and again without end. (#211).\n• The track selection and seek panels were only partly translated in languages other than English. They are now fully translated. (#232).\n• In a managed room, a person who is not an operator could press Play and be told to unpause again, which could never work for them. (#212).\n• Moving to another room with /room now writes a line that names the new room, for you and for the people you left. (#214).\n• A fast swipe from the top or bottom edge, to open the status bar or go home, no longer changes the volume or the brightness. (#137, reported).\n• A tap next to the tabs of the GIF panel no longer hides the room controls.\n• Leaving a room with several quick taps on Yes no longer crashes the app.\n• The home screen no longer crashes the app in a very narrow window, such as a split-screen window at its smallest size.\n• Android: switching dark mode, or changing the font size or the display size, while you are in a room with mpv or ExoPlayer no longer crashes the app.\n• Android: the text menu of a field no longer offers Autofill, because a tap on it could crash the app after the field had closed. Paste still works.\n• iOS: a failed join now says at once whether the server name was not found or the server refused. Before, it waited 10 seconds and gave a general reason. (#227).\n• iOS VLC: a file that cannot load now reports so. (#234).\n• iOS VLC: after a seek, the position could stop moving while the video played on. The app now sees a stopped position and seeks once more. (#233).\n• iOS: the engine picker now describes the engines that iOS has. (#221).\n• Android TV: video now always takes the display path that can carry HDR, also with frosted glass on. (#224).\n• Android TV: while the room controls are hidden, the remote's focus now stays on the video. A D-pad press shows the controls and lands on the play key. (#177, fixed).\n• Desktop: the picture-in-picture key is gone, because it did nothing. (#223). Instead, the room has a full-screen key next to the seek bar. It switches the window between full screen and windowed, as the F key does. (#222).\n\n• macOS: the app now fills the whole window, title bar included. The close, minimize and full-screen buttons sit in the app's top corner, next to the top bar and the message box.\n\nDependency Updates::\n\n• KitePlayer is updated to 0.4.0. It no longer pauses for a moment now and then, as it did in 0.26.0. (#178). It also supports HLS and DASH now, even 360° video.\n• iOS VLC: updated to VLCKit 4.0.0a26.\n• Android: ExoPlayer is updated to Media3 1.12.0-beta01.\n• iOS: the connection library is updated to SwiftNIO 2.105.0.\n• The app is now built with the Kotlin Toolchain instead of Gradle. Nothing changes in how the app works.\n• The ExoPlayer-only APK is reproducible again, so IzzyOnDroid can verify it. The 0.26.0 APK failed that check. (#166).\n• The licence now has an App Store exception to the AGPL, because the app ships on the App Store. (#225).\n\nHelp translate Synkplay on Weblate.",
           "downloadURL": "https://github.com/yuroyami/syncplay-mobile/releases/download/v0.27.0/synkplay-0.27.0-ios.ipa",
           "size": 88719408,
           "minOSVersion": "15.0"
@@ -643,11 +643,11 @@
       "category": "other",
       "versions": [
         {
-          "version": "0.5.2",
-          "date": "2026-11-25T14:17:04Z",
-          "localizedDescription": "SealSkin 0.5.2:\n\nMaintenance release.\n\nCollaboration:\n\n• People in a room. The room's bar has a people button that lists everyone in the room, viewers included, with whether their microphone and camera are on and what input they hold. The controller can hand a collaborator the mouse and keyboard from it. Bugfix: A participant whose camera is off keeps a tile.\n\nFixes:\n\n• With SEALSKIN_AUTO_SIGN_IN=oidc, an application's address such as /app/\u003capp_id\u003e/ is now kept through the identity provider's round trip, so the user lands on that application after signing in rather than on the home page.",
-          "downloadURL": "https://github.com/selkies-project/sealskin/releases/download/0.5.2/sealskin-v0.5.2.ipa",
-          "size": 1743845,
+          "version": "45fc902",
+          "date": "2026-12-02T07:43:10Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/selkies-project/sealskin/releases/download/45fc902/sealskin-v0.5.3.ipa",
+          "size": 1743836,
           "minOSVersion": "26.0"
         }
       ],
@@ -880,7 +880,7 @@
       "bundleIdentifier": "org.masterpiece.player",
       "developerName": "bonninr",
       "subtitle": "An open-source pipe organ sample player compatible with Hauptwerk sample sets",
-      "localizedDescription": "Pipe organ sample player for Hauptwerk-format and GrandOrgue sample sets.:\n\nhttps://github.com/user-attachments/assets/f9e38610-aaf4-4b95-8d1c-e8f7f04b7d77\n\nWatch the demonstration — thirty-three works on nine organs, recorded from the application's own output · programme and credits Watch \"New tested instruments\" — thirty works on fifteen organs, filmed from the running console · programme and credits.\n\nPortable archives for every platform are on the.\n\nthe plugins have archives of their own for Windows, macOS and Linux. The.\n\nMasterpiece plays sampled pipe organs. It reads Hauptwerk-format sample sets and GrandOrgue organs, draws each instrument's own console, and plays it from the mouse, a MIDI keyboard or a full console. It is an independent implementation in C++20 and JUCE, licensed GPL-3.0-only.\n\n• Standalone application, VST3 and LV2 plugins, and an Audio Unit on macOS.",
+      "localizedDescription": "High-performance pipe organ sampler for Hauptwerk, GrandOrgue and jOrgan sample sets.:\n\nhttps://github.com/user-attachments/assets/f9e38610-aaf4-4b95-8d1c-e8f7f04b7d77\n\nWatch the demonstration — thirty-three works on nine organs, recorded from the application's own output · programme and credits Watch \"New tested instruments\" — thirty works on fifteen organs, filmed from the running console · programme and credits.\n\nPortable archives for every platform are on the.\n\nthe plugins have archives of their own for Windows, macOS and Linux. The.\n\nMasterpiece plays sampled pipe organs from Hauptwerk, GrandOrgue and jOrgan sample sets. It draws each instrument's own console and plays it from the mouse, a MIDI keyboard or a full console. Independent implementation in C++20 and JUCE, licensed GPL-3.0-only.\n\n• Formats: standalone application, VST3 and LV2 plugins, Audio Unit on macOS.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/org.masterpiece.player.png",
       "tintColor": "#916838",
       "category": "other",
@@ -893,11 +893,11 @@
       ],
       "versions": [
         {
-          "version": "0.9.0",
-          "date": "2026-11-03T04:46:10Z",
-          "localizedDescription": "Masterpiece 0.9.0 holds our 44-stop reference sample set at 24 bits in 3.0 times less memory with lossless compression and 4.5 times less with its releases streamed, the sound identical to the bit, and opens it from the sample cache in 3.8 s, 11 times faster than decoding it. It brings the console to phones, tablets and hardware through a web console and one control protocol over HTTP, MIDI SysEx and OSC, and adds a full combination action with the combinaison coupler and program couplers, voicing per rank and division with EQ, detune and wind sway, an output stage with compressor, limiter and bass management, a recorder with scores played through the organ, and reorganized menus with Simple and Professional display modes.\n\nNew features:\n\n• Voicing per rank and division: an EQ with ten presets, your own presets and a MIDI button for each, pan and stereo width, attack emphasis, and pipe detune with wind sway (#425, #438, #478, #442, #437).\n• Output stage: compressor, peak limiter, output presets, bass management to a subwoofer channel, and live levels for ranks, divisions and output pairs from MIDI knobs (#697, #460, #477, #430).\n• Combination action: the combinaison coupler, the program couplers at 16′, 8′ and 4′, pistons that can leave the bass and melody couplers alone, and stop changes that can leave held notes alone (#441, #468, #435, #434).\n• Recorder and scores: Record and Play buttons on a console, a score panel engraved from MusicXML and played through the organ, and page turns from a console piston over MIDI (#479, #488, #433).\n• Console events: a ready lamp, quit and power-off buttons, and a button for one temperament (#436).\n\n• Settings archive: export and import of one organ's settings, and of the global ones (#439).\n\nImprovements:\n\n• Menus and settings: reorganized, with Simple and Professional display modes (#632).\n• Render threads: real-time priority and every logical processor, on by default (#533, #606).\n• Loading: a program-wide sample cache, loads that stop before memory runs out, twenty-bit storage, sparse loading with retuned neighbours, and WavPack samples (#659, #618, #459, #456, #626).\n\n• Playing: multiple rank selection with Shift-click and drag, drag across stops, a typed polyphony limit, and a long press for a right-click on touch screens (#664, #663, #661, #511).\n• GrandOrgue sets: every manual can be played (#649).\n• Swell boxes: the closed sound is shaped as the set defines it (#616).\n\nBug fixes:\n\n• Split keyboard: manuals now split on organs without a key count (#689).\n\nThanks to everyone who tested the builds and reported what they heard and saw, in the 0.9.0 test-build thread (#565) and in the issues: ahall41, willeke1234, mdehn38, fabiomancini67, Ignacy110, Philorgue, Giupy93, ppytprs, Anticord, clorens69, tadeuszkubicki56-ship-it, lobodemena-gif, Couperin06, krasnit, sofrowitz, dspears312, JPIL04, dfbustosus, markdomingues and vpoguru.",
-          "downloadURL": "https://github.com/bonninr/masterpiece/releases/download/v0.9.0/masterpiece-0.9.0-ios.ipa",
-          "size": 8872151,
+          "version": "0.10.0",
+          "date": "2026-12-01T20:26:46Z",
+          "localizedDescription": "The OpenPipes project is glad to present Masterpiece 0.10.0. Masterpiece is a pipe organ sample player, compatible with Hauptwerk, GrandOrgue and jOrgan sample sets. It is part of OpenPipes.org, a full-stack Virtual Pipe Organ framework.\n\nAbout this version: Masterpiece 0.10.0 introduces 64-channel output routing with per-division mixing, crossovers and a reverb per output, alongside jOrgan dispositions (55 tested) and GrandOrgue settings import. It also adds a score player, named general levels, a 32-step player's crescendo, MIDI console feedback, recorded tremulant waveforms and reorganized tool windows.\n\nNancy, sample set by Piotr Grabowski.\n\nNew Features:\n\n• Mixer: Up to 64 channels; routing by division, perspective or rank; fader, meter, mute and solo per strip; Output and Division EQ; crossover (80, 1.2k); speaker groups.\n• Output reverbs: One impulse response per output.\n• jOrgan: .disposition files with SoundFonts (.sf2, .sfArk) and skins (#1239, #1244).\n• Open window: Favourites, recent and installed organs; organ versions; package installation with free space (#1264).\n• GrandOrgue import: MIDI mappings, pistons and rank voicing (#1299, #1301).\n• Score player: Repeats, endings, D.C., D.S. and ornaments; jump marks; staff muting; key and console navigation; settings per score (#1268, #1270).\n• General levels: 1 to 10 generals per level, numbered from 0; named generals, divisionals and wide pistons (#1250, #1256, #1265).\n• Player's crescendo: 32 steps from the current registration, for organs that lack a staged crescendo, GrandOrgue sets included (#1288).\n• MIDI feedback: Sends lamps and displays to the console; learns on and off messages in one step and a manual's tabs in turn; sends messages on organ load and unload.\n• Divisionals: Learn once, play on every organ (#1267).\n• Tool windows: Couplers, Tuner and Metronome in the Window menu.\n• Melody split: Plays the top note of a chord as solo on its own manual.\n• Test organ: Simple synthetic organ for audio and MIDI tests, made from the setup wizard.\n• Tremulants: Recorded waveforms; rate and depth drift; waveform cycle count; pitch and swell filter for GrandOrgue sets; notes held through division inputs (#990, #991, #992, #1104, #1118).\n• Wind model: Sets' own bellows figures; moving reservoir boards; wind depth per pipe layer; flow drift per pipe; pipes fall silent with no wind (#995, #1006, #1040, #1120, #1134).\n• Voicing: Parametric EQ, shelf and harmonic level per pipe layer; random tuning error per pipe; voicing desk with every pipe of a rank (#993, #999, #1005, #1049, #1191).\n• Installer: Upgrades and uninstalls organs; the uninstaller removes settings and caches on request (#1165, #1166).\n• Compression levels: Light, Medium, High and Max (#1009).\n\n• Sequencer frames: 000 to 998 always within reach; empty frames show as empty (#1250).\n\nOutputs tab: five outputs, a strip per division and output.\n\nOrgan EQ with the live spectrum.\n\nImprovements:\n\n• Menus: Six menus with a Window menu; tabbed Settings and Organ settings; a? manual link per tab; the last tab per organ (#1290).\n• Console: Up to ten panels; view sizes; status line; played-key highlight; device and channel tooltip per manual (#1290).\n• Combinations: Generals and General Cancel hold what a player can move; fixed combinations keep the blower; generals store and cancel sampled tremulants (#1250, #1255, #1260, #1303).\n• Hauptwerk wiring: Divisions and couplers through division inputs; keyboard division from key wiring; own range for bass and melody couplers (#1254, #1258, #1261, #1302).\n• RAR packages: Reads patches and split sets with their main archive (#1243).\n• Perspectives: More position words; accepts one-letter typos (#1266).\n• Quit prompt: Offers a favourite slot once for an unassigned organ (#1290).\n• Upgrade wizard: Shows the keyboard step once, prefilled with 0.9 channels; the status line names a note that reaches no manual (#1305).\n• MIDI input: RPN and NRPN; controller bitfields; program change ranges for shoes and crescendo; debounce for stops and pistons (#932, #934, #935, #937).\n• Switches: Exclusive switch groups; reed calls on conditional linkages (#780, #955).\n• Loading: Loads only the shown ranks on request; a sample cache per organ (#1045, #1207).\n• Libraries: JUCE 9.0.6, libarchive 3.8.11, WavPack 5.9.0, unarr 1.2.1, cpp-httplib 0.67.0 (#1281, #1289, #1280).\n\nBug Fixes:\n\n• Friesach: Couplers sound their pipes; generals store every stop (#1275, #1303).\n• Düren: Crescendo returns step by step to the starting registration (#1275).\n• Alessandria: General Cancel keeps the fifth division's routing and the blower (#1255).\n• Menus: The click that closes a menu stays in the menu (#1251).\n• GrandOrgue panels: Open at their declared screen size (#1252).\n\nThanks to everyone who tested the dev builds and reported what they heard and saw, in the discussions and the issues: ahall41, JPIL04, willeke1234, puciak, mdehn38, fabiomancini67, Ignacy110, Philorgue, Giupy93, Anticord, krasnit and dspears312.",
+          "downloadURL": "https://github.com/bonninr/masterpiece/releases/download/v0.10.0/masterpiece-0.10.0-ios.ipa",
+          "size": 10457617,
           "minOSVersion": "15.0"
         }
       ],
@@ -969,17 +969,17 @@
       "bundleIdentifier": "me.lampu.lampcord",
       "developerName": "l6t9",
       "subtitle": "A Kotlin Multiplatform Material 3 Discord client",
-      "localizedDescription": "Lampcord:\n\nLampcord is a lightweight Discord client built with Compose Multiplatform for Mobile and Desktop. It aims for a native, fast, and customizable Discord experience without the bloat and heavy memory footprint of Electron or WebViews.\n\nLampcord is in BETA.\n\nThis is still in development and may not be ready for day-to-day use.\n\nAuthentication:\n\n• [x] Password \u0026 token login.\n• [x] Remote QR code login.\n• [x] Multi-account switcher.\n\nMessaging and chat:\n\n• [x] Markdown parsing \u0026 code highlighting.\n• [x] Custom emojis, reactions \u0026 stickers.\n• [x] Message replies \u0026 edit / delete.\n• [x] Message pinning \u0026 thread views.\n• [x] Local message deletion logger.\n• Slash commands \u0026 application options.\n\nVoice and media:\n\n• [x] Voice channels \u0026 in-call controls.\n• [x] Image / video viewer \u0026 audio player.",
+      "localizedDescription": "Lampcord:\n\nLampcord is in BETA.\n\nThis is still in development and may not be ready for day-to-day use.\n\nAuthentication:\n\n• [x] Password \u0026 token login.\n• [x] Remote QR code login.\n• [x] Multi-account switcher.\n\nMessaging and chat:\n\n• [x] Markdown parsing \u0026 code highlighting.\n• [x] Custom emojis, reactions \u0026 stickers.\n• [x] Message replies \u0026 edit / delete.\n• [x] Message pinning \u0026 thread views.\n• [x] Local message deletion logger.\n• Slash commands \u0026 application options.\n\nVoice and media:\n\n• [x] Voice channels \u0026 in-call controls.\n• [x] Image / video viewer \u0026 audio player.\n• [x] Custom status \u0026 activity / rich presence.\n• [x] Video calling \u0026 screen share rendering.\n\nNotifications:\n\n• [x] Android system notifications \u0026 conversation bubbles.\n• [x] Desktop system notifications \u0026 toasts.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/me.lampu.lampcord.png",
       "tintColor": "#7e5dd5",
       "category": "social",
       "versions": [
         {
           "version": "1.0.8",
-          "date": "2026-11-25T02:41:17Z",
-          "localizedDescription": "Automated nightly build generated from commit 20aa2aad4bbace60cca6199df60a682f0d5bfee8 on 2026-11-25 02:41 UTC.\n\nWhat's new:\n\nci: automate AUR package publishing.",
-          "downloadURL": "https://github.com/l6t9/Lampcord/releases/download/v1.0.8-nightly.244/Lampcord.ipa",
-          "size": 37785506,
+          "date": "2026-12-02T01:54:02Z",
+          "localizedDescription": "Automated nightly build generated from commit bd87d8e6035facfe43c723205e95291cc4b4ddf1 on 2026-12-02 01:54 UTC.\n\nWhat's new:\n\nbadges: use the sixth badge as the split-button main half.",
+          "downloadURL": "https://github.com/l6t9/Lampcord/releases/download/v1.0.8-nightly.257/Lampcord.ipa",
+          "size": 38011862,
           "minOSVersion": "17.0"
         }
       ],
@@ -1175,11 +1175,11 @@
       "category": "other",
       "versions": [
         {
-          "version": "2.18.1",
-          "date": "2026-12-01T06:42:52Z",
-          "localizedDescription": "F1567 - Less repeated work when saving Bird Gen snapshots:\n\nKeep compressed durable storage and the existing isolated warm-reader reuse. The native codec now supplies its exact serialized JSON to its own successful write, reusing that string for existing decoded remembering and reporting numeric raw-size metadata without another whole-model serialization.\n\nFour actual progressive updates now perform eight whole-model serializations instead of sixteen. All four compressed, ordered durable receipts and complete downstream fields remain intact. This is a measured reduction in serialization passes, not a claim of twice the speed, half the memory, or proven iPhone white-screen recovery.\n\nDefensive copies, profile/context ownership, byte/CAS guards, freshness, legacy/custom codecs, envelopes, migrations and quota recovery remain required. There is no new cache layer, storage-format change, write coalescing, dropped durable update, provider-budget increase or cache-clearing requirement.\n\nF1568 - More honest heartbeat coverage:\n\nHeartbeat observations now distinguish an owned periodic monitor from time that was not continuously monitored, separately from native lifecycle coverage. Readable logs and exported observations retain that distinction. An active timer is not proof of continuous JavaScript execution or a foreground freeze. The watchdog timeout, gap protection and idle battery policy are unchanged. The owner's app-switch pause is not classified as a demonstrated freeze.\n\nValidation and release boundaries:\n\nActual retained-writer controls use real gzip and durable/read-back storage at small and large sizes. Held persistence/provider inputs and concurrent personal acquisition preserve Back/navigation and retire late publication. Coupled native ownership, envelope, failure and quota controls remain in place. Real Chrome checks the actual Bird Gen reader, complete 1,892-row output and all durable fields; targeted mutations reject lost writes, incorrect snapshot remembering, dishonest monitoring coverage and incomplete output.\n\nThe healthy-source retry fixture uses the existing advancing clock so a calendar month boundary cannot accidentally turn its healthy Mass control into incomplete coverage. Both local and UTC controls pass, and retrying that healthy sibling is mutation-rejected. The release still requires its complete exact-source catalog and six-layout gate; no failed candidate is treated as published.\n\nNative responsiveness, physical paint, white-screen recovery and exact-build owner TestFlight access remain separate device acceptance boundaries.\n\nThe GitHub Release IPA is unsigned and intended for sideloading with AltStore. Signed TestFlight delivery runs separately; upload or Apple processing alone does not establish that the exact build is downloadable by the owner.\n\nThe .ipa below is UNSIGNED and was built by CI from 6f9813d, the commit this Release points at. Sideload with AltStore.",
-          "downloadURL": "https://github.com/WyattHoutz/birding-app/releases/download/v2.18.1/BirdChaser-unsigned.ipa",
-          "size": 143618870,
+          "version": "2.19.0",
+          "date": "2026-12-02T06:01:15Z",
+          "localizedDescription": "Verified publication:\n\nPublished source: 28d9250dceb1081cfcfe84fd588b785d874c87d8. Complete authoritative main-push tests 46801328391.2 pass: 2,872 passes, four explicit platform skips, zero failures/cancellations, plus all six real-Chrome viewport/text profiles. Focused actual consumers and independent mutations cover the scoped changes.\n\nUnsigned publication 46801328648.2 and original signed TestFlight build 705.2 (46820895360.1) are independently downloaded and verified. Both bundles contain all 11,049 unchanged tracked public files from this source, with separately verified generated channel/run identities. Extracted actual Today, Mega, verified-empty Mass, Top 100 Info/count-alert, lower-feed and direct Temp consumers pass in both channels. A later ALREADY_UPLOADED status-only artifact was not substituted for the original signed IPA.\n\nAll four complete galleries, all 164 live PNGs, the attached gallery ZIP, versioned HTML and actual Pages deployment verify.\n\nDownload BirdChaser-unsigned.ipa for a compatible signing/sideloading workflow; it is not directly installable unsigned.\n\nExact-installed-build Today/Bird Gen responsiveness, lower-feed/photo timing and valid-empty-page acceptance remain open. Desktop callback/geometry evidence does not establish native CPU, memory-pressure, compositor or white-screen recovery. The broader Responsive Loading rollout is not marked complete.\n\nUnsigned IPA SHA-256: deaaeb1e55cb443f9cb4edf9a0c4cf01deecf6308d1f14262eba43a01f5fa863.\n\nOriginal signed IPA SHA-256: 53355b58bd6f931e330dcc58d50839350595bb817d852ffe57369381bf8360bd.",
+          "downloadURL": "https://github.com/WyattHoutz/birding-app/releases/download/v2.19.0/BirdChaser-unsigned.ipa",
+          "size": 143622462,
           "minOSVersion": "15.0"
         }
       ],
@@ -1363,7 +1363,7 @@
       "name": "SunPad",
       "bundleIdentifier": "com.sunpad.SunPad",
       "developerName": "chrissotraidis",
-      "subtitle": "Super Mario Sunshine on iPhone, iPad, Apple Silicon Mac, and tVOS through static recompilation and Metal",
+      "subtitle": "Super Mario Sunshine on iPhone and iPad, running the game's decompiled code natively",
       "localizedDescription": "SunPad:\n\nSuper Mario Sunshine on iPhone and iPad, running the game's decompiled code natively. SunPad brings touch controls, controller support, rumble and local game-image import to the Super Mario Sunshine decompilation. Supply your own supported copy of the game.\n\nSince 0.4.0, SunPad's engine is sms-pc-port by chasem-dev and contributors (MIT), which compiles the Super Mario Sunshine decompilation (from doldecomp/sms, CC0) as native code. SunPad keeps a maintained fork on the sunpad branch that adds an embedded build for Apple apps, and draws through MoltenVK to Metal. SunPad provides the iPhone and iPad app. See full credits, including AI and artwork provenance.\n\nSunPad 0.3.x ran a different engine: the game's PowerPC code translated ahead of time on a Dolphin-derived runtime (ModernGekko). The legacy engine record describes it and how to bring it back.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.sunpad.SunPad.png",
       "tintColor": "#43839f",
@@ -1434,11 +1434,11 @@
       ],
       "versions": [
         {
-          "version": "2.2.0",
-          "date": "2026-07-19T09:59:41Z",
-          "localizedDescription": "What's new::\n\n• Enjoy Picture in Picture, playback speeds from 0.5x to 2x, audio and subtitle track selection, precise seeking, and system media controls.\n• Take playback to a bigger screen with AirPlay or a compatible player discovered on your local network.\n\n• Select and share multiple completed files or entire folders in one go.\n\nImprovements::\n\n• Refreshed the interface for iOS 26, with Liquid Glass styling, cleaner dialogs, and more polished navigation.\n\n• Improved media previewing so iTorrent can offer the best available player for each file.\n\n• Expanded and refined translations across all supported languages.\n\nFixes::\n\n• Fixed cases where magnet links could be saved incorrectly.\n• Fixed a startup race condition that could interfere with launching the app or completing initial setup.\n• Fixed toolbars and navigation behaving incorrectly in iPad split-screen mode.\n\n• Fixed torrent details sometimes getting stuck in a continuous update loop.",
-          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.2.0-1/iTorrent.ipa",
-          "size": 24288935,
+          "version": "2.3.0",
+          "date": "2026-12-01T13:25:01Z",
+          "localizedDescription": "What’s new::\n\n• iPhone Duo support.\n• iPhone Duo oriented VLC mode, in tabletop mode, watch on the top half and keep VLC’s playback controls within reach on the bottom half.\n• Pinch to fill. Pinch out in VLC to fill the screen, then pinch in to fit the whole picture again.\n• Tamil and Turkish are now available in iTorrent.\n\nImprovements::\n\n• Polished navigation and toolbars for iOS 27.\n\n• Updated libtorrent to 2.1.2.\n• Improved Picture in Picture and AirPlay playback in VLC.\n\nFixes::\n\n• Fixed crashes when browsing torrent files or managing trackers.",
+          "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
+          "size": 25073464,
           "minOSVersion": "16.0"
         }
       ],
@@ -1701,8 +1701,8 @@
       "versions": [
         {
           "version": "1.1.0",
-          "date": "2026-12-01T06:26:26Z",
-          "localizedDescription": "Built from a9b74ce on main. Windows: HandTracker--portable.exe (no install). Mac: HandTracker--mac-arm64.dmg (Apple silicon) or HandTracker--mac-x64.dmg (Intel); the first time, open it from System Settings → Privacy \u0026 Security → Open Anyway. Linux: hand-tracker_amd64.deb (sudo apt install ./hand-trackeramd64.deb). Raspberry Pi 4/5 and other 64-bit ARM Linux: hand-trackerarm64.deb. Android: HandTracker-.apk. iPhone and iPad: HandTracker--ios-unsigned.ipa, installed with Sideloadly or AltStore and your Apple ID (re-install every 7 days with a free Apple ID). Chrome (the hand mouse for web pages): HandTracker--chrome-extension.zip, unzipped and loaded in chrome://extensions with Developer mode on (Load unpacked). Apps of their own, for each of these the same way: Hand Mouse (the hand mouse alone): HandMouse-; Remote Recording (controlling camera rigs, or being one): RemoteRecording-; Recording Converter (opening and converting recordings and videos): RecordingConverter-; Cluster (your Raspberry Pis in one place: health, camera rigs, updates; each Pi joins with cluster/setup.sh): Cluster-* (Windows, Mac, Linux, Android, iPhone; PiCluster-*.apk and .ipa are the same, for phones whose Cluster app is from before its rename); on Linux hand-mouse.deb, remote-recording_.deb, recording-converter_.deb and hand-tracker-cluster_.deb.",
+          "date": "2026-12-01T22:55:25Z",
+          "localizedDescription": "Built from 026c678 on main. Windows: HandTracker--portable.exe (no install). Mac: HandTracker--mac-arm64.dmg (Apple silicon) or HandTracker--mac-x64.dmg (Intel); the first time, open it from System Settings → Privacy \u0026 Security → Open Anyway. Linux: hand-tracker_amd64.deb (sudo apt install ./hand-trackeramd64.deb). Raspberry Pi 4/5 and other 64-bit ARM Linux: hand-trackerarm64.deb. Android: HandTracker-.apk. iPhone and iPad: HandTracker--ios-unsigned.ipa, installed with Sideloadly or AltStore and your Apple ID (re-install every 7 days with a free Apple ID). Chrome (the hand mouse for web pages): HandTracker--chrome-extension.zip, unzipped and loaded in chrome://extensions with Developer mode on (Load unpacked). Apps of their own, for each of these the same way: Hand Mouse (the hand mouse alone): HandMouse-; Remote Recording (controlling camera rigs, or being one): RemoteRecording-; Recording Converter (opening and converting recordings and videos): RecordingConverter-; Cluster (your Raspberry Pis in one place: health, camera rigs, updates; each Pi joins with cluster/setup.sh): Cluster-* (Windows, Mac, Linux, Android, iPhone; PiCluster-*.apk and .ipa are the same, for phones whose Cluster app is from before its rename); on Linux hand-mouse.deb, remote-recording_.deb, recording-converter_.deb and hand-tracker-cluster_.deb.",
           "downloadURL": "https://github.com/alexandermulholland92/hand-tracker/releases/download/latest-build/HandMouse-1.1.0-ios-unsigned.ipa",
           "size": 14848861,
           "minOSVersion": "15.0"
@@ -1987,12 +1987,12 @@
       ],
       "versions": [
         {
-          "version": "1.1.8",
-          "date": "2026-11-28T20:50:57Z",
-          "localizedDescription": "Version 1.1.8.\n\n• Security hardening for sync responses and folder imports.\n• Fixed list, quote and heading actions when the cursor is at the very start of a note.\n• More reliable cleanup of network connections after sync.",
-          "downloadURL": "https://github.com/rizzonicola/Scripta/releases/download/v1.1.8/Scripta-ios-unsigned.ipa",
-          "size": 12678260,
-          "minOSVersion": "14.0"
+          "version": "1.1.9",
+          "date": "2026-12-01T15:48:22Z",
+          "localizedDescription": "Version 1.1.9.\n\n• Flutter 3.50.1 migration.\n• Selection, scrolling and import fixes.",
+          "downloadURL": "https://github.com/rizzonicola/Scripta/releases/download/v1.1.9/Scripta-ios-unsigned.ipa",
+          "size": 13092428,
+          "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {
@@ -2929,9 +2929,9 @@
       "screenshotURLs": [
         "https://cdn.jsdelivr.net/gh/DonutWare/Fladder@develop/assets/marketing/screenshots/Mobile/Dashboard.png",
         "https://cdn.jsdelivr.net/gh/DonutWare/Fladder@develop/assets/marketing/screenshots/Mobile/Details.png",
-        "https://cdn.jsdelivr.net/gh/DonutWare/Fladder@develop/assets/marketing/screenshots/Mobile/Details_2.png",
         "https://cdn.jsdelivr.net/gh/DonutWare/Fladder@develop/assets/marketing/screenshots/Mobile/Favourites.png",
-        "https://cdn.jsdelivr.net/gh/DonutWare/Fladder@develop/assets/marketing/screenshots/Mobile/Library.png"
+        "https://cdn.jsdelivr.net/gh/DonutWare/Fladder@develop/assets/marketing/screenshots/Mobile/Library.png",
+        "https://cdn.jsdelivr.net/gh/DonutWare/Fladder@develop/assets/marketing/screenshots/Mobile/Settings.png"
       ],
       "versions": [
         {
@@ -3219,7 +3219,7 @@
       "bundleIdentifier": "io.github.twoplay.stashtube",
       "developerName": "Two-Play",
       "subtitle": "StashTube is a mobile client for Stash on iOS and Android, built with Flutter. It feels like the YouTube app",
-      "localizedDescription": "StashTube feels like the YouTube app: a feed with large thumbnails, a miniplayer that keeps playing while you browse, performers and studios as \"channels\", short portrait videos in a vertical Shorts feed and scene markers as looping \"Loops\". It talks to your own Stash server through its GraphQL API and plays the streams directly.\n\nStashTube connects only to the Stash server you enter. It has no account, no analytics and no other services. It is not affiliated with the Stash project.\n\nIt is in beta:\n\nSigned Android builds are on the releases page; on iOS it's available through TestFlight or AltStore/SideStore (see iOS). After an update the app shows what's new once.\n\nWatching:\n\n• Feed with sort chips, filters (tags, rating, length, resolution) and Stash's saved filters.",
+      "localizedDescription": "Website and documentation: two-play.github.io/StashTube (English and German).\n\nStashTube feels like the YouTube app: a feed with large thumbnails, a miniplayer that keeps playing while you browse, performers and studios as \"channels\", short portrait videos in a vertical Shorts feed and scene markers as looping \"Loops\". It talks to your own Stash server through its GraphQL API and plays the streams directly.\n\nStashTube connects only to the Stash server you enter. It has no account, no analytics and no other services. It is not affiliated with the Stash project.\n\nIt is in beta:\n\nSigned Android builds are on the releases page; on iOS it's available through TestFlight or AltStore/SideStore (see iOS). After an update the app shows what's new once.\n\nWatching:\n\n• Feed with sort chips, filters (tags, rating, length, resolution) and Stash's saved filters.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/io.github.twoplay.stashtube.png",
       "tintColor": "#357de0",
       "category": "other",
@@ -3233,10 +3233,10 @@
       "versions": [
         {
           "version": "1.0.0",
-          "date": "2026-11-19T22:18:38Z",
-          "localizedDescription": "• Gallery videos, clips as shorts, sticky filters, back to top.",
-          "downloadURL": "https://github.com/Two-Play/StashTube/releases/download/v1.0.0-beta.10/stashtube-v1.0.0-beta.10-11.ipa",
-          "size": 23996705,
+          "date": "2026-12-01T22:30:17Z",
+          "localizedDescription": "• CI: upload test coverage to Codacy.\n\n• Manage the library and the server from the app (Epic 18).",
+          "downloadURL": "https://github.com/Two-Play/StashTube/releases/download/v1.0.0-beta.11/stashtube-v1.0.0-beta.11-12.ipa",
+          "size": 24173297,
           "minOSVersion": "15.0"
         }
       ],
@@ -3428,11 +3428,11 @@
       ],
       "versions": [
         {
-          "version": "0.1.87",
-          "date": "2026-11-06T09:03:45Z",
-          "localizedDescription": "Added:\n\n• Experimental Generation 3 script execution and field integration: NPC dialogue, signs, coordinate triggers, scripted movement, object locks and ordinary map warps. Generation 3 is still not playable.\n\nUpdating this release:\n\n• No reimport is needed. Saves are preserved.\n\nWhich file:\n\nEvery download is one file. sha256sums.txt covers all of them.\n\nFirst launch:\n\n• Windows may show a blue \"Windows protected your PC\" box, because the build is not signed by a paid certificate. Click More info, then Run anyway.\n• macOS: the app is ad-hoc signed and not notarized, so double-clicking it is refused. Right-click the app, choose Open, then Open again. Only the first launch needs this.\n• Linux: chmod +x pokerecomp-0.1.87-linux-x86_64 and run it.\n• Android: your phone will ask you to allow installing from this source.\n• Switch: extract the zip at the root of your microSD, so the file lands at switch/pokerecomp.nro, and launch pokerecomp from the homebrew menu. It needs a console that already runs homebrew; nothing here installs one.\n\nUpdating:\n\nThe launcher's about page tells you when a newer release exists. It does not install it: download the new file and replace the old one. Your saves are kept separately and survive it, on every platform.",
-          "downloadURL": "https://github.com/Decryptu/pokerecomp/releases/download/v0.1.87/pokerecomp-0.1.87-ios.ipa",
-          "size": 26463227,
+          "version": "0.1.88",
+          "date": "2026-12-01T22:09:55Z",
+          "localizedDescription": "Added:\n\n• The experimental Generation 3 field preview now accepts live movement and interactions, opens the START menu, and runs Pokémon Center healing, map transitions, and wild encounter triggers.\n• The Generation 3 field model now supports fishing, Sweet Scent, Rock Smash encounters, Dig, Escape Rope, and Teleport to the last heal point. Generation 3 remains experimental and is still unplayable from the launcher.\n\nUpdating this release:\n\n• Reimport Generation 3 cartridges to refresh their script caches. Game Boy and Game Boy Color imports remain compatible, and saves are preserved.\n\nWhich file:\n\nEvery download is one file. sha256sums.txt covers all of them.\n\nFirst launch:\n\n• Windows may show a blue \"Windows protected your PC\" box, because the build is not signed by a paid certificate. Click More info, then Run anyway.\n• macOS: the app is ad-hoc signed and not notarized, so double-clicking it is refused. Right-click the app, choose Open, then Open again. Only the first launch needs this.\n• Linux: chmod +x pokerecomp-0.1.88-linux-x86_64 and run it.\n• Android: your phone will ask you to allow installing from this source.\n• Switch: extract the zip at the root of your microSD, so the file lands at switch/pokerecomp.nro, and launch pokerecomp from the homebrew menu. It needs a console that already runs homebrew; nothing here installs one.\n\nUpdating:\n\nThe launcher's about page tells you when a newer release exists. It does not install it: download the new file and replace the old one. Your saves are kept separately and survive it, on every platform.",
+          "downloadURL": "https://github.com/Decryptu/pokerecomp/releases/download/v0.1.88/pokerecomp-0.1.88-ios.ipa",
+          "size": 26611952,
           "minOSVersion": "15.0"
         }
       ],
@@ -3850,11 +3850,11 @@
       "category": "other",
       "versions": [
         {
-          "version": "1.0.2",
-          "date": "2026-11-20T12:54:09Z",
+          "version": "1.0.3",
+          "date": "2026-12-01T20:43:35Z",
           "localizedDescription": "Installed copies update to this version automatically the next time they open.",
-          "downloadURL": "https://github.com/felixgoff/RustRadar/releases/download/v1.0.2/RustRadar_1.0.2.ipa",
-          "size": 36890998,
+          "downloadURL": "https://github.com/felixgoff/RustRadar/releases/download/v1.0.3/RustRadar_1.0.3.ipa",
+          "size": 36890767,
           "minOSVersion": "15.0"
         }
       ],
@@ -4306,11 +4306,11 @@
       "category": "other",
       "versions": [
         {
-          "version": "0.37.0",
-          "date": "2026-12-01T04:10:16Z",
-          "localizedDescription": "Offdesk Dev v0.37.0: every component at 0.37.0, built from the same commit.",
-          "downloadURL": "https://github.com/zalify/offdesk/releases/download/v0.37.0/offdesk-0.37.0.ipa",
-          "size": 11192134,
+          "version": "0.38.0",
+          "date": "2026-12-01T10:01:29Z",
+          "localizedDescription": "Offdesk Dev v0.38.0: every component at 0.38.0, built from the same commit.",
+          "downloadURL": "https://github.com/zalify/offdesk/releases/download/v0.38.0/offdesk-0.38.0.ipa",
+          "size": 11194619,
           "minOSVersion": "15.0"
         }
       ],
@@ -4345,11 +4345,11 @@
       ],
       "versions": [
         {
-          "version": "1.2.2",
-          "date": "2026-11-13T01:22:57Z",
-          "localizedDescription": "Improved:\n\n• Simplified Mac and iOS task lists and media details with lighter grouped rows, concise status signals, and fewer repeated statistics.\n• Moved audio-track information, subtitle counts, and processing-stage details into an on-demand media panel while keeping active progress and retry controls available.\n• Redesigned iOS iCloud settings with native form sections, vertical sync statistics, and better handling of long folder names.\n• Applied Mac accent tinting to the main content background while keeping cards, floating controls, and the sidebar neutral.\n• Isolated progress updates within individual media rows and reused a single sync-state snapshot per list update.\n\nFixed:\n\n• Restored mouse interaction with Mac task deletion and ordering controls.\n• Prevented errors from one task appearing in another task's details, and kept execution errors separate from sync publication failures.\n• Fixed iOS error expansion and retry controls triggering media navigation, and kept long titles stable when expanding errors.\n• Kept the Mac proofreading video's black background within the video area so it no longer covers the window toolbar.\n\nDownloads:\n\n• macOS 15+: Voxline-1.2.2.zip (x86_64 arm64; ad-hoc signed; not notarized).\n• iOS / iPadOS 18+: Voxline-iOS-1.2.2.ipa (unsigned; sign with AltStore, SideStore or Xcode).\n\nKeep the same signing account and Bundle ID when reinstalling the IPA to preserve app data.",
-          "downloadURL": "https://github.com/yamakze/Voxline/releases/download/v1.2.2/Voxline-iOS-1.2.2.ipa",
-          "size": 6530646,
+          "version": "1.3.0",
+          "date": "2026-12-02T01:23:17Z",
+          "localizedDescription": "Improved:\n\n• Reduced subtitle segmentation work and limited playback and processing updates to the relevant proofreading views.\n• Moved the final coordinated write for original media off the main thread during iCloud sync.\n• On Mac, use ⌘N to create a task and ⌘T to open a new tab.\n\nFixed:\n\n• Keep iOS embedded-subtitle exports in separate temporary folders so exports with the same name do not overwrite each other.\n• Reserve the local Whisper model from the start of transcription through inference to prevent overlapping model operations.\n• Fixed the Mac build script on the Bash version shipped with macOS.\n\nDownloads:\n\n• macOS 15+: Voxline-1.3.0.zip (x86_64 arm64; ad-hoc signed; not notarized).\n• iOS / iPadOS 18+: Voxline-iOS-1.3.0.ipa (unsigned; sign with AltStore, SideStore or Xcode).\n\nKeep the same signing account and Bundle ID when reinstalling the IPA to preserve app data.",
+          "downloadURL": "https://github.com/yamakze/Voxline/releases/download/v1.3.0/Voxline-iOS-1.3.0.ipa",
+          "size": 6529239,
           "minOSVersion": "18.0"
         }
       ],
@@ -4690,11 +4690,11 @@
       "category": "social",
       "versions": [
         {
-          "version": "1.4.1",
-          "date": "2026-11-17T15:42:41Z",
-          "localizedDescription": "Improvements:\n\n• Allowed long pressing to do what only a right click did, such as opening the pop-up editor and removing custom GUI elements.\n• Allowed keeping the desktop data folder in another location through a junction or symbolic link.\n• Improved signing in again to external storage.\n• Improved Sync server sync performance, and a brief connection failure no longer shows a warning.\n\nFixes:\n\n• Fixed presets, prompts, trigger scripts, and similar lists not being reorderable by touch.\n• Fixed some Lua scripts with many local variables failing to run.\n• Fixed the message menu needing two taps to open after a tap elsewhere closed it.\n• Fixed bookmark, branch, and similar menu items on the first message causing errors.\n• Fixed the HypaV3 translate buttons not responding to a mouse in the desktop app on touch screens.\n\n• Fixed sync error notices and resuming when several external storages are used.\n• Fixed Lua scripts occasionally losing their global variables after a timeout.\n• Fixed a duplicate Close Window item in the macOS menu bar.",
-          "downloadURL": "https://github.com/rsyumi/RisuNest/releases/download/app-v1.4.1/RisuNest-1.4.1-ios-aarch64-unsigned.ipa",
-          "size": 79067784,
+          "version": "1.5.0",
+          "date": "2026-12-01T16:30:39Z",
+          "localizedDescription": "New Features:\n\n• Applied RisuAI v2026.10.295 changes.\n• Added updating characters and modules from a new version.\n\n• Added folder settings and text folder icons.\n• Added importing several files at once through drag and drop, opening files, and more.\n\nImprovements:\n\n• Bind Persona now also shows the current persona's note.\n• Improved how Lua errors are shown.\n• Improved image transfer performance in backup, restore, and sync.\n• Improved the progress display while restoring a RisuNest backup.\n\nFixes:\n\n• Fixed character or module HTML covering the sidebar.\n\n• Fixed paused sync resuming when the app was restarted after a restore.\n\n• Fixed line breaks being saved as CRLF when using the pop-up editor on Windows.\n\n• RisuAI v2026.10.295 변경 사항 반영.",
+          "downloadURL": "https://github.com/rsyumi/RisuNest/releases/download/app-v1.5.0/RisuNest-1.5.0-ios-aarch64-unsigned.ipa",
+          "size": 79820825,
           "minOSVersion": "16.4"
         }
       ],
@@ -4839,7 +4839,7 @@
       "subtitle": "A better Twitch experience for iOS",
       "localizedDescription": "TwitchPlusK is a tweak for the official Twitch iOS app. It keeps the native app and adds a fully customizable chat, 7TV/BTTV/FFZ emotes, adblock, Channel Points Auto Claim, OLED mode and more.\n\nAvailable in ENGLISH and FRENCH from the Settings menu.\n\nChat and emotes:\n\n• Reveal deleted messages and view timeout durations or permanent ban labels.\n• Access 7TV, BTTV, and FFZ emotes through a dedicated emote picker.\n• Search emotes, manage favorites, and import favorites from PC.\n\nAd blocking:\n\n• Proxy — block stream ads through a default or custom proxy.\n• Local (VAFT) — block stream ads without a video proxy.\n• Proxy + Local (VAFT) — combine a stream relay with local ad blocking.\n• Use a separate emote proxy on networks that block emote services.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/tv.twitch.twitch.png",
-      "tintColor": "#8e44f8",
+      "tintColor": "#af499a",
       "category": "other",
       "screenshotURLs": [
         "https://cdn.jsdelivr.net/gh/Knoks1111/TwitchPlusK@main/Assets/01-live-chat-and-subscriptions.png",
@@ -4850,11 +4850,11 @@
       ],
       "versions": [
         {
-          "version": "2.0.5",
-          "date": "2026-11-29T00:28:44Z",
-          "localizedDescription": "TwitchPlusK release info:\n\n• Twitch app version: 32.0.\n• Full changelog: CHANGELOG.md.\n\nAdded:\n\n• Added an optional native Liquid Glass mode on iOS 26 and later, available in Tab Bar \u0026 Launch settings.\n\nChanged:\n\n• Refined settings visual with rounder sections, wider switches, and an updated back button when Liquid Glass is off.\n• Reworked Channel Points Auto Claim to react to Twitch’s bonus events.\n• Simplified channel detection and reduced unnecessary work when opening streams.\n• Rebuilt player controls, playback gestures, and rotation lock with simpler player detection and fewer view scans.\n\nFixes:\n\n• Fixed slow loading of badges, emotes, and icons when joining a stream by registering AdBlock defaults only once per launch.\n• Fixed a potential crash when opening the emote picker while subscription goals were hidden.\n• Fixed the black gap behind the Liquid Glass tab bar on the React Native Home feed.\n• Fixed channel detection when opening a React Native live stream from Search.\n• Fixed the video stats panel disappearing when player controls auto-hide.",
-          "downloadURL": "https://github.com/Knoks1111/TwitchPlusK/releases/download/twitchplusk-v2.0.5-twitch-32.0/tpK-2.0.5-Twitch-32.0.ipa",
-          "size": 196955253,
+          "version": "2.0.6",
+          "date": "2026-12-02T03:47:49Z",
+          "localizedDescription": "TwitchPlusK release info:\n\n• Twitch app version: 32.3.\n• Full changelog: CHANGELOG.md.\n\nAdded:\n\n• Added support for Twitch 32.3.\n\nChanged:\n\n• Redesigned player feedback for volume, brightness, and rotation lock, with adaptive sizing and Liquid Glass on supported iOS versions.\n• Removed a repetitive text-entry warning from the emote picker logs.\n\nFixes:\n\n• Fixed OLED backgrounds for settings tooltips.\n• Fixed gray backgrounds in OLED mode on native sheets, including emote cards and the video quality menu.\n• Fixed the black gap behind the tab bar on the React Native Home feed.\n• Fixed the double outline on the settings back button by using the native button on iOS 26 and later.\n\nDeleted:\n\n• Removed the Liquid Glass toggle because Twitch now enables Liquid Glass by default.",
+          "downloadURL": "https://github.com/Knoks1111/TwitchPlusK/releases/download/twitchplusk-v2.0.6-twitch-32.3/tpK-2.0.6-Twitch-32.3.ipa",
+          "size": 197509627,
           "minOSVersion": "16.4"
         }
       ],
@@ -5536,11 +5536,11 @@
       ],
       "versions": [
         {
-          "version": "0.0.5",
-          "date": "2026-11-14T12:11:48Z",
-          "localizedDescription": "• feat: add YouTube comment section for songs (#20).",
-          "downloadURL": "https://github.com/SwiftyMedia/Trop/releases/download/v0.0.5/Trop.ipa",
-          "size": 35924605,
+          "version": "0.0.6",
+          "date": "2026-12-01T16:12:32Z",
+          "localizedDescription": "• feat: playlist reorder, watch history, search suggestions, artist shelves, and UI fixes.",
+          "downloadURL": "https://github.com/SwiftyMedia/Trop/releases/download/v0.0.6/Trop.ipa",
+          "size": 36160954,
           "minOSVersion": "26.2"
         }
       ],
@@ -5801,7 +5801,7 @@
       "bundleIdentifier": "com.zanzibarr.zanzibarr",
       "developerName": "envermeister",
       "subtitle": "Zanzibarr streams NZB content from Usenet without downloading — instant start, true seek, PAR2 repair, Dolby Vision. Windows · macOS · iOS · Linux · Android · Google TV · Samsung Tizen · LG WebOS",
-      "localizedDescription": "Zanzibarr turns Usenet into your personal streaming library. Point it at any .nzb and the video starts playing in seconds — no download queue, no waiting for the full file, no disk space sacrificed. Scrub to the final scene of a 4K remux before the first act would have finished downloading. It feels like magic; it's really just a very disciplined engine.\n\nNew in v2.1:\n\n• Native Samsung Tizen and LG webOS TV — Tizen 6.0, separate Tizen 10/2026 and webOS 26 Re:New+ packages use each platform's native video player with the same lazy Rust engine, D-pad controls, shared search/history, episode queue and SRT/WebVTT subtitles. The TPKs are test-signed and the IPK is a test-development package; physical-device validation is pending.",
+      "localizedDescription": "Zanzibarr turns Usenet into your personal streaming library. Point it at any .nzb and the video starts playing in seconds — no download queue, no waiting for the full file, no disk space sacrificed. Scrub to the final scene of a 4K remux before the first act would have finished downloading. It feels like magic; it's really just a very disciplined engine.\n\nNew in v2.2:\n\n• First-segment playback regression fixed — a cache-hit no longer holds the NNTP cache mutex while scheduling prefetch. The v2.1 startup deadlock that could leave playback stuck on “Fetching first segment / Learning layout” is covered by a timeout regression test.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.zanzibarr.zanzibarr.png",
       "tintColor": "#a06442",
       "category": "entertainment",
@@ -5814,11 +5814,11 @@
       ],
       "versions": [
         {
-          "version": "2.1",
-          "date": "2026-11-26T08:25:41Z",
-          "localizedDescription": "Zanzibarr v2.1 — native Samsung Tizen and LG webOS TV:\n\nZanzibarr v2.1 brings the lazy Usenet streaming engine to Samsung Tizen TV and LG webOS 26 Re:New+, using each platform's native video player rather than libmpv. Desktop and mobile continue to use media_kit/libmpv.\n\nNative TV packages:\n\nThe CI TPKs are signed with a disposable test profile, not production credentials. The webOS IPK is a test-development package. Store submission and production signing remain separate release steps.\n\nOne engine, native TV playback:\n\n• The same Rust NZB/NNTP/yEnc/RAR/7z/PAR2 engine and lazy localhost Range server drives playback; only watched ranges are fetched.\n• Newznab, Prowlarr/NZBHydra2 and Easynews search, health badges, recent/saved searches, episode selection, natural-order queue, Up next and watch history are available in the shared TV interface.\n• OpenSubtitles SRT and WebVTT files can be rendered by Flutter over the native video plane.\n• Search, settings and playback controls are D-pad accessible.\n• Tizen supports native audio-track enumeration/selection, saved language preference and per-stream volume. webOS uses the platform default audio track and TV system volume.\n\nToolchain and package integrity:\n\n• Tizen 6.0 and Tizen 10 use separate rootstraps and compiler lines. The 2026 package uses the public tizen-10.0-device.core rootstrap and GCC 14.2 as required by Samsung's 2026 SDK guidance.\n• Both Tizen engines statically resolve unrar's C++ runtime through an archive-only native search directory. Independent readelf checks confirmed ELF32/ARM, soft-float ABI, the correct SONAME and no dynamic libstdc++ dependency.\n• The webOS engine carries the exact LG NDK libstdc++.so.6 beside it and resolves that sibling through an $ORIGIN RPATH. The runtime is explicitly included in the FFI bundle installed into the IPK.\n\nFollow-up fixes:\n\n• Keyboard only on confirmation. Android TV provider, indexer, OpenSubtitles and search text fields keep D-pad focus without opening the IME; OK enables editing and opens the keyboard for that field, and leaving the field closes editing. Touch and ordinary desktop/mobile text input keep their existing behavior.\n\nVerification and remaining device tests:\n\n• 334 Rust tests and 289 Flutter tests plus 9 skips, with Clippy and Flutter analysis clean.\n\n• Both isolated TV dependency profiles and both SDK analyzers pass.\n• Package and ABI checks do not replace hardware testing. Physical Samsung/LG installation, NNTP credentials, playback, seek, subtitle rendering, codec/HDR behavior and remote-control validation remain required before store submission.\n• No physical Mi Box S 3rd Gen or live-provider A/B playback test has been performed for the low-memory profile. Dolby Vision/HDR mode selection and GPU reshaping are unchanged; their behavior on the reporter's 2 GB device still requires on-device validation with representative content.",
-          "downloadURL": "https://github.com/envermeister/Zanzibarr/releases/download/v2.1/zanzibarr-ios-unsigned.ipa",
-          "size": 23482137,
+          "version": "2.2",
+          "date": "2026-12-01T14:52:50Z",
+          "localizedDescription": "Zanzibarr v2.2 — desktop tabs, browser handoff and first-segment fix:\n\nZanzibarr v2.2 fixes the v2.1 first-segment playback regression and introduces desktop multi-tab playback, external-browser handoff and native video-processing controls. It also includes all v2.1 native TV, low-memory, archive and subtitle improvements.\n\nFirst-segment playback regression fixed:\n\n• A cache hit no longer holds the NNTP cache mutex while scheduling prefetch. The v2.1 path could self-deadlock when mpv requested the segment cached during startup, leaving the local Range response without a body.\n• The fix is platform-independent and addresses the macOS/Linux “Fetching first segment / Learning layout” stall. A timeout regression test covers the exact cache-hit path, and the contributor also verified real NZB playback with the patched Linux library.\n\nDesktop multi-tab playback:\n\n• Open up to four independent player tabs from search, including the right-click Open in new tab action.\n• Every tab owns its Rust stream session, position and history. Duplicate NZBs focus the existing tab instead of creating competing sessions.\n• Background tabs pause and resume only if they were playing or starting. Closing a tab stops only that tab's server and tasks.\n• Tabs receive a deterministic per-tab share of the saved NNTP connection limit instead of creating an unbounded N× pool.\n• Streaming and repair APIs now use session-ID maps instead of cancelling older sessions. HDR10+ detection is session-scoped, same-NZB repairs are guarded and history/watched mutations are serialized.\n\nOpen in Browser:\n\n• The player toolbar opens the active stream in Chrome, Brave or another external browser using only its loopback 127.0.0.1 URL.\n• Local playback pauses while the Rust range server stays available for browser seeking. The token-bearing LAN/cast URL is never shared.\n• Codec support depends on the browser. MP4/H.264 is the safest path; MKV/HEVC/AV1/TrueHD/DTS playback is not guaranteed. The URL stops working when its player tab closes.\n\nNative video processing:\n\n• Existing quality upscaling remains available.\n• The tuning dialog adds bounded sharpening and mpv display-sync frame interpolation. This is not motion-compensated Framegen/minterpolate and does not replace the Dolby Vision filter graph.\n\nIncluded from v2.1:\n\n• Native Samsung Tizen 6.0, separate Tizen 10/2026 and LG webOS 26 Re:New+ packages with the same lazy Rust engine and native video players.\n• Low-memory Android TV playback, bounded lazy prefetch, app-wide playback defaults and OK-to-edit TV text fields.\n• Multi-source search, health badges, episode queue, OpenSubtitles, multiple accounts, recent/saved searches and runtime HDR10+ detection.\n\nPackages:\n\nThe Tizen TPKs use a disposable test signing profile, not production credentials. The webOS IPK is a test-development package. Physical Samsung/LG installation, playback, codec/HDR behavior and remote-control validation remain pending; custom-libmpv codec, Dolby Vision and Smart Canvas claims from desktop/mobile do not automatically carry over to native TV players.\n\nVerification and remaining device tests:\n\n• 339 Rust tests and 299 Flutter tests plus 9 skips, with Clippy and Flutter analysis clean.\n\n• Package and offline tests do not replace physical playback validation. Multi-tab performance, browser codec coverage, interpolation quality, live-provider behavior and Samsung/LG installation still require device testing.",
+          "downloadURL": "https://github.com/envermeister/Zanzibarr/releases/download/v2.2/zanzibarr-ios-unsigned.ipa",
+          "size": 23498869,
           "minOSVersion": "13.0"
         }
       ],
@@ -5988,7 +5988,7 @@
       "versions": [
         {
           "version": "0.1.0",
-          "date": "2026-11-29T16:02:50Z",
+          "date": "2026-12-02T04:00:19Z",
           "localizedDescription": "Automated nightly build from main @ 052389f.\n\nRecent all changes so far:\n\n• fix(background): full console surface on the headless SW global (#478) (052389f).\n• fix(extensions): gate runtime.getBrowserInfo to Firefox builds only (#477) (26e0e1c).\n• feat(extensions): expose chrome.tabs enums on page + background (#476) (1aa4120).\n• feat(sandbox): add chrome.action.onUserSettingsChanged page event (#475) (dff8ebd).\n• feat(sandbox): add tabs static constants for Chrome parity (#474) (217fb37).\n• feat(browser): more free-proxy sources + live health-check before listing (#473) (d15f5b8).\n• fix(extensions): link ALL module scripts in an MV2 background page (Sidebery) (#471) (6191a4a).\n• feat(extensions): Firefox sessions values + theme/contextualIdentities (Sidebery) (#470) (08967e3).\n• fix(extensions): tabs.getCurrent returns the page's tab (OneTab) (#469) (4186545).\n• fix(engine): live-binding rewrite falls back to snapshot if uncompilable (#468) (08cad32).\n• fix(extensions): failed page module stays failed (Momentum newtab) (#467) (68f4706).\n• fix(extensions): content bridge survives LavaMoat scuttling (Phantom on pages) (#466) (e5eeb66).\n• fix(extensions): page bridge survives LavaMoat scuttling (MetaMask popup) (#465) (2de2394).\n• fix(extensions): inert MediaSource on extension pages (MetaMask UI boot) (#464) (37d8acc).\n• fix(engine): live ES-module import bindings (Phantom SW boot) (#463) (57c39d4).\n• feat(extensions): add runtime.onSuspendCanceled + management enums (#462) (ee4cea2).\n• fix(browser): toggles use the themed toggleOn tint (dark-mode match) (#461) (ee66a83).\n• feat(browser): force translation + target-language picker (#460) (ea36f49).\n• fix(extensions): give executeScript-injected code the extension's chrome (#459) (680e193).\n• feat(browser): in-page translation UI + Apple on-device backend (#458) (747168f).\n• fix(extensions): read web-accessible helpers natively, not via fetch (#457) (a6de0a7).\n• feat(browser): in-page translation foundation (engine + native core) (#456) (5db29ec).\n• feat(extensions): add chrome.tabs.removeCSS (pairs with insertCSS) (#455) (481ace8).\n• fix(extensions): run web-accessible helpers past page CSP (#454) (bf7a658).\n• fix(browser): restore chrome-extension:// page tabs across relaunch (#453) (6935d96).\n• fix(extensions): persist extension-page window.localStorage (#452) (6919d69).\n• fix(browser): keep a tab's URL across renderer reclamation (#451) (27f4799).\n• feat(extensions): expose chrome.storage area quota constants (#450) (c23150e).\n• feat(sandbox): GM_addStyle/GM_addElement return a thenable element (#449) (fc30535).\n• fix(extensions): chrome.alarms returns Promises in the MV3 worker shim (#448) (7859357).\n• feat(extensions): serve web_accessible_resources to pages (fail-closed) (#447) (a147f08).\n• feat(sandbox): stream GM_xhr responseText on progress (TM/VM parity) (#446) (8ff1d5a).\n• feat(extensions): implement chrome.identity.launchWebAuthFlow (iOS 17.4+) (#445) (20e2f24).\n• fix(sandbox): GM_addElement('style') gets the GM_addStyle CSP fallback (#444) (fc2932f).\n• feat(sandbox): live-sync dashboard value delete/clear to open pages (#443) (fae3f0e).\n• fix(sandbox): GM_getResourceURL returns a blob: URL for img-src parity (#442) (2b0edaf).\n• feat(browser): proxy quick-toggle + config in the browser menu (#441) (6f768b7).\n• feat(browser): browse \u0026 activate free proxies by country (#440) (83efdf7).\n• feat(browser): add an HTTP/HTTPS/SOCKS5 browser proxy (iOS 17+) (#439) (7415474).\n• fix(engine): GMAssetCache eviction must never wipe the lone cached asset (#438) (f81f54e).\n• feat(extensions): crypto.subtle RSA (PKCS1v15/PSS/OAEP) in the worker (#437) (975c214).\n• feat(extensions): auto-run ScriptCat-class managers in one isolated world (#436) (ae0ad4a).\n• feat(extensions): opt-in IndexedDB persistence for extension pages (#435) (981adb7).\n• feat(engine): bound GMAssetCache with a size cap + LRU eviction (#434) (b2a8b13).\n• feat(extensions): All-Isolated single-world mode for ScriptCat compat (#433) (3299e23).\n• feat(extensions): probe whether ScriptCat's runner fires an injected body (#432) (439348a).\n• fix(extensions): gate verbose .debug runtime logs behind a flag (#430) (cfa31fb).\n• test(extensions): perf-bridge carries a 90KB+ pageLoad reply intact (#431) (8346c22).\n• chore(extensions): on-device eval/CSP probe for ScriptCat eval-loader (#429) (2bdc7b9).",
           "downloadURL": "https://github.com/DudeAint/brownbear/releases/download/nightly/BrownBear-nightly.ipa",
           "size": 7484763,
@@ -6198,10 +6198,10 @@
       "versions": [
         {
           "version": "1.1",
-          "date": "2026-12-01T02:26:00Z",
+          "date": "2026-12-02T01:46:54Z",
           "localizedDescription": "The nightly release is generated after each commit to develop and contains the newest engine and screenpack files. It is intended for testing and may contain regressions or changes not yet covered by the stable documentation.",
           "downloadURL": "https://github.com/ikemen-engine/Ikemen-GO/releases/download/nightly/Ikemen_GO-dev-ios.ipa",
-          "size": 56247333,
+          "size": 56249462,
           "minOSVersion": "17.0"
         }
       ],
@@ -6475,8 +6475,8 @@
       "name": "MeleePad",
       "bundleIdentifier": "com.meleepad.MeleePad",
       "developerName": "chrissotraidis",
-      "subtitle": "Super Smash Bros Melee, native on iOS and iPadOS",
-      "localizedDescription": "MeleePad:\n\nSuper Smash Bros. Melee on iPhone, iPad, and Apple Silicon Mac.\n\nBuild a native Apple app from your own supported copy of Melee, with touch controls, physical-controller support and Metal rendering on iPhone and iPad. USA v1.02 runs on a native engine built from the completed decompilation of Melee, at 60 FPS on an iPhone 14 and an iPad Pro. Game code is compiled ahead of time, so no JIT is required on iOS or iPadOS.\n\nBuilt with ModernGekko, DolRecomp, and the RecompCore / Dolphin runtime, with Apple integration based on SunPad. See credits and maintained sources.\n\n**Build and setup · Slippi profile setup ·.\n\nmakes the game part on your Mac from your own disc and adds it. See Get MeleePad.",
+      "subtitle": "Super Smash Bros. Melee, native on iPhone, iPad and Apple silicon Mac, with Slippi online play",
+      "localizedDescription": "MeleePad:\n\nSuper Smash Bros. Melee on iPhone, iPad and Apple Silicon Mac, at 60 FPS. MeleePad brings touch controls, controller support, Metal rendering and Slippi online play to Melee. You build it from your own copy of the game.\n\nSince 0.4.0, Original Melee on USA v1.02 runs on a native engine built from melee-pc, the completed decompilation of Melee, by 999sian and contributors. On an iPhone 14 and an iPad Pro, a 10-minute four-player match held 60 FPS. v1.00, Slippi, Online Play and the Mac app use the game's PowerPC code, translated ahead of time by DolRecomp and run on ModernGekko, a Dolphin-derived runtime. MeleePad provides the Apple app, controls and integration. See credits.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.meleepad.MeleePad.png",
       "tintColor": "#566fb0",
       "category": "games",
@@ -6749,7 +6749,7 @@
       "name": "BlueWake",
       "bundleIdentifier": "dev.bluewake.BlueWake",
       "developerName": "chrissotraidis",
-      "subtitle": "The Legend of Zelda: The Wind Waker Recompiled. Native for MacOS, iOS, Windows, Linux, and Android",
+      "subtitle": "The Legend of Zelda: The Wind Waker Recompiled. Native for macOS, iOS, Windows, Linux, and Android",
       "localizedDescription": "BlueWake:\n\nBring your own disc. BlueWake needs your own legally obtained copy of The Wind Waker for GameCube, USA version (GZLE01, revision 0). This repository contains no disc image, game assets or saves.\n\nGet BlueWake:\n\nOn Mac, iPhone, iPad, Linux and Android, the app you build contains code translated from your disc. It is yours alone: never share or upload it.\n\nComing from Wind Waker Recomp?:\n\nWind Waker Recomp has moved here. Its creator, Elliott, no longer maintains Wind Waker Recomp or works on BlueWake. His work from that project is part of BlueWake, with his authorship kept, and Chris maintains BlueWake.\n\nis built from BlueWake itself and replaces Wind Waker Recomp 0.4.0. Smooth Motion is off by default (press F10 to turn it on), and 0.4.0's experimental 60 FPS game logic is gone.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/dev.bluewake.BlueWake.png",
       "tintColor": "#1872d2",
@@ -7173,10 +7173,10 @@
       "versions": [
         {
           "version": "2.0.0",
-          "date": "2026-11-30T09:59:58Z",
-          "localizedDescription": "Beta. Not yet verified on every device: reminders and their buttons, the Android widget, the iPhone build and Windows. Please report problems in Issues.\n\nWhat's new:\n\n• Panopto finds recordings in sub-folders. A course whose recordings sit in folders inside its own (Lectures and Recitations, each with a folder per week) gets them now. The course page says which folders it reads.\n• Lecture or practice, from the closest clue. Recordings named by hand (\"Lecture 5\", \"תרגול 3\") or kept in a \"Recitations\" or \"קבוצה 2\" folder go to the right class: the recording's description, then its name, then its folder, then the folders above. \"תרגול 3\" is practice number 3, not group 3.\n• Faster looks. Your device remembers what it already read, so the automatic looks ask Panopto only for new recordings, and skip a course whose finished classes all have a link. Look for recordings now still reads everything.\n• See what it's doing. While it looks, a bar fills course by course (\"2 of 4 courses\", \"Algorithms · reading \"Recitations › Week 5\"\"). Then \"Found 3 new links\" opens Found recently, the links of the last 7 days; tap one to open its class.\n• Recordings right after class. While LecCheck is open, it looks for a class's recording 15 minutes after the class ends, and again later if it isn't there yet. Settings → Panopto recordings → Look after each class turns it off.\n• Fixes: on a computer, LecCheck no longer flashes \"Looking for recordings…\" every time its window gets the focus, and Find in Panopto's answer shows in the class's window instead of behind it.\n\nDownloads:\n\nThe website has a button for your device: https://emanuel4100.github.io/LecCheck2/\n\n• Android: LecCheck-2.0.0-beta.24-android-arm64.apk for most phones, or the universal LecCheck-2.0.0-beta.24-android.apk.\n• iPhone: in AltStore or SideStore, add this source: https://raw.githubusercontent.com/Emanuel4100/LecCheck2/altstore/altstore-source.json\n• Linux: install the Flatpak, then it updates itself: flatpak install --user https://emanuel4100.github.io/LecCheck2/leccheck.flatpakref (or open leccheck.flatpakref in your software center). Installed with install.sh before? 2.0.0-beta.15 offers Move to the Flatpak; from an older one, install the Flatpak as above and sign in or import a backup.\n• Windows (experimental; 64-bit Windows 10 or 11): run LecCheck-2.0.0-beta.24-windows-setup.exe, then LecCheck updates itself. The setup isn't signed yet, so Windows may say it protected your PC: choose More info, then Run anyway. No reminders on Windows yet.",
-          "downloadURL": "https://github.com/Emanuel4100/LecCheck2/releases/download/v2.0.0-beta.24/LecCheck-2.0.0-beta.24-ios.ipa",
-          "size": 11800439,
+          "date": "2026-12-01T18:04:10Z",
+          "localizedDescription": "Beta. Not yet verified on every device: reminders and their buttons, the Android widget, the iPhone build and Windows. Please report problems in Issues.\n\nWhat's new:\n\n• Adding courses by hand, a question at a time. After Add them myself and the semester, each course is a few short steps: its name, its number, then when its lectures, practices and labs meet (several days at once, every other week), with your week filling in below.\n• Started midway? After setting up a semester that began before you did, Today asks once about the classes that already happened: mark them all attended, go through them one at a time with big buttons, or leave them for later.\n• Get started. After the first setup, a card on Today lists what's left: class recordings from Panopto (explained in plain words first), reminders, and sync, each a tap away. Close it any time.\n• Tips instead of the tour. No more eight-step tour on empty screens: Today, Week, Courses and Stats each show one short tip at their main action the first time (how to mark a class, with a little swipe animation; how to add one on Week). Got it puts it away; Settings → About → Show the tips again brings them back.\n• The Panopto guide keeps you from losing the secret. Panopto shows a new client's secret only once: the guide now says to keep its window open and copy both before closing it, has Paste buttons in both fields, and says what to do if it's closed already (Generate makes a new secret).\n• Import into an empty semester. While a semester has no courses, Today offers Import from a screenshot next to Add course; the courses go into that semester instead of a new one.\n\nDownloads:\n\nThe website has a button for your device: https://emanuel4100.github.io/LecCheck2/\n\n• Android: LecCheck-2.0.0-beta.25-android-arm64.apk for most phones, or the universal LecCheck-2.0.0-beta.25-android.apk.\n• iPhone: in AltStore or SideStore, add this source: https://raw.githubusercontent.com/Emanuel4100/LecCheck2/altstore/altstore-source.json\n• Linux: install the Flatpak, then it updates itself: flatpak install --user https://emanuel4100.github.io/LecCheck2/leccheck.flatpakref (or open leccheck.flatpakref in your software center). Installed with install.sh before? 2.0.0-beta.15 offers Move to the Flatpak; from an older one, install the Flatpak as above and sign in or import a backup.\n• Windows (experimental; 64-bit Windows 10 or 11): run LecCheck-2.0.0-beta.25-windows-setup.exe, then LecCheck updates itself. The setup isn't signed yet, so Windows may say it protected your PC: choose More info, then Run anyway. No reminders on Windows yet.",
+          "downloadURL": "https://github.com/Emanuel4100/LecCheck2/releases/download/v2.0.0-beta.25/LecCheck-2.0.0-beta.25-ios.ipa",
+          "size": 11856624,
           "minOSVersion": "15.0"
         }
       ],
@@ -7514,10 +7514,10 @@
       "versions": [
         {
           "version": "2.20.0",
-          "date": "2026-12-01T00:53:26Z",
-          "localizedDescription": "Pageturner from run 46547646719, commit 04bdfb3. Unsigned: sideload it, or add the source to AltStore / SideStore for updates.",
-          "downloadURL": "https://github.com/PossiblyPengu/PageTurner/releases/download/ios-build-46547646719/Pageturner.ipa",
-          "size": 28984811,
+          "date": "2026-12-01T15:47:35Z",
+          "localizedDescription": "Pageturner from run 46681598509, commit 23a5295. Unsigned: sideload it, or add the source to AltStore / SideStore for updates.",
+          "downloadURL": "https://github.com/PossiblyPengu/PageTurner/releases/download/ios-build-46681598509/Pageturner.ipa",
+          "size": 29000314,
           "minOSVersion": "17.0"
         }
       ],
@@ -7700,11 +7700,11 @@
       ],
       "versions": [
         {
-          "version": "1.12.0",
-          "date": "2026-11-18T03:46:32Z",
-          "localizedDescription": "TumoCompanion 1.12.0 — Field Kit:\n\n• Home → Tools → Field Kit: view exported object rounds and recording inventories on iPhone, compare two saved inventories, and export checked copies. Native difference logs without a completion footer remain explicitly unverified for completeness.\n• Sub-GHz profiles: edit additional frequencies, hopping frequencies and ordinary presets. Review changes, retain custom/unknown settings, save a checked local original and write intent, verify the connected device and source bytes, then verify readback. Explicit recovery is available for interrupted writes.\n• Object cards: create or edit portable .tobj packages with up to eight recording actions. Export to Files or stage a new package on Flipper, then explicitly import it in Field Tools as a new card with new payload copies. Installed card storage is not edited in place.\n• Recover one recording: select a capture from a verified, manifest-backed backup and restore it to a new UUID file under the category's Restored folder. Original recordings are not overwritten or deleted.\n• Protect checked edits from competing BLE mutations, including whole folder uploads and whole backup restores. Preserve accessibility text size in sheets and copy exact digests without visual hyphens.\n\nUpdate and use:\n\nRefresh the existing TumoCompanion source in Feather and install 1.12.0 (291) using your own signing certificate. Do not add a duplicate source. No factory reset, BLE re-pairing, SD cleanup or path migration is required.\n\nImportant limits:\n\n• Profile editing requires an existing /ext/subghz/assets/setting_user. Close Sub-GHz before applying and reopen afterward. Backups/recovery records are local to this iPhone and bound to the device and firmware identity.\n• Portable-object editing creates a new package/card, not an in-place replacement. Selective capture recovery accepts supported recording roots and files up to 16 MiB; legacy manifestless ZIPs use the separate existing whole-archive restore flow.\n• App-side exclusion is not a global SD lock or power-loss-atomic remote transaction. A failed new-copy transfer may leave a partial UUID copy; originals remain untouched. No automatic transmission, deletion or app execution is added.\n• Functional source passed 723 unit and 29 UI tests in CI, 5 additional UI scenarios on iOS 27.0, native C format interoperability with ASan/UBSan, and 92.59% scoped field-logic line coverage. Versioned-candidate build/check results are recorded separately during publication.\n• Physical iPhone/BLE/Flipper acceptance remains pending. No attached Flipper is flashed or modified by publication. Independent code review was not performed.",
-          "downloadURL": "https://github.com/squazaryu/TumoCompanion/releases/download/v1.12.0/TumoCompanion-unsigned.ipa",
-          "size": 26537332,
+          "version": "1.13.0",
+          "date": "2026-12-01T20:48:48Z",
+          "localizedDescription": "TumoCompanion 1.13.0 (292):\n\nSHA256 TumoCompanion-unsigned.ipa: 1b296c920b13ae561dd8833c8f087dc794c13fb3e6ca6cdd5da4d6b36091922b.",
+          "downloadURL": "https://github.com/squazaryu/TumoCompanion/releases/download/v1.13.0/TumoCompanion-unsigned.ipa",
+          "size": 26708700,
           "minOSVersion": "17.0"
         }
       ],
@@ -8819,11 +8819,11 @@
       ],
       "versions": [
         {
-          "version": "3.3.4",
-          "date": "2026-11-22T12:41:47Z",
-          "localizedDescription": "• filter by ranges in discover tab.\n• updated sources.",
-          "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.4/mirarr.ipa",
-          "size": 11809610,
+          "version": "3.3.5",
+          "date": "2026-12-02T06:49:35Z",
+          "localizedDescription": "• removed Supabase because it paused projects every week and added cloudflare R1 database instead.\n• auto switch region ( can be disabled from settings ).",
+          "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.5/mirarr.ipa",
+          "size": 11733270,
           "minOSVersion": "13.0"
         }
       ],
@@ -8905,11 +8905,11 @@
       ],
       "versions": [
         {
-          "version": "1.6.0",
-          "date": "2026-11-29T16:43:43Z",
-          "localizedDescription": "Automated unsigned dev build from main at commit c9285ed. This build is for testing and may be unstable.",
-          "downloadURL": "https://github.com/AtiinLabs/Ito/releases/download/dev-281/Ito-1.6.0-dev.281-unsigned.ipa",
-          "size": 15253192,
+          "version": "1.7.0",
+          "date": "2026-12-01T23:48:17Z",
+          "localizedDescription": "Automated unsigned dev build from main at commit 96e832c. This build is for testing and may be unstable.",
+          "downloadURL": "https://github.com/AtiinLabs/Ito/releases/download/dev-282/Ito-1.7.0-dev.282-unsigned.ipa",
+          "size": 15402451,
           "minOSVersion": "15.4"
         }
       ],
@@ -9270,7 +9270,7 @@
       "name": "Emerald Tablet",
       "bundleIdentifier": "com.chrissotraidis.emeraldtablet",
       "developerName": "chrissotraidis",
-      "subtitle": "Pharaoh + Cleopatra for iOS and iPadOS",
+      "subtitle": "Pharaoh + Cleopatra on iPad, iPhone and Apple silicon Mac, powered by Akhenaten",
       "localizedDescription": "Emerald Tablet:\n\nEmerald Tablet brings the original 1999 Pharaoh + Cleopatra to Apple devices through the open-source Akhenaten engine. Its primary experience is landscape iPadOS, with touch navigation, Apple Pencil construction, crisp scaling, native game-speed controls, and a small persistent controls menu. The same source also builds for iPhone and Apple Silicon Mac.\n\nThis repository contains the Apple integration, ordered Akhenaten patch queue, tests, and reproducible build scripts. It does not contain Pharaoh, Cleopatra, saved games, or any other original game data. You must supply your own legally obtained compatible files.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.chrissotraidis.emeraldtablet.png",
       "tintColor": "#247d37",
@@ -9608,7 +9608,7 @@
       "bundleIdentifier": "com.devz.cod4ios",
       "developerName": "DevZer0D4Y",
       "subtitle": "Call of Duty 4 port for iOS, Android and Nintendo Switch",
-      "localizedDescription": "Only the iOS version is ready for now!!:\n\nCall of Duty 4: Modern Warfare on iPhone and iPad, based on KisakCOD.\n\nCOD4iOS includes single-player and CoD4x multiplayer in one app, with touch controls and Xbox-style controller support. This source release is 1.0.3, build 4. The port is still in development, so expect bugs and differences between devices and servers.\n\nYou need your own copy of the original PC game, Call of Duty 4: Modern Warfare (2007). Modern Warfare Remastered files will not work. The source and IPA do not include the retail game data.\n\nIf you want to support me and remain up-to-date about this and other projects, you can in different ways:\n\nKo-Fi: https://ko-fi.com/dev_zer0\n\nYouTube: https://www.youtube.com/@develop_erZ\n\nWhat you need:\n\n• An iPhone or iPad running iOS/iPadOS 17 or later.",
+      "localizedDescription": "Only the iOS and Android versions are ready for now!!:\n\nCall of Duty 4: Modern Warfare on iPhone, iPad, Android and Nintendo Switch based on KisakCOD.\n\nCOD4iOS includes single-player and CoD4x multiplayer in one app, with touch controls and Xbox-style controller support. This source release is 1.0.3, build 4. The port is still in development, so expect bugs and differences between devices and servers.\n\nYou need your own copy of the original PC game, Call of Duty 4: Modern Warfare (2007). Modern Warfare Remastered files will not work. The source and IPA do not include the retail game data.\n\nAndroid: COD4Android is the same game for Android phones and handhelds. See the Android tutorial below.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.devz.cod4ios.png",
       "tintColor": "#61762d",
       "category": "games",
@@ -10111,11 +10111,11 @@
       "category": "other",
       "versions": [
         {
-          "version": "1.0.11",
-          "date": "2026-11-26T04:39:39Z",
-          "localizedDescription": "• Stash idle assistive ball into screen edge.\n• Fixes and improvements.",
-          "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.0.11/OpenScreenSharing.ipa",
-          "size": 11813792,
+          "version": "1.0.12",
+          "date": "2026-12-01T14:56:52Z",
+          "localizedDescription": "• Fixes and improvements.",
+          "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.0.12/OpenScreenSharing.ipa",
+          "size": 11817127,
           "minOSVersion": "15.0"
         }
       ],
@@ -10205,11 +10205,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.9.86",
-          "date": "2026-11-30T15:30:50Z",
-          "localizedDescription": "• Añadir una lista desde un fichero vuelve a funcionar en instalaciones en las que al pulsar «Abrir» no pasaba nada.\n• La app guarda su propia copia de la lista: si el fichero cambia, vuelve a elegirlo.",
-          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.86/InputStreamPlayer-iOS-0.9.86-140-unsigned.ipa",
-          "size": 20461861,
+          "version": "0.9.89",
+          "date": "2026-12-02T07:21:33Z",
+          "localizedDescription": "Arreglo en Descargas.\n\n• Al descargar un enlace de un addon, todos los enlaces del mismo vídeo mostraban «Descargando». Ahora cada enlace muestra solo el estado de su descarga.\n• El botón de descargar de arriba, junto a «Reproducir», baja solo la mejor versión según los filtros aplicados; el de cada fila, ese enlace.\n• Si el vídeo ya tiene otra versión descargada o en curso, la app lo avisa.\n• Las descargas hechas con la versión anterior siguen disponibles en Ajustes → Descargas, pero ya no muestran su estado en la ficha del addon.\n\nSeguimos queriendo tu opinión sobre las descargas: cuéntanos qué tal van, sobre todo con descargas largas y poco espacio libre.",
+          "downloadURL": "https://github.com/jopsis/InputStreamPlayer/releases/download/v0.9.89/InputStreamPlayer-iOS-0.9.89-143-unsigned.ipa",
+          "size": 20646747,
           "minOSVersion": "16.0"
         }
       ],
@@ -10563,8 +10563,8 @@
       "versions": [
         {
           "version": "1.1.0",
-          "date": "2026-12-01T06:26:26Z",
-          "localizedDescription": "Built from a9b74ce on main. Windows: HandTracker--portable.exe (no install). Mac: HandTracker--mac-arm64.dmg (Apple silicon) or HandTracker--mac-x64.dmg (Intel); the first time, open it from System Settings → Privacy \u0026 Security → Open Anyway. Linux: hand-tracker_amd64.deb (sudo apt install ./hand-trackeramd64.deb). Raspberry Pi 4/5 and other 64-bit ARM Linux: hand-trackerarm64.deb. Android: HandTracker-.apk. iPhone and iPad: HandTracker--ios-unsigned.ipa, installed with Sideloadly or AltStore and your Apple ID (re-install every 7 days with a free Apple ID). Chrome (the hand mouse for web pages): HandTracker--chrome-extension.zip, unzipped and loaded in chrome://extensions with Developer mode on (Load unpacked). Apps of their own, for each of these the same way: Hand Mouse (the hand mouse alone): HandMouse-; Remote Recording (controlling camera rigs, or being one): RemoteRecording-; Recording Converter (opening and converting recordings and videos): RecordingConverter-; Cluster (your Raspberry Pis in one place: health, camera rigs, updates; each Pi joins with cluster/setup.sh): Cluster-* (Windows, Mac, Linux, Android, iPhone; PiCluster-*.apk and .ipa are the same, for phones whose Cluster app is from before its rename); on Linux hand-mouse.deb, remote-recording_.deb, recording-converter_.deb and hand-tracker-cluster_.deb.",
+          "date": "2026-12-01T22:55:25Z",
+          "localizedDescription": "Built from 026c678 on main. Windows: HandTracker--portable.exe (no install). Mac: HandTracker--mac-arm64.dmg (Apple silicon) or HandTracker--mac-x64.dmg (Intel); the first time, open it from System Settings → Privacy \u0026 Security → Open Anyway. Linux: hand-tracker_amd64.deb (sudo apt install ./hand-trackeramd64.deb). Raspberry Pi 4/5 and other 64-bit ARM Linux: hand-trackerarm64.deb. Android: HandTracker-.apk. iPhone and iPad: HandTracker--ios-unsigned.ipa, installed with Sideloadly or AltStore and your Apple ID (re-install every 7 days with a free Apple ID). Chrome (the hand mouse for web pages): HandTracker--chrome-extension.zip, unzipped and loaded in chrome://extensions with Developer mode on (Load unpacked). Apps of their own, for each of these the same way: Hand Mouse (the hand mouse alone): HandMouse-; Remote Recording (controlling camera rigs, or being one): RemoteRecording-; Recording Converter (opening and converting recordings and videos): RecordingConverter-; Cluster (your Raspberry Pis in one place: health, camera rigs, updates; each Pi joins with cluster/setup.sh): Cluster-* (Windows, Mac, Linux, Android, iPhone; PiCluster-*.apk and .ipa are the same, for phones whose Cluster app is from before its rename); on Linux hand-mouse.deb, remote-recording_.deb, recording-converter_.deb and hand-tracker-cluster_.deb.",
           "downloadURL": "https://github.com/alexandermulholland92/hand-tracker/releases/download/latest-build/HandTracker-1.1.0-ios-unsigned.ipa",
           "size": 48234392,
           "minOSVersion": "15.0"
@@ -10812,11 +10812,11 @@
       ],
       "versions": [
         {
-          "version": "1.16.0",
-          "date": "2026-11-23T17:00:16Z",
-          "localizedDescription": "Added:\n\n• Previous goes back to songs you already heard. Played songs no longer drop out of the queue: Pawse keeps the last 50, even when you start another playlist, album or radio, so Previous takes you to the song before. The queue has a History section above Up next; tap a song there to hear it again, or Clear to forget them.\n• ∞ in the queue turns Autoplay on or off for what's playing now, without changing the setting.\n\nChanged:\n\n• Tapping a song plays it, with the songs after it in Up next. Songs before it in the list aren't queued, and what you were listening to stays in History. The \"Tapping a song in a playlist\" setting is gone; Play next and Add to queue still add single songs.\n• Autoplay is one switch: when your queue ends, keep playing similar songs. It's on by default and now applies after albums and playlists too. If you had it off, it stays off.\n• Shuffle mixes only the songs still to come, so the songs you already heard stay in History in the order you heard them.\n\nWhich file do I need?:\n\nYou need one file: the one for your device. The version is in the release title. Full steps: https://github.com/thenetaji/pawse-music#install",
-          "downloadURL": "https://github.com/thenetaji/pawse-music/releases/download/v1.16.0/Pawse.ipa",
-          "size": 22678603,
+          "version": "1.16.1",
+          "date": "2026-12-01T19:24:24Z",
+          "localizedDescription": "Added:\n\n• Siri. Say \"Play a song in Pawse\" and Siri asks what to play, or \"Play my liked songs in Pawse\", \"Shuffle my liked songs in Pawse\" or \"Like this song in Pawse\". They're in the Shortcuts app too, for the Action button or automations.\n• Play a song a set number of times. Repeat in the Queue now opens a list: off, the whole queue, this song forever, or this song 2, 3, 5 or any number of times, after which the queue carries on. The button counts down the plays left.\n• Any length for the sleep timer. Custom… asks how many minutes.\n\nFixed:\n\n• The first song after opening Pawse could keep loading, while Next and then Previous played it at once. When a song sits at 0:00 for 3 seconds, Pawse now loads it again itself.\n• Videos at 3× skipped frames and lost their sound. Speeds now go up to 2×.\n• The Queue's buttons didn't fit: Shuffle was cut off and \"∞\" didn't say what it did. The row is now Shuffle, Autoplay, Repeat and Sleep. Smooth shuffle is still in Settings → Playback and on playlist pages.\n\nRemoved:\n\n• Press and hold on a video no longer plays it at 2×. Speed is still in the video's settings.\n\nWhich file do I need?:\n\nYou need one file: the one for your device. The version is in the release title. Full steps: https://github.com/thenetaji/pawse-music#install",
+          "downloadURL": "https://github.com/thenetaji/pawse-music/releases/download/v1.16.1/Pawse.ipa",
+          "size": 23120773,
           "minOSVersion": "16.4"
         }
       ],
@@ -10958,10 +10958,10 @@
       "versions": [
         {
           "version": "0.9.0",
-          "date": "2026-10-21T19:40:08Z",
+          "date": "2026-12-02T01:05:41Z",
           "localizedDescription": "New:\n\n• Mouse sensitivity (Controls → Edit touch layout). A Sensitivity slider sets how fast the on-screen cursor moves when you drag in PAD mode.\n• Saved touch layouts. The touch editor has a Saved menu: save the current layout under a name, load one, replace it with the current layout, or delete it.\n\n• Two-finger zoom switch (Settings → Controls). Turns the two-finger scroll that zooms the game on or off.\n• ZombieBuddy switch (Developer Tools → Tools). Starts the game with -javaagent:ZombieBuddy.jar for mods that need ZombieBuddy. Put ZombieBuddy.jar in the game folder (Files, pziOS, game); if the file is missing the switch is skipped.\n\n• iOS 17 and 18 Support. On iOS 26 and later pziOS gets its executable memory from the debugger as a mirror-mapped region. On iOS 17 and 18, pziOS now uses the JVM's classic code-cache path instead, chosen automatically and logged as settings: JIT path classic in jvm.log. Please report results on iOS 17 and 18 with your jvm.log.",
-          "downloadURL": "https://github.com/onlyknt/pziOS/releases/download/pziOS/pziOS-0.9.0-beta.5-b42.21.ipa",
-          "size": 135057730,
+          "downloadURL": "https://github.com/onlyknt/pziOS/releases/download/pziOS/pziOS-0.9.0-beta.6-b42.22.2.ipa",
+          "size": 135072998,
           "minOSVersion": "17.0"
         }
       ],
@@ -11901,11 +11901,11 @@
       ],
       "versions": [
         {
-          "version": "0.1.37",
-          "date": "2026-12-01T07:14:55Z",
-          "localizedDescription": "English:\n\nThe phone app has a new interface, and the desktop Connect phone page was redone to match. Both the desktop plugin and the app are updated; they do not have to be upgraded together, and old and new still work with each other.\n\nNew:\n\n• Three tabs in the app: Computers, This phone, Settings. Paired computers, the on-phone DSH and the switches each get a page of their own instead of living in the dsh sidebar; a session opens full screen on top, and Back returns to the tabs. Upgrading users see a short tour of the new layout on first launch.\n• Scan to add a computer. The desktop Connect phone page now shows a QR code; scan it from Add computer. Pasting the pairing line still works.\n• See which path the connection takes: the session bar and the Computers tab say Direct or Relay, and you can disconnect on purpose.\n• This phone tab (arm64 build only): DSH and Node versions, memory, data directory and storage used. You can now remove the on-phone DSH, with a separate choice for session data; starting it again unpacks it afresh.\n\n• The plugin page description follows dsh's interface language.\n\nChanged:\n\n• Bundled dsh goes from 0.2.1-rc.2 to 0.2.2-rc.5. Its dependencies grew, so the arm64 APK goes from about 87 MB to about 100 MB.\n• In the new app the dsh sidebar no longer has a My computers button; the list is the Computers tab, one Back away from a session.\n\nFixed:\n\n• Removing the computer you are connected to now drops the connection too.\n• Tapping several computers in a row keeps only the last request; results of the earlier ones no longer show up.\n• A failed pairing now shows its reason on the phone instead of a bare disconnect.\n• Android Back closes a session opened straight from a cold start instead of sending the app to the background.\n\nAlso: dsh 0.2.3-alpha.3 added to the verified versions.",
-          "downloadURL": "https://github.com/zexadev/dsh-tether/releases/download/v0.1.37/dsh-tether-0.1.37-ios-unsigned.ipa",
-          "size": 7045363,
+          "version": "0.2.1",
+          "date": "2026-12-01T16:19:04Z",
+          "localizedDescription": "English:\n\nChanged: the desktop entry moved into Settings. The Connect phone button at the bottom of the dsh sidebar is now a Phone remote page in Settings, with the QR code, the pairing code and the paired phones; the sidebar no longer gives up a row for it. The first time after upgrading, a tip appears where the button used to be and Take me there jumps straight to the page. Thanks to @tunaflsh for the idea in #30.\n\nIf dsh cannot load that Settings page, the sidebar button still appears as before, so the entry is never lost.\n\nOnly the desktop plugin needs updating; the phone app is the same as 0.2.0.",
+          "downloadURL": "https://github.com/zexadev/dsh-tether/releases/download/v0.2.1/dsh-tether-0.2.1-ios-unsigned.ipa",
+          "size": 7045413,
           "minOSVersion": "14.0"
         }
       ],
@@ -12641,7 +12641,7 @@
       "bundleIdentifier": "app.naviamp.ios",
       "developerName": "goosepod",
       "subtitle": "Windows, Mac, iOS, tvOS, Linux, Android, Android TV with Android Auto and Apple CarPlay player for Navidrome and Jellyfin",
-      "localizedDescription": "Naviamp:\n\nYour music stays with the server you choose. Naviamp brings the player.\n\nNaviamp is an independent third-party client and is not affiliated with or endorsed by the Navidrome project.\n\nGet Naviamp:\n\nDownload for macOS from the Mac App Store or for Windows from the Microsoft Store.\n\nBeta builds are available through TestFlight for macOS and iOS.\n\nand share feedback.\n\nLinux Flatpak:\n\nInstall the official Linux x86_64 Flatpak from Naviamp's signed GitHub Pages repository. The signed package contains v2.11.3, including Java, and runs on X11 or XWayland. Existing Flatpak installations can update through the same signed remote.\n\nare hosted on GitHub Releases. A Flathub listing is not required; Flathub supplies the Freedesktop runtime. Linux DEB, RPM, and portable ZIP downloads remain on.",
+      "localizedDescription": "Naviamp:\n\nYour music stays with the server you choose. Naviamp brings the player.\n\nNaviamp is an independent third-party client and is not affiliated with or endorsed by the Navidrome project.\n\nGet Naviamp:\n\nDownload for macOS from the Mac App Store or for Windows from the Microsoft Store.\n\nBeta builds are available through TestFlight for macOS and iOS.\n\nand share feedback.\n\nLinux Flatpak:\n\nInstall the official Linux x86_64 Flatpak from Naviamp's signed GitHub Pages repository. The signed package contains v2.12.0, including Java, and runs on X11 or XWayland. Existing Flatpak installations can update through the same signed remote.\n\nare hosted on GitHub Releases. A Flathub listing is not required; Flathub supplies the Freedesktop runtime. Linux DEB, RPM, and portable ZIP downloads remain on.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/app.naviamp.ios.png",
       "tintColor": "#037ecf",
       "category": "entertainment",
@@ -12654,11 +12654,11 @@
       ],
       "versions": [
         {
-          "version": "2.12.0",
-          "date": "2026-11-23T00:15:06Z",
-          "localizedDescription": "Naviamp v2.12.0:\n\nNaviamp 2.12.0 lets you add an Aurral account to your music server, brings Apple CarPlay as a beta, and puts playlists, recent listening, and radio first in Android Auto. Apple TV support is available as a beta for builds from source. Aurral connections now require Aurral 3.\n\nHighlights:\n\n• Use Aurral recommendations, catalog search, samples, and requests alongside the library on your primary music server.\n• Browse, play, and manage Up Next from Apple CarPlay (beta).\n• Reach playlists, Recently Played, and saved radio first in Android Auto, and start Radio from the current song.\n\nImprovements:\n\n• Android TV and Google TV are no longer beta.\n\nUpgrade notes:\n\n• The local database upgrades automatically to store Aurral companion accounts. Existing connections and settings are retained. ().\n\nKnown issues:\n\n• On desktop windows of about 1280×800 or smaller, the full player can hide some of its controls.",
-          "downloadURL": "https://github.com/goosepod/naviamp/releases/download/v2.12.0/Naviamp-v2.12.0-ios-unsigned.ipa",
-          "size": 21265623,
+          "version": "2.12.1",
+          "date": "2026-12-01T20:31:24Z",
+          "localizedDescription": "Naviamp 2.12.1:\n\nNaviamp 2.12.1 keeps Jellyfin signed in on every device you use, and restores Jellyfin 12 playback when tracks are converted for streaming.\n\nUpgrade notes:\n\n• Jellyfin connections that are still signed in keep working after the update.\n• If Jellyfin already signed out one of your devices, open Connections on that device, edit the Jellyfin connection, enter your password, and save. You do not need to add the connection again.\n• Store and Flatpak updates may arrive separately.\n\nThanks:\n\n• @tobycell12-beep reported the Jellyfin sign-out and playback failures. Welcome, and thank you for your first contribution to Naviamp!",
+          "downloadURL": "https://github.com/goosepod/naviamp/releases/download/v2.12.1/Naviamp-v2.12.1-ios-unsigned.ipa",
+          "size": 21267321,
           "minOSVersion": "17.2"
         }
       ],
@@ -12776,11 +12776,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.13.2",
-          "date": "2026-11-24T20:52:28Z",
-          "localizedDescription": "a couple of small android fixes:\n\n• the boot splash fixes from 0.13.1 were only applied to the dev manifest.\n• the prod manifest was also missing the file provider required for the share debug logs button.\n\nfixes:\n\n• app: file provider missing to share debug logs.\n• app: boot splash changes only touched dev build.",
-          "downloadURL": "https://github.com/tx3stn/atolla/releases/download/0.13.2/atolla-0.13.2.ipa",
-          "size": 9056377,
+          "version": "0.13.3",
+          "date": "2026-12-01T23:41:49Z",
+          "localizedDescription": "a few small bug fixes:\n\n• playlists opened from pinned section of home tab are now properly editable.\n• pull to refresh not fetching new artist logos when updated on server.\n\nCLI security review nearly finished. A bit more soak testing, some docs and a release for it will be cut soon 🤞.\n\nfeatures:\n\n• app: show not paired speakers on players tab.\n• cli: add ability to forget single controller.\n\nfixes:\n\n• app: ensure logos are refreshed on a pull to refresh.\n• app: some more optional type hardening to make sure things work reliably.\n• app: pass playlistEditService everywhere so playlists are editable wherever they are opened.\n• build: add dep thats failing cli builds in CI.\n• cli: refuse controller ids and names that could carry terminal escapes.\n• build: SECURITY verify build deps apt signatures.\n• cli: SECURITY close connections with head ending without a blank line to prevent crash.\n• cli: SECURITY limit each address to share of connections.\n• cli: SECURITY member survives any frame source sends.\n• cli: SECURITY admit audio joiners concurrently so single member can't stall the source.\n• cli: SECURITY tighten permissions on secrets dir.\n• build: cli schema tests need package installed so remove empty node_module mount.\n\nother:\n\n• deps: bump the github-actions group with 4 updates (#62).\n• build: bump build deps to default to newer gstreamer.\n• build: handle older gstreamer versions in install script.\n• cli: add a warning log if the gstreamer version is older than recommended.\n• cli: log gstreamer version in cli logs.\n• build: require manual dependabot rebases.\n• app: fix lidarr integration test flakyness.\n• cli: replace zig methods deprecated in 0.17.\n• build: bump zig to 0.17.\n• build: run fuzz tests in CI.\n• cli: add fuzz tests for input values.\n• cli: SECURITY harden systemd permissions in install script.\n• cli: update installer script to output full config.\n• cli: stamp proper vrsn in CLI test builds for easier debugging.\n• build: make the CLI builds use the prod profile.\n• build: bump valdi version to get file provider fix and remove patch that has been merged.\n• deps: bump the github-actions group with 5 updates (#60).",
+          "downloadURL": "https://github.com/tx3stn/atolla/releases/download/0.13.3/atolla-0.13.3.ipa",
+          "size": 9101346,
           "minOSVersion": "15.0"
         }
       ],
@@ -13297,11 +13297,11 @@
       ],
       "versions": [
         {
-          "version": "1.8.80",
-          "date": "2026-11-24T14:27:46Z",
-          "localizedDescription": "English:\n\n• Jump straight to the latest message with the down arrow. Keep your place while reading earlier messages or viewing a search result.\n\nGitHub IPA 未签名，不能直接安装，也不是 App Store 上传包。 The GitHub IPA is unsigned, cannot be installed directly, and is not the App Store upload package.",
-          "downloadURL": "https://github.com/JiangNanGenius/floe-agent/releases/download/v1.8.80/Floe-Agent-1.8.80-build401-unsigned.ipa",
-          "size": 736114779,
+          "version": "1.8.89",
+          "date": "2026-12-02T07:16:11Z",
+          "localizedDescription": "English:\n\n• Retry or continue a failed or interrupted task with the model you selected. The original task, message, and completed tool results carry over.\n\nGitHub IPA 未签名，不能直接安装，也不是 App Store 上传包。 The GitHub IPA is unsigned, cannot be installed directly, and is not the App Store upload package.",
+          "downloadURL": "https://github.com/JiangNanGenius/floe-agent/releases/download/v1.8.89/Floe-Agent-1.8.89-build410-unsigned.ipa",
+          "size": 736022311,
           "minOSVersion": "26.0"
         }
       ],
@@ -13405,10 +13405,10 @@
       "versions": [
         {
           "version": "1.0.0",
-          "date": "2026-12-01T08:47:29Z",
-          "localizedDescription": "Immutable snapshot of alpha build 948 (71111f2).\n\nThis tag exists so the sideload feed can link bytes that never change. Its Non-Jailbroken.ipa carries CFBundleVersion 948, matching the tag name. For the newest build, use the rolling.\n\nPruned automatically; only the most recent few are kept.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-948/Non-Jailbroken.ipa",
-          "size": 145238610,
+          "date": "2026-12-01T20:55:19Z",
+          "localizedDescription": "Immutable snapshot of alpha build 978 (b016ebc).\n\nThis tag exists so the sideload feed can link bytes that never change. Its Non-Jailbroken.ipa carries CFBundleVersion 978, matching the tag name. For the newest build, use the rolling.\n\nPruned automatically; only the most recent few are kept.",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-978/Non-Jailbroken.ipa",
+          "size": 145232622,
           "minOSVersion": "17.0"
         }
       ],
@@ -13451,7 +13451,7 @@
       "name": "KartPad",
       "bundleIdentifier": "dev.kartpad.app",
       "developerName": "chrissotraidis",
-      "subtitle": "Mario Kart Wii and Retro Rewind, native for iOS, iPadOS, macOS, tvOS, and Android",
+      "subtitle": "Mario Kart Wii and Retro Rewind, native for Android, iOS, iPadOS and macOS, with an experimental tvOS preview",
       "localizedDescription": "KartPad:\n\nKartPad builds on WiiCompiled, the original Mario Kart Wii static recompilation project created by patchzyy. WiiCompiled provides the foundational translator and runtime; KartPad maintains the Apple and Android integration, native controls, game chooser, game-data management, packaging, and releases. The projects are independently maintained.\n\nBring your own game data. KartPad requires a legally obtained supported PAL RMCP01 revision 0 Mario Kart Wii image. tvOS remains experimental.\n\nAI disclosure: KartPad uses substantial AI assistance for code, tests, documentation, debugging and maintenance. Some support replies and maintenance tasks are automated. There is no audited percentage of AI-generated code. Build, test and device records describe what was checked. This disclosure concerns KartPad's workflow, not the authorship of its upstream projects.\n\nGet KartPad:\n\nKartPad is free. On Android, download it from the.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/dev.kartpad.app.png",
       "tintColor": "#e62633",
@@ -13491,11 +13491,11 @@
       ],
       "versions": [
         {
-          "version": "6.3.38",
-          "date": "2026-11-30T12:59:04Z",
-          "localizedDescription": "Release v6.3.38:\n\n• Fix Android manga OCR and improve failure messages (71d872f04).\n• Adjust icons (b8d33edcb).\n• Add AnkiDroid card creation timing diagnostics (f66fe6d81).\n• Fix generated covers for local videos (7f8ba0aa7).\n• Fix novel reader drawer dismissal flicker (98a05cda8).\n\n• Fix backup reliability and make immersion stats optional (2b304aee0).\n• Skip empty folders in remote Local Source catalogs (93af4ae2e).\n\n• Add iOS Screen Lookup with local OCR (2a451bd2a).\n• Clarify Android Screen Lookup OCR setup (e78ed36fa).\n• Fix Manatan launch on Intel Macs (2e55eccb1).\n• Make Manatan AnkiConnect support opt-in (55ffa8bcc).\n• Restore Flashcards popup dictionary and add a setting (5eea19438).\n• Use one switch for Local Source sharing (9f52fe8a2).\n• Format OCR language tests (6e8281aef).\n\n• Add on-device OCR for more Android languages (ccf3c1574).\n\n• Fix browser extension dictionary search build (68aa73394).\n• Hide Manatan navigation inside mobile YouTube (8a5a1629b).\n\nDownloads:\n\n• The manatan-app and manatan-launcher archives are updater payloads, not the normal manual install path.\n• The legacy Manatan archives are one-time migration assets for older clients.\n• Android requires Android 8.0 or newer. Choose ARM64 for a 64-bit Android system, or ARM32 for a 32-bit Android system.\n• ARM32 support is experimental.\n\n• Firefox store updates require Mozilla validation/review. The Firefox ZIP is an unsigned submission package, not an installable signed XPI; use the AMO listing.",
-          "downloadURL": "https://github.com/KolbyML/Manatan/releases/download/v6.3.38/Manatan-v6.3.38-iOS.ipa",
-          "size": 281515206,
+          "version": "6.3.39",
+          "date": "2026-12-01T14:40:03Z",
+          "localizedDescription": "Release v6.3.39:\n\n• Keep installed sources current after catalog refresh (554cfa002).\n• Add navigation and ad blocking to source WebViews (d752e43e5).\n• Open the mining editor from card format buttons (f3e6ebd96).\n• Hide learning status controls on dictionary redirects (2e264781a).\n\n• Remember the Manatan window size and mode on Windows (26d46b569).\n• Simplify flashcard mining and media editing (1406a2cfc).\n• Fix vertical manga OCR text with Auto Sans (4f96c7241).\n• Keep video paused while hovering the dictionary (63b8c3ee1).\n• Recover browser sync when site access is restricted (d62d3f282).\n• Choose translation languages for learning profiles (58fc8b404).\n• Record subtitle toggle timings in playback diagnostics (e62337eda).\n• Let readers edit comments and add emoji (1d2bd0e78).\n• Use the shared popup layout on the Dictionary page (4601a4c2f).\n• Keep dictionary pronunciation glyphs inline (099a34ecb).\n• Speed up Android manga card saves and improve diagnostics (5b62face5).\n• Let Flashcards start the study day at a custom hour (fd39ad245).\n• Fix flashcard-based learning status eligibility and promotion (e62902953).\n• Restore Windows novel reading time (bd2d8e56c).\n• Fix Windows workspace Clippy failures (6c5169f86).\n• Adjust icons (e726a3a10).\n• Fix dictionary lookup in web EPUB readers and local files (f96d519de).\n• Repair older Manatan installs from the Mac installer (417e41556).\n• Clarify dictionary popup word status controls (c86b61786).\n• Remove the gray strip below mobile YouTube (62310de97).\n• Dismiss novel import notifications automatically (f7bda2344).\n• Edit local manga and novel metadata (6d99c747d).\n• Recognize installed recommended dictionaries (6f78425c3).\n\n• Convert committed romaji as users type in dictionary search (bbfb0d36b).\n• Use fixed-size pixel slices for local video covers (8928b4bed).\n\nDownloads:\n\n• The manatan-app and manatan-launcher archives are updater payloads, not the normal manual install path.\n• The legacy Manatan archives are one-time migration assets for older clients.\n• Android requires Android 8.0 or newer. Choose ARM64 for a 64-bit Android system, or ARM32 for a 32-bit Android system.\n• ARM32 support is experimental.\n\n• Firefox store updates require Mozilla validation/review. The Firefox ZIP is an unsigned submission package, not an installable signed XPI; use the AMO listing.",
+          "downloadURL": "https://github.com/KolbyML/Manatan/releases/download/v6.3.39/Manatan-v6.3.39-iOS.ipa",
+          "size": 281740263,
           "minOSVersion": "16.1"
         }
       ],
@@ -13734,33 +13734,6 @@
       }
     },
     {
-      "name": "TU Test",
-      "bundleIdentifier": "com.mxfia19.TwitchUnblock.test",
-      "developerName": "MXFia19",
-      "subtitle": "Watch Twitch without a subscription, at full quality, with the real chat",
-      "localizedDescription": "TwitchUnblock:\n\nWatch Twitch without a subscription, at full quality, with the real chat. An open-source app for iPhone, iPad and Apple TV.\n\nNothing to set up: install it, sign in with Twitch if you want, and watch. Vibe-coded project: built with AI coding assistants, prompted, reviewed and tested by a human. Expect rough edges: bug reports on Discord help a lot.\n\n📺 Watching:\n\n• No subscription needed: every live and every VOD, at full quality.\n• Fewer ads: the ad segments it recognizes are cut before playback. Subscribed or on Turbo? No ads at all, through your account.\n• Live sources in your order: the Bulgaria relay (test), official Twitch, or your own source or proxy.",
-      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.mxfia19.TwitchUnblock.test.png",
-      "tintColor": "#9b5ab8",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.7.74",
-          "date": "2026-11-30T20:18:08Z",
-          "localizedDescription": "Automatic build of the test-17d298 branch on 2026-11-30.\n\n• Player: in portrait, a VOD's bottom bar stays on one line again, so the progress bar no longer sits on the play button.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-444/TwitchUnblock.ipa",
-          "size": 5037204,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSCameraUsageDescription": "Used only to scan the QR code shown by the TwitchUnblock TV app, to connect your TV. Nothing is recorded.",
-          "NSMicrophoneUsageDescription": "This app doesn't use the microphone."
-        }
-      }
-    },
-    {
       "name": "EngiNote Native",
       "bundleIdentifier": "com.engikode.enginote.native",
       "developerName": "ayushheheheha",
@@ -13788,6 +13761,33 @@
           "NSCameraUsageDescription": "EngiNote shows you in a camera bubble over your note when you switch it on.",
           "NSMicrophoneUsageDescription": "EngiNote records your voice with the screen when you make a recording.",
           "NSPhotoLibraryAddUsageDescription": "EngiNote saves a recording to Photos when you choose to."
+        }
+      }
+    },
+    {
+      "name": "TwitchUnblock",
+      "bundleIdentifier": "com.mxfia19.TwitchUnblock",
+      "developerName": "MXFia19",
+      "subtitle": "Watch Twitch without a subscription, at full quality, with the real chat",
+      "localizedDescription": "TwitchUnblock:\n\nWatch Twitch without a subscription, at full quality, with the real chat. An open-source app for iPhone, iPad and Apple TV.\n\nNothing to set up: install it, sign in with Twitch if you want, and watch. Vibe-coded project: built with AI coding assistants, prompted, reviewed and tested by a human. Expect rough edges: bug reports on Discord help a lot.\n\n📺 Watching:\n\n• No subscription needed: every live and every VOD, at full quality.\n• Fewer ads: the ad segments it recognizes are cut before playback. Subscribed or on Turbo? No ads at all, through your account.\n• Live sources in your order: the Bulgaria relay (test), official Twitch, or your own source or proxy.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.mxfia19.TwitchUnblock.png",
+      "tintColor": "#9b5ab8",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.7.3",
+          "date": "2026-12-02T07:42:03Z",
+          "localizedDescription": "Automatic build of the master branch on 2026-12-02.\n\n• Settings → Player: add up to five \"My source\" and five \"My proxy\" entries, each with its own place in the source order.\n• Announcements can now show \"Report a bug\" and \"Suggest an idea\" buttons that open the report form directly.\n• Player: in portrait, a VOD's bottom bar stays on one line again, so the progress bar no longer sits on the play button.\n• VODs from channels streaming in 1440p now offer their original quality as \"1440p (Source)\", no account needed (Twitch stopped at 1080p, sometimes 720p).\n• An HEVC or AV1 original that your device can't decode in hardware is left out.\n• Player: press and hold the picture to play at 2× while your finger stays down (VODs, clips and a live you rewound), then the video goes back to its speed.\n\n• Channel points: an unknown balance is no longer shown as 0, and a resolved prediction waits for its winner.\n• Multi-live: a tile that plays briefly then fails no longer restarts forever, and audio resumes for every tile after a call.\n• Accounts: tokens are read again after the first unlock of the device, and the clip sheet says why a web sign-in was refused.\n• Various fixes: VOD lengths kept between launches, invalid channel names reported in multi-live, Discover previews that fail say so.\n• Usage sharing: the description now says the ad breaks you see are sent too.\n• Ad breaks: with the web session connected but “Watch ad-free with my sub” off, the tip now tells you to turn that setting on.\n\n• Logs: the multi-live resume line only appears when tiles were really restarted and is translated; stream and video titles in the log are no longer partly translated.\n• Apple TV: the usage sharing description also mentions the ad breaks.\n\n• Live: changing the speed during a live no longer changes the VOD speed setting.\n\n• Channel points: the bonus chest is claimed without holding up the rest, and a refused integrity check is explained when redeeming a reward.\n\n• Notifications: the channel list keeps your local follows when the account can't be read.\n• Hidden content: the list no longer says nothing is hidden when only tags are, and a hidden category keeps its picture.\n• Search: a network error is shown instead of an empty result.\n• Settings sync: after switching to another account, its own saved settings are loaded instead of being replaced by this device's.\n• Apple TV: a channel page no longer opens twice, categories refresh after 5 minutes, watch progress keeps the most recent videos, and a channel's delay is only reset once the new video loads.\n• Mac: counted as a Mac in the usage statistics.\n\n• Player: a paused live or VOD no longer starts playing by itself, with sound, when the network comes back.\n• Categories: without the web session, the heart of a category followed on your Twitch account now says how to remove it there, instead of failing silently.\n• My proxy: settings imported with another proxy address no longer keep your saved password (it could be sent to the new address).\n• Apple TV: a live or VOD stopped by an error now starts again on its own, and when the network comes back. The multi-live uses your preferred quality, and Top and categories say when they couldn't load.\n\n• A VOD quality that Twitch's CDN refuses is now skipped automatically instead of stopping on \"Retry\".\n• Bug reports now include the ad breaks seen, so Twitch's ad slate can be told apart from a frozen player.\n\n• New setting (Settings → Player): \"Autoplay in Discover\" — turn it off and a Discover page only shows its picture, with ▶︎ to start its preview when you want; a tap still opens the live.\n\n• Live notifications: the background check now uses the identifier the installed app allows, so install tools that rewrite it no longer get it refused; when iOS still refuses it (some install tools, like SideStore), Settings says plainly that live notifications can't arrive while the app is closed.\n\n• Channel points: iOS 27.0 refuses Twitch's statistics address, so the watched minutes now go through the TwitchUnblock server right away, and the log no longer shows an error when they did.\n• Logs: a frozen app is now told apart from a crash, and playback errors show iOS's error code, to find what freezes the app when switching quality.\n• After iOS restarts its media services, the audio session is set up again, so the next playback isn't silent.\n• Other improvements and fixes.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/nightly-447/TwitchUnblock.ipa",
+          "size": 5059604,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Used only to scan the QR code shown by the TwitchUnblock TV app, to connect your TV. Nothing is recorded.",
+          "NSMicrophoneUsageDescription": "This app doesn't use the microphone."
         }
       }
     }
