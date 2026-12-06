@@ -9,9 +9,9 @@
   "patreonURL": "https://ripestore.github.io/",
   "tintColor": "#6156e2",
   "featuredApps": [
-    "com.brewlog.app",
-    "com.spicylyrics.unofficial.ios",
-    "com.minh-ton.Reynard"
+    "io.github.danielnoam.waypage",
+    "com.brownbear.app",
+    "com.engikode.enginote.native"
   ],
   "apps": [
     {
@@ -5986,7 +5986,7 @@
       "versions": [
         {
           "version": "0.1.0",
-          "date": "2026-12-05T16:07:43Z",
+          "date": "2026-12-06T16:10:22Z",
           "localizedDescription": "Automated nightly build from main @ 052389f.\n\nRecent all changes so far:\n\n• fix(background): full console surface on the headless SW global (#478) (052389f).\n• fix(extensions): gate runtime.getBrowserInfo to Firefox builds only (#477) (26e0e1c).\n• feat(extensions): expose chrome.tabs enums on page + background (#476) (1aa4120).\n• feat(sandbox): add chrome.action.onUserSettingsChanged page event (#475) (dff8ebd).\n• feat(sandbox): add tabs static constants for Chrome parity (#474) (217fb37).\n• feat(browser): more free-proxy sources + live health-check before listing (#473) (d15f5b8).\n• fix(extensions): link ALL module scripts in an MV2 background page (Sidebery) (#471) (6191a4a).\n• feat(extensions): Firefox sessions values + theme/contextualIdentities (Sidebery) (#470) (08967e3).\n• fix(extensions): tabs.getCurrent returns the page's tab (OneTab) (#469) (4186545).\n• fix(engine): live-binding rewrite falls back to snapshot if uncompilable (#468) (08cad32).\n• fix(extensions): failed page module stays failed (Momentum newtab) (#467) (68f4706).\n• fix(extensions): content bridge survives LavaMoat scuttling (Phantom on pages) (#466) (e5eeb66).\n• fix(extensions): page bridge survives LavaMoat scuttling (MetaMask popup) (#465) (2de2394).\n• fix(extensions): inert MediaSource on extension pages (MetaMask UI boot) (#464) (37d8acc).\n• fix(engine): live ES-module import bindings (Phantom SW boot) (#463) (57c39d4).\n• feat(extensions): add runtime.onSuspendCanceled + management enums (#462) (ee4cea2).\n• fix(browser): toggles use the themed toggleOn tint (dark-mode match) (#461) (ee66a83).\n• feat(browser): force translation + target-language picker (#460) (ea36f49).\n• fix(extensions): give executeScript-injected code the extension's chrome (#459) (680e193).\n• feat(browser): in-page translation UI + Apple on-device backend (#458) (747168f).\n• fix(extensions): read web-accessible helpers natively, not via fetch (#457) (a6de0a7).\n• feat(browser): in-page translation foundation (engine + native core) (#456) (5db29ec).\n• feat(extensions): add chrome.tabs.removeCSS (pairs with insertCSS) (#455) (481ace8).\n• fix(extensions): run web-accessible helpers past page CSP (#454) (bf7a658).\n• fix(browser): restore chrome-extension:// page tabs across relaunch (#453) (6935d96).\n• fix(extensions): persist extension-page window.localStorage (#452) (6919d69).\n• fix(browser): keep a tab's URL across renderer reclamation (#451) (27f4799).\n• feat(extensions): expose chrome.storage area quota constants (#450) (c23150e).\n• feat(sandbox): GM_addStyle/GM_addElement return a thenable element (#449) (fc30535).\n• fix(extensions): chrome.alarms returns Promises in the MV3 worker shim (#448) (7859357).\n• feat(extensions): serve web_accessible_resources to pages (fail-closed) (#447) (a147f08).\n• feat(sandbox): stream GM_xhr responseText on progress (TM/VM parity) (#446) (8ff1d5a).\n• feat(extensions): implement chrome.identity.launchWebAuthFlow (iOS 17.4+) (#445) (20e2f24).\n• fix(sandbox): GM_addElement('style') gets the GM_addStyle CSP fallback (#444) (fc2932f).\n• feat(sandbox): live-sync dashboard value delete/clear to open pages (#443) (fae3f0e).\n• fix(sandbox): GM_getResourceURL returns a blob: URL for img-src parity (#442) (2b0edaf).\n• feat(browser): proxy quick-toggle + config in the browser menu (#441) (6f768b7).\n• feat(browser): browse \u0026 activate free proxies by country (#440) (83efdf7).\n• feat(browser): add an HTTP/HTTPS/SOCKS5 browser proxy (iOS 17+) (#439) (7415474).\n• fix(engine): GMAssetCache eviction must never wipe the lone cached asset (#438) (f81f54e).\n• feat(extensions): crypto.subtle RSA (PKCS1v15/PSS/OAEP) in the worker (#437) (975c214).\n• feat(extensions): auto-run ScriptCat-class managers in one isolated world (#436) (ae0ad4a).\n• feat(extensions): opt-in IndexedDB persistence for extension pages (#435) (981adb7).\n• feat(engine): bound GMAssetCache with a size cap + LRU eviction (#434) (b2a8b13).\n• feat(extensions): All-Isolated single-world mode for ScriptCat compat (#433) (3299e23).\n• feat(extensions): probe whether ScriptCat's runner fires an injected body (#432) (439348a).\n• fix(extensions): gate verbose .debug runtime logs behind a flag (#430) (cfa31fb).\n• test(extensions): perf-bridge carries a 90KB+ pageLoad reply intact (#431) (8346c22).\n• chore(extensions): on-device eval/CSP probe for ScriptCat eval-loader (#429) (2bdc7b9).",
           "downloadURL": "https://github.com/DudeAint/brownbear/releases/download/nightly/BrownBear-nightly.ipa",
           "size": 7484768,
@@ -6638,11 +6638,11 @@
       ],
       "versions": [
         {
-          "version": "1.74.1",
-          "date": "2026-12-03T19:22:19Z",
-          "localizedDescription": "Fixed:\n\n• A library Waypage can't read when it opens (seen once right after an update) no longer shows as empty: it tries again, and if it still can't, it says so and changes nothing. Sync also stops before deleting a big share of your clips from every device, and asks: Get them back, or Delete them everywhere.\n• Narrate on the Continue reading card now starts narrating: a tap on it only opened the clip. In a big book still opening, it waits for the whole book and then reads on from your place, instead of stopping after a few chapters.\n• Narrate: on a book whose paragraphs are separated by line breaks, the background behind the paragraph being read no longer covers the bottom of the line above.\n\nInstalling: open this page on your phone, tap Waypage.apk, and allow your browser to install apps the first time it asks. Updates install over the top and keep your data.\n\niPhone: Waypage.ipa is added here a few minutes later. It's unsigned: install it with AltStore or SideStore, which sign it with your own Apple ID.",
-          "downloadURL": "https://github.com/danielnoam/waypage/releases/download/app-v1.74.1/Waypage.ipa",
-          "size": 22680814,
+          "version": "1.75.0",
+          "date": "2026-12-06T16:13:30Z",
+          "localizedDescription": "Added:\n\n• Layout has an Auto-scroll button switch. It is on for comics and off for clips, notes and PDFs, set for each kind. While it is on, the reader's bar has the button (beside Narrate on a clip) and Aa has an Auto-scroll tab; switched off, both go.\n• Find chapters reads a story's chapter list to its end when the list's page buttons are run by the site's script, not links: the Android app draws the page out of sight and clicks through it, up to 40 pages. iOS and the web copy read the first page and any pages that have links, as before.\n• A series' Put in a collection sheet has a New collection… row: type a name, Add, and the series is in the new collection. A collection with only series in it opens on them, and can be renamed or removed.\n\nChanged:\n\n• Find chapters says which page of a list it's reading when the list goes over several pages.\n\nFixed:\n\n• Find chapters finds every chapter on readnovelfull, novelbin and their mirrors, not just the first 30 or the story's tags, and on NovelCodex, where it found none.\n\nInstalling: open this page on your phone, tap Waypage.apk, and allow your browser to install apps the first time it asks. Updates install over the top and keep your data.\n\niPhone: Waypage.ipa is added here a few minutes later. It's unsigned: install it with AltStore or SideStore, which sign it with your own Apple ID.",
+          "downloadURL": "https://github.com/danielnoam/waypage/releases/download/app-v1.75.0/Waypage.ipa",
+          "size": 22690359,
           "minOSVersion": "15.5"
         }
       ],
@@ -6713,7 +6713,7 @@
       "name": "ReadAware",
       "bundleIdentifier": "com.readaware.app",
       "developerName": "ahpxex",
-      "subtitle": "An ebook reader with a self-evolving agent: it remembers your reading across books, and plugins extend the reader and the agent alike",
+      "subtitle": "ReadAware = modern Calibre + elegant reader + extensible reading agent",
       "localizedDescription": "ReadAware is free and built in the open. If it makes your reading better, give it a star — stars are how new readers find the project.\n\nOne reader. One agent. Open-ended plugins.:\n\nReadAware is a free and open-source reader for macOS, Windows, Linux, Android, and iOS. At its center is a single agent that can use tools, answer questions in context, and build an evolving memory from the books, passages, notes, and conversations that matter to you. Around it is a sandboxed plugin system that extends the reader — and the agent — from the inside.\n\n• Stay with the sentence. Sentence-by-sentence reading keeps the page calm, focused, and ADHD-friendly.\n• Mark things your way. Underline, highlight, and write notes without breaking your reading flow.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.readaware.app.png",
       "tintColor": "#d1a15b",
@@ -13665,9 +13665,9 @@
       "versions": [
         {
           "version": "3.0",
-          "date": "2026-11-30T18:53:59Z",
-          "localizedDescription": "Unsigned build of commit 8334fc596c4ef1c4e602dc44144effd3353c43fb. Sideload this .ipa. Installs beside the web-based EngiNote.",
-          "downloadURL": "https://github.com/ayushheheheha/EngiNote/releases/download/native-build-12/EngiNoteNative.ipa",
+          "date": "2026-12-06T16:04:59Z",
+          "localizedDescription": "Unsigned build of commit 07775758bcfda965bca77e0a18fa4defd332ba10. Sideload this .ipa. Installs beside the web-based EngiNote.",
+          "downloadURL": "https://github.com/ayushheheheha/EngiNote/releases/download/native-build-17/EngiNoteNative.ipa",
           "size": 14738094,
           "minOSVersion": "17.5"
         }
