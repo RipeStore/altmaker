@@ -9,9 +9,9 @@
   "patreonURL": "https://ripestore.github.io/",
   "tintColor": "#6156e2",
   "featuredApps": [
-    "io.github.danielnoam.waypage",
-    "com.brownbear.app",
-    "com.engikode.enginote.native"
+    "sh.mateo.empo",
+    "com.wyatthoutz.birding",
+    "com.minh-ton.Reynard"
   ],
   "apps": [
     {
@@ -1175,11 +1175,11 @@
       "category": "other",
       "versions": [
         {
-          "version": "2.24.1",
-          "date": "2026-12-06T06:35:33Z",
-          "localizedDescription": "Mega alerts in Bird Gen now use the same in-app Stakeout Patch action as the other location-bearing alerts when their location can be verified against the public hotspot directory already held on the device. This also applies to the full-card Recent fallback. The deliberately compact Recent summary remains bird-only, and the bird name retains its independent Stakeout Bird destination.\n\nThe correction addresses Mega source rows whose privacy classification is unknown even though an existing public directory uniquely identifies the displayed place. An unknown source requires an exact leading place name and coordinate match, agreement with any existing location ID, and no coordinate withholding. Nearby hotspots, different names and ambiguous matches cannot become substitute destinations. No nearest-hotspot distance threshold is changed, and the enrichment makes no additional API request.\n\nExplicitly private locations keep their semantic italic label and separate qualified source-coordinate Open Maps action. Missing or withheld evidence does not acquire an invented hotspot link. Public source IDs keep their existing behavior. Saved locations, selected-area lists, personal scope and alert qualification rules are unchanged.\n\nFocused verification: seven actual/dependent DOM controls, including pointer and Enter navigation in Full/fallback and the coupled privacy/Celebrity guards; eight parse/version checks; persistence gate; two real-Chrome profiles with all sixteen Bird Gen render controls. Four removal mutations fail their intended assertions. Complete trusted catalog/six-layout and.\n\nThe .ipa below is UNSIGNED and was built by CI from 5c85817, the commit this Release points at. Sideload with AltStore.",
-          "downloadURL": "https://github.com/WyattHoutz/birding-app/releases/download/v2.24.1/BirdChaser-unsigned.ipa",
-          "size": 143639623,
+          "version": "2.25.0",
+          "date": "2026-12-07T00:21:25Z",
+          "localizedDescription": "Bird Chaser 2.25.0:\n\n• F1629 - Cold Patches origins: Here, Home/Temp and Find control Cold ranking and its map without changing saved locations, personal lists, Busy's saved-base scope or the selected region. Pending/denied location, cancelled Find, retained-cache ownership and obsolete callbacks are handled independently.\n• F1630/F1631 - Compact Busy Patches: Keep live progress, coverage and cache state above the map; move the full current-estimate diagnostics into the existing info dialog. Each row puts distance below its activity icon, with one continuous details column beside it. Measured narrow/large-text sizing accommodates platform font differences.\n• F1633 - Current-region Pro Patches: Use this year's species leaderboard ranks 1-100 for the navbar's selected region, not a legacy two-county effort sample or an All-birders bypass. Clearly disclose the bounded recent public evidence, source counties and unplaced members. Unavailable current-region sources do not silently substitute historical data.\n• F1634 - One patch per birder: Select the highest recorded public-list count, then the latest recorded observation date; equal/missing dates use stable ordering. Filtering applies to that winner, not a substituted nearby runner-up. The distinctiveness formula and acquisition budget are unchanged.\n• F1635 - Shared Pro Patches: Rank, Patch, Names and Distance show identity-safe shared groups above compact individual entries. Common All/configured-radius and Distance/Rank controls apply to both. Shared ranks are consecutive within the selected scope and retained during distance sorting. Hotspot links open the existing Stakeout page; member names navigate to their matching entries.\n• F1636 - Mega location names: Use the same canonical hotspot-name formatter as other alerts, without appended county/state/country when directory identity is available. Preserve real commas, privacy/withholding safeguards and independent bird, Maps and Stakeout actions.\n\nInstallation: BirdChaser-unsigned.ipa is a sideload artifact, not an App Store install. Use an appropriate signing tool such as AltStore/AltServer. Free-Apple-ID sideloads require periodic renewal. Signed TestFlight delivery is independent: upload or Apple processing alone is not confirmation of tester eligibility or account visibility.\n\nNot exercised on device: Native location prompts, device-only rendering, account-specific source access and exact-build TestFlight visibility require device evidence; desktop DOM and Chrome checks do not claim those results. Recent public-list evidence is not complete personal history.",
+          "downloadURL": "https://github.com/WyattHoutz/birding-app/releases/download/v2.25.0/BirdChaser-unsigned.ipa",
+          "size": 143643910,
           "minOSVersion": "15.0"
         }
       ],
@@ -3591,10 +3591,10 @@
       "versions": [
         {
           "version": "0.13.1",
-          "date": "2026-12-04T10:22:15Z",
-          "localizedDescription": "What's fixed:\n\n• Scrolling through threads with many videos takes much less work, so the phone doesn't get as warm: the bar at the top, the tab bar, the unread button and the buttons over videos in the fullscreen viewer are solid instead of frosted.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.1%2B331/Runner.ipa",
-          "size": 32622042,
+          "date": "2026-12-06T20:31:58Z",
+          "localizedDescription": "📜 A new list for threads:\n\n• Threads are now shown by a new scrolling list. Opening at your place, jumping to a post, folding replies and the scrollbar should work as before: please report a thread that jumps or loses your place.\n\n🖼️ Placeholders for pictures and videos:\n\n• A picture or video in a thread shows a soft grey box where it will be while it loads, so scrolling doesn't pass empty gaps.\n\n🧭 Cleaner bars:\n\n• The bar at the top is solid with a line under it once you scroll, and the tab bar and the unread button float over the page on a soft shadow.\n\nWhat's fixed:\n\n• Videos in the full-screen viewer play more smoothly, as the blurred background behind them is no longer redrawn for every frame.\n• Pulling to refresh a thread again while it's still checking waits for the answer, rather than saying there are no new posts at once.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.1%2B333/Runner.ipa",
+          "size": 32633517,
           "minOSVersion": "17.0"
         }
       ],
@@ -5144,10 +5144,10 @@
       "versions": [
         {
           "version": "0.2.7",
-          "date": "2026-12-06T08:34:04Z",
+          "date": "2026-12-06T22:30:18Z",
           "localizedDescription": "",
           "downloadURL": "https://github.com/kyrielie/nectar/releases/download/v0.2.7/Nectar-unsigned.ipa",
-          "size": 7634495,
+          "size": 7716514,
           "minOSVersion": "16.0"
         }
       ],
@@ -5300,11 +5300,11 @@
       ],
       "versions": [
         {
-          "version": "0.24.2",
-          "date": "2026-12-06T10:07:14Z",
-          "localizedDescription": "Bug Fixes \u0026 Improvements:\n\n• Reduced resource usage by prioritizing the tabs you're viewing, suspend inactive ones, and unloading older tabs when memory is low.\n\n• Fixed occasional crashes caused by UIKit auto layout being triggered off the main thread during Gecko's compositor commits.\n\n• Made several UI fixes and improvements.",
-          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.2/Reynard.ipa",
-          "size": 115436884,
+          "version": "0.24.3",
+          "date": "2026-12-06T23:57:57Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.3/Reynard.ipa",
+          "size": 115436079,
           "minOSVersion": "13.0"
         }
       ],
@@ -6193,10 +6193,10 @@
       "versions": [
         {
           "version": "1.1",
-          "date": "2026-12-05T19:04:34Z",
+          "date": "2026-12-06T20:59:48Z",
           "localizedDescription": "The nightly release is generated after each commit to develop and contains the newest engine and screenpack files. It is intended for testing and may contain regressions or changes not yet covered by the stable documentation.",
           "downloadURL": "https://github.com/ikemen-engine/Ikemen-GO/releases/download/nightly/Ikemen_GO-dev-ios.ipa",
-          "size": 56256976,
+          "size": 56257573,
           "minOSVersion": "17.0"
         }
       ],
@@ -7167,11 +7167,11 @@
       ],
       "versions": [
         {
-          "version": "2.1.0",
-          "date": "2026-12-05T16:50:26Z",
-          "localizedDescription": "Beta. Not yet verified on every device: reminders and their buttons, the Android widget, the iPhone build and Windows. Please report problems in Issues.\n\nWhat's new:\n\n• Today is now Home, with a house icon: it shows more than today's classes.\n• Needs marking, one course at a time. When classes wait in two or more courses, buttons above the list show one course's classes. Mark all attended asks first now, and marks only the classes shown.\n• Tapping \"How was class?\" opens that class, to mark it or add a note.\n• The semester form: \"Week starts on\" is a menu, and the days shown in the week are one row of round buttons, like the days of a meeting and of the course builder.\n• Deleting a semester says which one, and how many courses go with it.\n• Find in Panopto is in every class's recording field. Where this device can't look, it says why: Panopto isn't set up yet, it's set up on another device, or its sign-in expired, with the button that fixes it.\n\nDownloads:\n\nThe website has a button for your device: https://emanuel4100.github.io/LecCheck2/\n\n• Android: LecCheck-2.1.0-beta-android-arm64.apk for most phones, or the universal LecCheck-2.1.0-beta-android.apk.\n• iPhone: in AltStore or SideStore, add this source: https://raw.githubusercontent.com/Emanuel4100/LecCheck2/altstore/altstore-source.json\n• Linux: install the Flatpak, then it updates itself: flatpak install --user https://emanuel4100.github.io/LecCheck2/leccheck.flatpakref (or open leccheck.flatpakref in your software center). Installed with install.sh before? 2.0.0-beta.15 offers Move to the Flatpak; from an older one, install the Flatpak as above and sign in or import a backup.\n• Windows (experimental; 64-bit Windows 10 or 11): run LecCheck-2.1.0-beta-windows-setup.exe, then LecCheck updates itself. The setup isn't signed yet, so Windows may say it protected your PC: choose More info, then Run anyway. No reminders on Windows yet.",
-          "downloadURL": "https://github.com/Emanuel4100/LecCheck2/releases/download/v2.1.0-beta/LecCheck-2.1.0-beta-ios.ipa",
-          "size": 11864781,
+          "version": "2.1.1",
+          "date": "2026-12-06T21:08:21Z",
+          "localizedDescription": "Beta. Not yet verified on every device: reminders and their buttons, the Android widget, the iPhone build and Windows. Please report problems in Issues.\n\nWhat's new:\n\n• Settings → Appearance is smooth again. Choosing a color theme or switching light and dark no longer stutters, most noticeably on Windows: LecCheck now works out each theme's colors once instead of on every frame of the change.\n• Smoother window resizing on Windows and Linux. Dragging the window's edge no longer redraws every screen at each step, only when the layout actually changes.\n• A friendlier Windows setup. Fewer pages to click through, LecCheck's own colors and icon, and if LecCheck is open the setup closes it for you. Installed apps now shows the publisher as LecCheck. Uninstalling asks whether to delete your data too: No is the default and keeps it for a later install.\n• Updates install quietly, and say so. After Restart, LecCheck shows \"Updating LecCheck…\" for a moment, closes, and opens again with the new version a few seconds later, with no setup window in between on Windows. It then says Updated to … once, with What's new, or that the update didn't install so you can try again. If the setup runs into a problem, its message still shows.\n\nDownloads:\n\nThe website has a button for your device: https://emanuel4100.github.io/LecCheck2/\n\n• Android: LecCheck-2.1.1-beta-android-arm64.apk for most phones, or the universal LecCheck-2.1.1-beta-android.apk.\n• iPhone: in AltStore or SideStore, add this source: https://raw.githubusercontent.com/Emanuel4100/LecCheck2/altstore/altstore-source.json\n• Linux: install the Flatpak, then it updates itself: flatpak install --user https://emanuel4100.github.io/LecCheck2/leccheck.flatpakref (or open leccheck.flatpakref in your software center). Installed with install.sh before? 2.0.0-beta.15 offers Move to the Flatpak; from an older one, install the Flatpak as above and sign in or import a backup.\n• Windows (experimental; 64-bit Windows 10 or 11): run LecCheck-2.1.1-beta-windows-setup.exe, then LecCheck updates itself. The setup isn't signed yet, so Windows may say it protected your PC: choose More info, then Run anyway. No reminders on Windows yet.",
+          "downloadURL": "https://github.com/Emanuel4100/LecCheck2/releases/download/v2.1.1-beta/LecCheck-2.1.1-beta-ios.ipa",
+          "size": 11870167,
           "minOSVersion": "15.0"
         }
       ],
@@ -7509,10 +7509,10 @@
       "versions": [
         {
           "version": "2.20.0",
-          "date": "2026-12-06T03:48:41Z",
-          "localizedDescription": "Pageturner from run 47604414101, commit e84da9c. Unsigned: sideload it, or add the source to AltStore / SideStore for updates.",
-          "downloadURL": "https://github.com/PossiblyPengu/PageTurner/releases/download/ios-build-47604414101/Pageturner.ipa",
-          "size": 29517891,
+          "date": "2026-12-06T22:12:37Z",
+          "localizedDescription": "Pageturner from run 47707577445, commit 4142ba2. Unsigned: sideload it, or add the source to AltStore / SideStore for updates.",
+          "downloadURL": "https://github.com/PossiblyPengu/PageTurner/releases/download/ios-build-47707577445/Pageturner.ipa",
+          "size": 29518516,
           "minOSVersion": "17.0"
         }
       ],
@@ -8484,11 +8484,11 @@
       ],
       "versions": [
         {
-          "version": "0.13.0",
-          "date": "2026-11-28T17:27:02Z",
-          "localizedDescription": "Features:\n\n• Announce the rpg maker files in what's new (#345) (051d987).\n\niPhone and iPad: install the app with a sideloading tool. Install Empo on an iPhone or iPad shows how.\n\nMac: macOS blocks the app the first time you open it. Install Empo on a Mac shows how to allow it.",
-          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.13.0/Empo-ios.ipa",
-          "size": 102246083,
+          "version": "0.13.1",
+          "date": "2026-12-07T00:29:52Z",
+          "localizedDescription": "Bug Fixes:\n\n• Keep a game that is in a subfolder of another game in that game (#347) (d3d4f6b).\n• Show an alert when a game core cannot open (#357) (e1a142a).\n• Pick Ruby 3.1 for one Ruby 2 syntax line (#356) (ba45314).\n• Keep the empty folders of a game (#358) (196c7cf).\n• Drop crashes of other apps that have frames with no binary (#360) (73893cb).\n• Search for a game's sound font off the main thread before it starts (#361) (51a4a19).\n• Answer AmUtils GetSecurityCode from the game's own files and add SHGetFolderPath (mateo-m/mkxp-z-apple-mobile#130) (3b3acd4).\n• Clear the display data after a screen disconnects (mateo-m/mkxp-z-apple-mobile#132) (9ff9fdc).\n• Keep the methods that nil already has (mateo-m/mkxp-z-apple-mobile#133) (5e1862b).\n• Size the ruby 1.8 stack check from the rgss thread (mateo-m/mkxp-z-apple-mobile#134) (80a6467).\n• Run the game's own loader to pick the Data/Scripts files (mateo-m/mkxp-z-apple-mobile#135) (e4b958a).\n• Give plugins the util and process modules (mateo-m/mvmz-apple-mobile#14) (06dcced).\n\nFeatures:\n\n• Report each missing Windows function (#355) (f96923f).\n• Report each missing Windows function to the host (mateo-m/mkxp-z-apple-mobile#131) (6268a39).\n\nOther:\n\n• Update the MV/MZ core pin to v13 (#348) (651d0d7).\n• Update mimalloc to v3.7.2 (#352) (77370dc).\n• Update the core pin to v34 (#353) (dd349cd).\n• Update the core and ANGLE pins (#354) (0cbe7c4).\n• Update the core pin to v36 (#362) (9a5f8f9).\n\niPhone and iPad: install the app with a sideloading tool. Install Empo on an iPhone or iPad shows how.\n\nMac: macOS blocks the app the first time you open it. Install Empo on a Mac shows how to allow it.",
+          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.13.1/Empo-ios.ipa",
+          "size": 102269610,
           "minOSVersion": "17.0"
         }
       ],
@@ -9469,7 +9469,7 @@
       "bundleIdentifier": "io.github.thatguymcd.dkrr.ios",
       "developerName": "ThatGuyMcd",
       "subtitle": "Diddy Kong Racing - Recompiled (By ThatGuyMcd)",
-      "localizedDescription": "DKR-R v1.0.17:\n\nOpen Speedrunning \u0026 Leaderboards beside Start Casual Gameplay. The Getting Started guide and tour show how to race and post your first run. Full Game and single-track replays start after a short buffer and support seeking. Sign in with Discord from Play and choose whether to stay logged in.\n\nThis release fixes an online checkpoint crash, reports graphics startup failures in the Launcher and repairs Linux AppImage updates. The DKR-R website now has a community homepage, News \u0026 Updates, expanded player profiles and optional push notifications.\n\nUse matching builds for online play. Bring your own legally obtained.\n\ndocumentation index and validation record.\n\nGet started:\n\n• Windows: extract the whole ZIP and start DKR-R.exe. Keep assets, libexec, helpers and licence notices together.\n• Linux / Steam Deck: make the AppImage executable and launch it.",
+      "localizedDescription": "DKR-R v1.0.18:\n\nSet your own music for original courses, all six Adventure hubs and all ten boss races with Custom Soundtracks 1.3.0. Course playlists work in Track Select and offline Adventure and Adventure 2. Import the supplied mod and choose a location in its Details. You can also edit Custom Magic Codes in the game under Options \u003e Magic Codes \u003e View Codes. Modding SDK 2.1 includes the soundtrack example.\n\nRace your best ghost straight from the finish card, or pause your own replay and choose Take the wheel to practise a section. Track Select also lists custom challenge arenas. The launcher supports Discord sign-in from another device and shows more detail when graphics startup fails.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/io.github.thatguymcd.dkrr.ios.png",
       "tintColor": "#37a4ad",
       "category": "games",
@@ -9603,7 +9603,7 @@
       "bundleIdentifier": "com.devz.cod4ios",
       "developerName": "DevZer0D4Y",
       "subtitle": "Call of Duty 4 port for iOS, Android and Nintendo Switch",
-      "localizedDescription": "Only the iOS and Android versions are ready for now!!:\n\nCall of Duty 4: Modern Warfare on iPhone, iPad, Android and Nintendo Switch based on KisakCOD.\n\nCOD4iOS includes single-player and CoD4x multiplayer in one app, with touch controls and Xbox-style controller support. This source release is 1.0.3, build 4. The port is still in development, so expect bugs and differences between devices and servers.\n\nYou need your own copy of the original PC game, Call of Duty 4: Modern Warfare (2007). Modern Warfare Remastered files will not work. The source and IPA do not include the retail game data.\n\nAndroid: COD4Android is the same game for Android phones and handhelds. See the Android tutorial below.",
+      "localizedDescription": "Only the iOS and Android versions are ready for now!!:\n\nCall of Duty 4: Modern Warfare on iPhone, iPad, Android and Nintendo Switch based on KisakCOD.\n\nCOD4iOS includes single-player and CoD4x multiplayer in one app, with touch controls and Xbox-style controller support. The port is still in development, so expect bugs and differences between devices and servers.\n\nYou need your own copy of the original PC game, Call of Duty 4: Modern Warfare (2007). Modern Warfare Remastered files will not work. The source and IPA do not include the retail game data.\n\nAndroid: COD4Android is the same game for Android phones and handhelds. See the Android tutorial below.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.devz.cod4ios.png",
       "tintColor": "#61762d",
       "category": "games",
@@ -9944,11 +9944,11 @@
       ],
       "versions": [
         {
-          "version": "0.8.144",
-          "date": "2026-12-05T21:20:49Z",
+          "version": "0.8.145",
+          "date": "2026-12-06T21:19:33Z",
           "localizedDescription": "",
-          "downloadURL": "https://github.com/kevinch3/NicotinD/releases/download/v0.8.144/NicotinD-0.8.144-unsigned.ipa",
-          "size": 1731785,
+          "downloadURL": "https://github.com/kevinch3/NicotinD/releases/download/v0.8.145/NicotinD-0.8.145-unsigned.ipa",
+          "size": 1770688,
           "minOSVersion": "15.0"
         }
       ],
@@ -11149,11 +11149,11 @@
       "tintColor": "#2cc043",
       "category": "entertainment",
       "screenshotURLs": [
-        "https://cdn.jsdelivr.net/gh/juananzzz/resonus@main/assets/screenshots/dark-home.jpg",
-        "https://cdn.jsdelivr.net/gh/juananzzz/resonus@main/assets/screenshots/dark-player.jpg",
-        "https://cdn.jsdelivr.net/gh/juananzzz/resonus@main/assets/screenshots/dark-album.jpg",
-        "https://cdn.jsdelivr.net/gh/juananzzz/resonus@main/assets/screenshots/dark-library.jpg",
-        "https://cdn.jsdelivr.net/gh/juananzzz/resonus@main/assets/screenshots/artist.jpg"
+        "https://cdn.jsdelivr.net/gh/juananzzz/resonus@main/assets/screenshots/framed/dark-home.webp",
+        "https://cdn.jsdelivr.net/gh/juananzzz/resonus@main/assets/screenshots/framed/dark-player.webp",
+        "https://cdn.jsdelivr.net/gh/juananzzz/resonus@main/assets/screenshots/framed/dark-album.webp",
+        "https://cdn.jsdelivr.net/gh/juananzzz/resonus@main/assets/screenshots/framed/dark-library.webp",
+        "https://cdn.jsdelivr.net/gh/juananzzz/resonus@main/assets/screenshots/framed/artist.webp"
       ],
       "versions": [
         {
