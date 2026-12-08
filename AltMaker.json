@@ -9,9 +9,9 @@
   "patreonURL": "https://ripestore.github.io/",
   "tintColor": "#6156e2",
   "featuredApps": [
-    "com.wyatthoutz.birding",
     "app.mangatan.mangatan",
-    "com.leccheck.app"
+    "io.linuxserver.sealskinisolation",
+    "com.crispstrobe.crisperweaver"
   ],
   "apps": [
     {
@@ -643,11 +643,11 @@
       "category": "other",
       "versions": [
         {
-          "version": "1a4f9b8",
-          "date": "2026-12-07T10:56:12Z",
+          "version": "0ba92a8",
+          "date": "2026-12-08T05:57:18Z",
           "localizedDescription": "Pre-releases may contain security vulnerabilities. We do not publish advisories for vulnerabilities introduced and fixed between consecutive versioned releases.",
-          "downloadURL": "https://github.com/selkies-project/sealskin/releases/download/1a4f9b8/sealskin-v0.5.3.ipa",
-          "size": 1760125,
+          "downloadURL": "https://github.com/selkies-project/sealskin/releases/download/0ba92a8/sealskin-v0.5.3.ipa",
+          "size": 1760122,
           "minOSVersion": "26.0"
         }
       ],
@@ -1701,10 +1701,10 @@
       "versions": [
         {
           "version": "1.1.0",
-          "date": "2026-12-06T01:23:08Z",
-          "localizedDescription": "Built from 3e0a326 on main. Windows: HandTracker--portable.exe (no install). Mac: HandTracker--mac-arm64.dmg (Apple silicon) or HandTracker--mac-x64.dmg (Intel); the first time, open it from System Settings → Privacy \u0026 Security → Open Anyway. Linux: hand-tracker_amd64.deb (sudo apt install ./hand-trackeramd64.deb). Raspberry Pi 4/5 and other 64-bit ARM Linux: hand-trackerarm64.deb. Android: HandTracker-.apk. iPhone and iPad: HandTracker--ios-unsigned.ipa, installed with Sideloadly or AltStore and your Apple ID (re-install every 7 days with a free Apple ID). Chrome (the hand mouse for web pages): HandTracker--chrome-extension.zip, unzipped and loaded in chrome://extensions with Developer mode on (Load unpacked). Apps of their own, for each of these the same way: Hand Mouse (the hand mouse alone): HandMouse-; Remote Recording (controlling camera rigs, or being one): RemoteRecording-; Recording Converter (opening and converting recordings and videos): RecordingConverter-; 3D Models (building 3D models of small objects from pictures, looking around them, saving them in other formats): 3DModels-; Cluster (your Raspberry Pis in one place: health, camera rigs, updates; each Pi joins with cluster/setup.sh): Cluster- (Windows, Mac, Linux, Android, iPhone; PiCluster-.apk and .ipa are the same, for phones whose Cluster app is from before its rename; Cluster32-.apk for Android phones and tablets that run only 32-bit apps); on Linux hand-mouse.deb, remote-recording_.deb, recording-converter_.deb, 3d-models_.deb and hand-tracker-cluster_*.deb.",
+          "date": "2026-12-07T18:31:08Z",
+          "localizedDescription": "Built from 33cb6eb on main. Windows: HandTracker--portable.exe (no install). Mac: HandTracker--mac-arm64.dmg (Apple silicon) or HandTracker--mac-x64.dmg (Intel); the first time, open it from System Settings → Privacy \u0026 Security → Open Anyway. Linux: hand-tracker_amd64.deb (sudo apt install ./hand-trackeramd64.deb). Raspberry Pi 4/5 and other 64-bit ARM Linux: hand-trackerarm64.deb. Android: HandTracker-.apk. iPhone and iPad: HandTracker--ios-unsigned.ipa, installed with Sideloadly or AltStore and your Apple ID (re-install every 7 days with a free Apple ID). Chrome (the hand mouse for web pages): HandTracker--chrome-extension.zip, unzipped and loaded in chrome://extensions with Developer mode on (Load unpacked). Apps of their own, for each of these the same way: Hand Mouse (the hand mouse alone): HandMouse-; Remote Recording (controlling camera rigs, or being one): RemoteRecording-; Recording Converter (opening and converting recordings and videos): RecordingConverter-; 3D Models (building 3D models of small objects from pictures, looking around them, saving them in other formats): 3DModels-; Cluster (your Raspberry Pis in one place: health, camera rigs, updates; each Pi joins with cluster/setup.sh): Cluster- (Windows, Mac, Linux, Android, iPhone; PiCluster-.apk and .ipa are the same, for phones whose Cluster app is from before its rename; Cluster32-.apk for Android phones and tablets that run only 32-bit apps); on Linux hand-mouse.deb, remote-recording_.deb, recording-converter_.deb, 3d-models_.deb and hand-tracker-cluster_*.deb.",
           "downloadURL": "https://github.com/alexandermulholland92/hand-tracker/releases/download/latest-build/HandMouse-1.1.0-ios-unsigned.ipa",
-          "size": 14896820,
+          "size": 14896855,
           "minOSVersion": "15.0"
         }
       ],
@@ -3591,10 +3591,10 @@
       "versions": [
         {
           "version": "0.13.1",
-          "date": "2026-12-07T12:37:59Z",
-          "localizedDescription": "☁️ Clearer iCloud sync status:\n\n• Settings → iCloud sync says when everything is up to date, when this phone hasn't caught up with your other devices yet, and how far a saved file coming down is, next to what's going up.\n\n🔍 Search your saved files:\n\n• In the Saved tab's viewer, the search button looks for a picture, or the frame a video is showing, on Google Lens, Yandex, SauceNAO, IQDB or trace.moe.\n\n🤏 Pinch the Saved tab:\n\n• Pinch the Saved tab to show one, two or three files across on iPhone, more on iPad, and it stays that way on that device. Your files are one grid now, without the Today, Yesterday and This week headings.\n\n🃏 Tidier cards:\n\n• Cards all over the app have slightly smaller corners, and in the grids of a board, Bookmarks, Search and the Saved tab they sit closer together.\n\nWhat's fixed:\n\n• Searching a video's frame has back, forward, share and open-in-browser buttons, and a result you tap opens in your browser, so the results are still there when you come back.\n• With iCloud sync, a phone opened after a week or more no longer forgets your place, unread replies and hidden posts in threads you read on another device meanwhile.\n• With iCloud sync, what changed on your other devices shows up at once when you open the app, rather than Continue reading and the Saved tab changing again and again while it comes in.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.1%2B334/Runner.ipa",
-          "size": 32663163,
+          "date": "2026-12-07T18:42:47Z",
+          "localizedDescription": "🍀 4chan's own styles:\n\n• Choose Yotsuba, Yotsuba B, Futaba, Burichan, Tomorrow or Photon under Settings → Theme to make the app look like 4chan in that style: its page and post boxes, and names, subjects, greentext and quotes in its colors, with Futaba and Burichan in a serif font like 4chan's Times. Tomorrow is always dark and the others always light, and like every theme, they wear the holiday's colors on holidays.\n\n🎄 Holiday colors in OLED:\n\n• With OLED chosen, the app now wears the holiday's colors on holidays too, light or dark as set under Settings → Theme → Appearance, and turns black again after.\n\nWhat's fixed:\n\n• Quotes in a thread that was open while you changed the theme take its colors right away, instead of keeping the old ones.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.1%2B336/Runner.ipa",
+          "size": 32668590,
           "minOSVersion": "17.0"
         }
       ],
@@ -3798,11 +3798,11 @@
       "category": "social",
       "versions": [
         {
-          "version": "26.12.2",
-          "date": "2026-12-02T23:10:58Z",
-          "localizedDescription": "Changes:\n\n• fix(windows): keep the WebView capture patch LF on Windows checkouts (#875).\n• feat(image-gen): optional key and x-goog-api-key for OpenAI/Gemini (#874).\n\n• fix(embeddings): restore vector blobs and bound decoding (#871).\n• feat(site): add the 26.12.1 article.\n\nAndroid:\n\n• v26.12.2.apk — universal, runs on any phone (32- and 64-bit).\n• v26.12.2-arm64-v8a.apk / v26.12.2-armeabi-v7a.apk — smaller, pick your device's ABI.\n\nWindows:\n\n• v26.12.2-windows-setup.exe — installer, updates itself from inside the app.\n• v26.12.2-windows.zip — portable copy, nothing to install.",
-          "downloadURL": "https://github.com/hydall/Glaze/releases/download/v26.12.2/v26.12.2.ipa",
-          "size": 27043358,
+          "version": "26.12.3",
+          "date": "2026-12-07T18:31:22Z",
+          "localizedDescription": "Changes:\n\n• fix: follow-ups for card update from file and memory auto-approve.\n• feat(characters): allow updating an existing character card from file (#878).\n• feat(memory): add auto-approve toggle for generated memory drafts (#877).\n• feat(site): add the 26.12.2 article.\n\nAndroid:\n\n• v26.12.3.apk — universal, runs on any phone (32- and 64-bit).\n• v26.12.3-arm64-v8a.apk / v26.12.3-armeabi-v7a.apk — smaller, pick your device's ABI.\n\nWindows:\n\n• v26.12.3-windows-setup.exe — installer, updates itself from inside the app.\n• v26.12.3-windows.zip — portable copy, nothing to install.",
+          "downloadURL": "https://github.com/hydall/Glaze/releases/download/v26.12.3/v26.12.3.ipa",
+          "size": 27061166,
           "minOSVersion": "15.0"
         }
       ],
@@ -5986,10 +5986,10 @@
       "versions": [
         {
           "version": "0.1.0",
-          "date": "2026-12-06T16:10:22Z",
+          "date": "2026-12-07T20:32:45Z",
           "localizedDescription": "Automated nightly build from main @ 052389f.\n\nRecent all changes so far:\n\n• fix(background): full console surface on the headless SW global (#478) (052389f).\n• fix(extensions): gate runtime.getBrowserInfo to Firefox builds only (#477) (26e0e1c).\n• feat(extensions): expose chrome.tabs enums on page + background (#476) (1aa4120).\n• feat(sandbox): add chrome.action.onUserSettingsChanged page event (#475) (dff8ebd).\n• feat(sandbox): add tabs static constants for Chrome parity (#474) (217fb37).\n• feat(browser): more free-proxy sources + live health-check before listing (#473) (d15f5b8).\n• fix(extensions): link ALL module scripts in an MV2 background page (Sidebery) (#471) (6191a4a).\n• feat(extensions): Firefox sessions values + theme/contextualIdentities (Sidebery) (#470) (08967e3).\n• fix(extensions): tabs.getCurrent returns the page's tab (OneTab) (#469) (4186545).\n• fix(engine): live-binding rewrite falls back to snapshot if uncompilable (#468) (08cad32).\n• fix(extensions): failed page module stays failed (Momentum newtab) (#467) (68f4706).\n• fix(extensions): content bridge survives LavaMoat scuttling (Phantom on pages) (#466) (e5eeb66).\n• fix(extensions): page bridge survives LavaMoat scuttling (MetaMask popup) (#465) (2de2394).\n• fix(extensions): inert MediaSource on extension pages (MetaMask UI boot) (#464) (37d8acc).\n• fix(engine): live ES-module import bindings (Phantom SW boot) (#463) (57c39d4).\n• feat(extensions): add runtime.onSuspendCanceled + management enums (#462) (ee4cea2).\n• fix(browser): toggles use the themed toggleOn tint (dark-mode match) (#461) (ee66a83).\n• feat(browser): force translation + target-language picker (#460) (ea36f49).\n• fix(extensions): give executeScript-injected code the extension's chrome (#459) (680e193).\n• feat(browser): in-page translation UI + Apple on-device backend (#458) (747168f).\n• fix(extensions): read web-accessible helpers natively, not via fetch (#457) (a6de0a7).\n• feat(browser): in-page translation foundation (engine + native core) (#456) (5db29ec).\n• feat(extensions): add chrome.tabs.removeCSS (pairs with insertCSS) (#455) (481ace8).\n• fix(extensions): run web-accessible helpers past page CSP (#454) (bf7a658).\n• fix(browser): restore chrome-extension:// page tabs across relaunch (#453) (6935d96).\n• fix(extensions): persist extension-page window.localStorage (#452) (6919d69).\n• fix(browser): keep a tab's URL across renderer reclamation (#451) (27f4799).\n• feat(extensions): expose chrome.storage area quota constants (#450) (c23150e).\n• feat(sandbox): GM_addStyle/GM_addElement return a thenable element (#449) (fc30535).\n• fix(extensions): chrome.alarms returns Promises in the MV3 worker shim (#448) (7859357).\n• feat(extensions): serve web_accessible_resources to pages (fail-closed) (#447) (a147f08).\n• feat(sandbox): stream GM_xhr responseText on progress (TM/VM parity) (#446) (8ff1d5a).\n• feat(extensions): implement chrome.identity.launchWebAuthFlow (iOS 17.4+) (#445) (20e2f24).\n• fix(sandbox): GM_addElement('style') gets the GM_addStyle CSP fallback (#444) (fc2932f).\n• feat(sandbox): live-sync dashboard value delete/clear to open pages (#443) (fae3f0e).\n• fix(sandbox): GM_getResourceURL returns a blob: URL for img-src parity (#442) (2b0edaf).\n• feat(browser): proxy quick-toggle + config in the browser menu (#441) (6f768b7).\n• feat(browser): browse \u0026 activate free proxies by country (#440) (83efdf7).\n• feat(browser): add an HTTP/HTTPS/SOCKS5 browser proxy (iOS 17+) (#439) (7415474).\n• fix(engine): GMAssetCache eviction must never wipe the lone cached asset (#438) (f81f54e).\n• feat(extensions): crypto.subtle RSA (PKCS1v15/PSS/OAEP) in the worker (#437) (975c214).\n• feat(extensions): auto-run ScriptCat-class managers in one isolated world (#436) (ae0ad4a).\n• feat(extensions): opt-in IndexedDB persistence for extension pages (#435) (981adb7).\n• feat(engine): bound GMAssetCache with a size cap + LRU eviction (#434) (b2a8b13).\n• feat(extensions): All-Isolated single-world mode for ScriptCat compat (#433) (3299e23).\n• feat(extensions): probe whether ScriptCat's runner fires an injected body (#432) (439348a).\n• fix(extensions): gate verbose .debug runtime logs behind a flag (#430) (cfa31fb).\n• test(extensions): perf-bridge carries a 90KB+ pageLoad reply intact (#431) (8346c22).\n• chore(extensions): on-device eval/CSP probe for ScriptCat eval-loader (#429) (2bdc7b9).",
           "downloadURL": "https://github.com/DudeAint/brownbear/releases/download/nightly/BrownBear-nightly.ipa",
-          "size": 7484768,
+          "size": 7484763,
           "minOSVersion": "16.4"
         }
       ],
@@ -6193,10 +6193,10 @@
       "versions": [
         {
           "version": "1.1",
-          "date": "2026-12-06T20:59:48Z",
+          "date": "2026-12-07T23:43:29Z",
           "localizedDescription": "The nightly release is generated after each commit to develop and contains the newest engine and screenpack files. It is intended for testing and may contain regressions or changes not yet covered by the stable documentation.",
           "downloadURL": "https://github.com/ikemen-engine/Ikemen-GO/releases/download/nightly/Ikemen_GO-dev-ios.ipa",
-          "size": 56257573,
+          "size": 56536270,
           "minOSVersion": "17.0"
         }
       ],
@@ -7509,10 +7509,10 @@
       "versions": [
         {
           "version": "2.20.0",
-          "date": "2026-12-07T14:47:23Z",
-          "localizedDescription": "Pageturner from run 47844131108, commit 890aecc. Unsigned: sideload it, or add the source to AltStore / SideStore for updates.",
-          "downloadURL": "https://github.com/PossiblyPengu/PageTurner/releases/download/ios-build-47844131108/Pageturner.ipa",
-          "size": 29678996,
+          "date": "2026-12-08T01:51:00Z",
+          "localizedDescription": "Pageturner from run 47964669909, commit 0b4cd3c. Unsigned: sideload it, or add the source to AltStore / SideStore for updates.",
+          "downloadURL": "https://github.com/PossiblyPengu/PageTurner/releases/download/ios-build-47964669909/Pageturner.ipa",
+          "size": 29974061,
           "minOSVersion": "17.0"
         }
       ],
@@ -7751,7 +7751,7 @@
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "itzzace",
       "subtitle": "YTKACE is a free, open-source YouTube enhancer and downloader for iOS with SponsorBlock, background playback, player controls, and interface customization including liquid glass",
-      "localizedDescription": "YTKACE:\n\nAn open-source YouTube enhancement for iOS.\n\nNews, test builds and giveaways: Telegram.\n\nCompatibility:\n\n• iOS: 15.0 and newer (tweak packages); the prebuilt IPAs follow their YouTube base.\n• Architecture: arm64.\n• YTKACE: 1.2.0.\n\nYouTube 21.47.6 requires iOS 17, so two IPAs are published:\n\nPick the 21.47.6 build unless you are on iOS 16. Either one installs with TrollStore or a developer-certificate sideloader.\n\nNeed a certificate? FlareStore.\n\nBuild:\n\nFork the repository, enable Actions, open the IPA workflow and provide a direct link to a decrypted YouTube IPA you are legally allowed to use. The completed workflow provides the injected IPA as an artifact. The Deb workflow builds the tweak package.",
+      "localizedDescription": "YTKACE:\n\nAn open-source YouTube enhancement for iOS.\n\nNews, test builds and giveaways: Telegram.\n\nCompatibility:\n\n• iOS: 15.0 and newer (tweak packages); the prebuilt IPAs follow their YouTube base.\n• Architecture: arm64.\n• YTKACE: 1.2.1.\n\nYouTube 21.49.5 requires iOS 17, so two IPAs are published:\n\nPick the 21.49.5 build unless you are on iOS 16. Either one installs with TrollStore or a developer-certificate sideloader.\n\nNeed a certificate? FlareStore.\n\nBuild:\n\nFork the repository, enable Actions, open the IPA workflow and provide a direct link to a decrypted YouTube IPA you are legally allowed to use. The completed workflow provides the injected IPA as an artifact. The Deb workflow builds the tweak package.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.google.ios.youtube.png",
       "tintColor": "#ff0638",
       "category": "entertainment",
@@ -7764,11 +7764,11 @@
       ],
       "versions": [
         {
-          "version": "1.2.0",
-          "date": "2026-12-02T17:35:52Z",
-          "localizedDescription": "• What's new:.\n• Fullscreen bar editor: reorder buttons and move them into or out of ⋯, with Quality and Speed showing their current values.\n• Report, Remix and Thanks can be hidden from the fullscreen ⋯ menu.\n• Added Fix AirPlay on Roku.\n• Added Disable Ambient Mode.\n• Added Stop Feed Previews.\n• Added Show End Time.\n• Added Hide Tab Dots.\n• Added Hide Voice Search.\n• Added Disable Lock Screen Scrubbing.\n• Added Keep Posts on Channels.\n• Added Hold Search to Open Link (hold the search button to open a copied YouTube link).\n• Added a Whole Video Limit for Swipe Range.\n• Added Auto Fullscreen Only When Open for the iPhone Duo.\n• Reworked the iPhone Duo Laptop Layout.\n• Backups can now be settings only.\n• Messages and Search can now be hidden in the Shorts top bar too.\n\n• Home feed jumping back to the top with Normal Home Layout.\n• Tab bar stuck on Home after swiping out of a Short.\n• Remove Suggested Videos hiding the whole watch page.\n• Remove Comments leaving an empty gap.\n• Settings gear missing in some languages.\n• Liquid Glass tab bar turning white and shrinking on Shorts opened outside the Shorts tab.\n• Dislikes missing next to likes on newer videos.\n• Short descriptions showing another video's dislike count.\n\n• YouTube 21.47.6 requires iOS 17, so there are two IPAs:.\n• YTKACE_1.2.0_YouTube_21.47.6.ipa for iOS 17 and newer.\n• YTKACE_1.2.0_YouTube_iOS16_21.33.6.ipa for iOS 16.",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.0/YTKACE_1.2.0_YouTube_iOS16_21.33.6.ipa",
-          "size": 134658199,
+          "version": "1.2.1",
+          "date": "2026-12-07T17:57:10Z",
+          "localizedDescription": "• What's new:.\n• Updated to YouTube 21.49.5.\n\n• Added Classic Font (turns off YouTube's new title font).\n• Added Remove Comment GIFs.\n• Added YouTube Volume Boost gesture to boost the player's volume past 100%.\n• Added PiP Only With Button.\n• Added Remove Ask.\n• Added Remove Lens.\n• Ukrainian translation.\n\n• Dynamic Island showing Now Playing while the app is open with Background Audio on.\n• Menu icons and text not lining up.\n• Profile picture not showing in the iPhone Duo tab bar.\n\n• Tab bar freezing after swiping out of a Short.\n• Hidden Save button coming back when a Short is paused.\n\n• Thanks not hiding and Ask not moving into ⋯.\n• iPad fullscreen bar cutting off buttons.\n• ⋯ rows in right-to-left languages.\n• Missing Shorts and post markers.\n\n• YouTube 21.49.5 requires iOS 17, so there are two IPAs:.\n• YTKACE_1.2.1_YouTube_21.49.5.ipa for iOS 17 and newer.\n• YTKACE_1.2.1_YouTube_iOS16_21.33.6.ipa for iOS 16.",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.1/YTKACE_1.2.1_YouTube_iOS16_21.33.6.ipa",
+          "size": 134790043,
           "minOSVersion": "16.0"
         }
       ],
@@ -8484,11 +8484,11 @@
       ],
       "versions": [
         {
-          "version": "0.13.1",
-          "date": "2026-12-07T00:29:52Z",
-          "localizedDescription": "Bug Fixes:\n\n• Keep a game that is in a subfolder of another game in that game (#347) (d3d4f6b).\n• Show an alert when a game core cannot open (#357) (e1a142a).\n• Pick Ruby 3.1 for one Ruby 2 syntax line (#356) (ba45314).\n• Keep the empty folders of a game (#358) (196c7cf).\n• Drop crashes of other apps that have frames with no binary (#360) (73893cb).\n• Search for a game's sound font off the main thread before it starts (#361) (51a4a19).\n• Answer AmUtils GetSecurityCode from the game's own files and add SHGetFolderPath (mateo-m/mkxp-z-apple-mobile#130) (3b3acd4).\n• Clear the display data after a screen disconnects (mateo-m/mkxp-z-apple-mobile#132) (9ff9fdc).\n• Keep the methods that nil already has (mateo-m/mkxp-z-apple-mobile#133) (5e1862b).\n• Size the ruby 1.8 stack check from the rgss thread (mateo-m/mkxp-z-apple-mobile#134) (80a6467).\n• Run the game's own loader to pick the Data/Scripts files (mateo-m/mkxp-z-apple-mobile#135) (e4b958a).\n• Give plugins the util and process modules (mateo-m/mvmz-apple-mobile#14) (06dcced).\n\nFeatures:\n\n• Report each missing Windows function (#355) (f96923f).\n• Report each missing Windows function to the host (mateo-m/mkxp-z-apple-mobile#131) (6268a39).\n\nOther:\n\n• Update the MV/MZ core pin to v13 (#348) (651d0d7).\n• Update mimalloc to v3.7.2 (#352) (77370dc).\n• Update the core pin to v34 (#353) (dd349cd).\n• Update the core and ANGLE pins (#354) (0cbe7c4).\n• Update the core pin to v36 (#362) (9a5f8f9).\n\niPhone and iPad: install the app with a sideloading tool. Install Empo on an iPhone or iPad shows how.\n\nMac: macOS blocks the app the first time you open it. Install Empo on a Mac shows how to allow it.",
-          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.13.1/Empo-ios.ipa",
-          "size": 102269610,
+          "version": "0.13.2",
+          "date": "2026-12-07T20:27:59Z",
+          "localizedDescription": "Bug Fixes:\n\n• Start the game sound again after a call (#364) (f0328a6).\n• Give a game loader that does not sort its files the Windows order (mateo-m/mkxp-z-apple-mobile#136) (39b07a0).\n• Let the host restart the sound device after a call (mateo-m/mkxp-z-apple-mobile#137) (297e8ec).\n• Send a tile past the first page to the paged lookup when a game plugin replaces it (mateo-m/mkxp-z-apple-mobile#138) (de58a59).\n• Reopen the sound device when its resume fails (mateo-m/psdk-apple-mobile#10) (bcb81ff).\n\nOther:\n\n• Update the core and ANGLE pins (#363) (0d4e0a2).\n• Update the core and ANGLE pins (#365) (9c11192).\n\niPhone and iPad: install the app with a sideloading tool. Install Empo on an iPhone or iPad shows how.\n\nMac: macOS blocks the app the first time you open it. Install Empo on a Mac shows how to allow it.",
+          "downloadURL": "https://github.com/mateo-m/empo-app/releases/download/v0.13.2/Empo-ios.ipa",
+          "size": 102267859,
           "minOSVersion": "17.0"
         }
       ],
@@ -8514,11 +8514,11 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.14.3",
-          "date": "2026-10-17T13:24:49Z",
+          "version": "1.0.1",
+          "date": "2026-12-08T05:03:52Z",
           "localizedDescription": "",
-          "downloadURL": "https://github.com/CrispStrobe/CrisperWeaver/releases/download/v0.14.3/crisper_weaver-ios-unsigned.ipa",
-          "size": 24303749,
+          "downloadURL": "https://github.com/CrispStrobe/CrisperWeaver/releases/download/v1.0.1/crisper_weaver-ios-unsigned.ipa",
+          "size": 25602434,
           "minOSVersion": "15.0"
         }
       ],
@@ -9944,11 +9944,11 @@
       ],
       "versions": [
         {
-          "version": "0.8.145",
-          "date": "2026-12-06T21:19:33Z",
+          "version": "0.8.146",
+          "date": "2026-12-08T03:02:05Z",
           "localizedDescription": "",
-          "downloadURL": "https://github.com/kevinch3/NicotinD/releases/download/v0.8.145/NicotinD-0.8.145-unsigned.ipa",
-          "size": 1770688,
+          "downloadURL": "https://github.com/kevinch3/NicotinD/releases/download/v0.8.146/NicotinD-0.8.146-unsigned.ipa",
+          "size": 1778708,
           "minOSVersion": "15.0"
         }
       ],
@@ -10334,11 +10334,11 @@
       ],
       "versions": [
         {
-          "version": "0.4.9",
-          "date": "2026-12-04T16:41:19Z",
-          "localizedDescription": "security.ubuntu.com now 403s the openssl pool listing the love-ps4 runtime scrapes for libssl1.1, which failed the PS4 release job. The release job now downloads a pinned libssl1.1 .deb by name, checks its sha256 and hands it to make-pkg-plus.sh through PS4_PKGTOOL_OPENSSL_LIB.\n\nIssues closed:\n\n• #3150 [Idea - Not a bug] Derive default enable settings from configured games for a mod.\n• #3151 Unable to trade between fire red and emerald.\n• #3153 Problem in Red's AI.\n• #3154 [Modding API] No way to replace second frame of animated Pokemon sprites.\n• #3155 [Gen 2] Crash when opening PC Box: ROM text SetDefaultBoxNames.Box is not in the cache.\n• #3156 Lag druing Flamethrower attack animation.\n• #3158 Some NPC Pokémon have the wrong ability.\n• #3159 FRLG: script menus are confirmed by the A press that opened them when text is instant (Seagallop ferry stuck between One/Two Island, elevator).\n\n• #3162 Stat increases don't show up when you level up a pokémon with rare candies.\n• #3163 Crosshair problem in PokéNav.\n• #3164 Sync Bug.\n• #3167 Missing Animations Fire Red.\n• #3169 Substitute not working correctly in Gen 3.\n• #3170 Strength unobtainable in Emerald.\n• #3172 Gen 2: changeblock/CUT edits survive CONTINUE, soft reset and return to title.\n• #3173 [FireRed/0.4.8] Opponent Pokémon after the lead are never registered as seen.\n• #3174 Copy error in android devices touchscreen.\n• #3175 Game random Crashes and makes me reupdate.",
-          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.9/gen1recomp%2B%2B-0.4.9-ios.ipa",
-          "size": 44819513,
+          "version": "0.4.10",
+          "date": "2026-12-07T18:09:14Z",
+          "localizedDescription": "Download the right version for your device below.\n\nIssues closed:\n\n• #3180 LeafGreen ↔ FireRed: Union Room battle doesn’t start, and exiting traps players behind the Pokémon Center counter.\n• #3183 Incorrect Trainer Appears music is being played on many trainer classes when they spot you.",
+          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.10/gen1recomp%2B%2B-0.4.10-ios.ipa",
+          "size": 44818970,
           "minOSVersion": "15.0"
         }
       ],
@@ -10558,10 +10558,10 @@
       "versions": [
         {
           "version": "1.1.0",
-          "date": "2026-12-06T01:23:08Z",
-          "localizedDescription": "Built from 3e0a326 on main. Windows: HandTracker--portable.exe (no install). Mac: HandTracker--mac-arm64.dmg (Apple silicon) or HandTracker--mac-x64.dmg (Intel); the first time, open it from System Settings → Privacy \u0026 Security → Open Anyway. Linux: hand-tracker_amd64.deb (sudo apt install ./hand-trackeramd64.deb). Raspberry Pi 4/5 and other 64-bit ARM Linux: hand-trackerarm64.deb. Android: HandTracker-.apk. iPhone and iPad: HandTracker--ios-unsigned.ipa, installed with Sideloadly or AltStore and your Apple ID (re-install every 7 days with a free Apple ID). Chrome (the hand mouse for web pages): HandTracker--chrome-extension.zip, unzipped and loaded in chrome://extensions with Developer mode on (Load unpacked). Apps of their own, for each of these the same way: Hand Mouse (the hand mouse alone): HandMouse-; Remote Recording (controlling camera rigs, or being one): RemoteRecording-; Recording Converter (opening and converting recordings and videos): RecordingConverter-; 3D Models (building 3D models of small objects from pictures, looking around them, saving them in other formats): 3DModels-; Cluster (your Raspberry Pis in one place: health, camera rigs, updates; each Pi joins with cluster/setup.sh): Cluster- (Windows, Mac, Linux, Android, iPhone; PiCluster-.apk and .ipa are the same, for phones whose Cluster app is from before its rename; Cluster32-.apk for Android phones and tablets that run only 32-bit apps); on Linux hand-mouse.deb, remote-recording_.deb, recording-converter_.deb, 3d-models_.deb and hand-tracker-cluster_*.deb.",
+          "date": "2026-12-07T18:31:08Z",
+          "localizedDescription": "Built from 33cb6eb on main. Windows: HandTracker--portable.exe (no install). Mac: HandTracker--mac-arm64.dmg (Apple silicon) or HandTracker--mac-x64.dmg (Intel); the first time, open it from System Settings → Privacy \u0026 Security → Open Anyway. Linux: hand-tracker_amd64.deb (sudo apt install ./hand-trackeramd64.deb). Raspberry Pi 4/5 and other 64-bit ARM Linux: hand-trackerarm64.deb. Android: HandTracker-.apk. iPhone and iPad: HandTracker--ios-unsigned.ipa, installed with Sideloadly or AltStore and your Apple ID (re-install every 7 days with a free Apple ID). Chrome (the hand mouse for web pages): HandTracker--chrome-extension.zip, unzipped and loaded in chrome://extensions with Developer mode on (Load unpacked). Apps of their own, for each of these the same way: Hand Mouse (the hand mouse alone): HandMouse-; Remote Recording (controlling camera rigs, or being one): RemoteRecording-; Recording Converter (opening and converting recordings and videos): RecordingConverter-; 3D Models (building 3D models of small objects from pictures, looking around them, saving them in other formats): 3DModels-; Cluster (your Raspberry Pis in one place: health, camera rigs, updates; each Pi joins with cluster/setup.sh): Cluster- (Windows, Mac, Linux, Android, iPhone; PiCluster-.apk and .ipa are the same, for phones whose Cluster app is from before its rename; Cluster32-.apk for Android phones and tablets that run only 32-bit apps); on Linux hand-mouse.deb, remote-recording_.deb, recording-converter_.deb, 3d-models_.deb and hand-tracker-cluster_*.deb.",
           "downloadURL": "https://github.com/alexandermulholland92/hand-tracker/releases/download/latest-build/HandTracker-1.1.0-ios-unsigned.ipa",
-          "size": 50618700,
+          "size": 50631157,
           "minOSVersion": "15.0"
         }
       ],
@@ -11157,11 +11157,11 @@
       ],
       "versions": [
         {
-          "version": "0.8.8",
-          "date": "2026-11-16T12:55:46Z",
-          "localizedDescription": "Added:\n\n• Podcasts: favorited shows check for new episodes once a day, without opening them.\n• Local profile: music added to or removed from the phone shows up when the app opens or comes back, without a rescan.\n• Local profile: an album with no embedded cover uses the cover.jpg or folder.jpg in its folder.\n• Local profile: an artist.jpg in an artist's folder is used as their picture (#337).\n• Local profile: Explore has a Folders section that browses the music folders.\n• Local profile: .m3u and .m3u8 files in the music folders become playlists, and a playlist can be exported as M3U (#335).\n• Local profile: Settings › Local music shows the number of songs and the last scan.\n• Settings: pulling down at the top shows a search box that finds a setting by name, scrolls to it and highlights it.\n• Your library: its chips can be reordered and hidden, in Settings › Navigation.\n• Podcasts: a show's episodes can be sorted newest first, oldest first or A to Z, and play in that order.\n• Explore: albums can be sorted by album artist.\n\nChanged:\n\n• Settings: each category says what is inside it, and Navigation is now Home \u0026 tabs.\n• Settings: lyrics have their own screen inside Player, and the equalizer is the first row under Sound.\n• Podcasts: shows you add stay in Explore, and the ones you favorite also appear in Your library.\n\n• Settings: Home \u0026 navigation is now called Navigation.\n\n• Player: the playback speed and Preserve pitch are kept when the app is closed.\n• Android: Resonus is declared as a music app, for widgets and launchers that look for one (#309).\n• Local profile: Rescan reads again only the files that changed, so a large library no longer takes minutes (#338).\n• Search boxes look and behave the same on every screen.\n\nFixed:\n\n• Player: Previous back to the queue before a radio no longer leaves the radio switched on (#345).\n• Podcasts: a feed that stops answering halfway now fails after 20 seconds instead of loading forever.\n• Genres show as empty offline instead of failing to load.\n\n• Jellyfin: editing a playlist no longer offers a description the server cannot save.\n\n• Your library: with favorite songs and nothing else, it no longer says there is nothing there.\n• The screen could stop answering taps after letting go of the mini player halfway up.\n• Jellyfin: Recently played and Most played albums follow your plays instead of the alphabet.\n• Lyrics: a word synced by syllables no longer splits across two lines.\n• Spanish and Catalan: one selected song no longer reads as plural.\n\n• Home widget: no longer rewritten every few seconds while music plays in the background.\n• Casting: a song no longer starts halfway through when you start a new list.\n• Casting: more renderers move on to the next song when one ends.\n• Jukebox: the whole queue plays, also with the screen off (#333).\n• Garmin watches and other devices: Next works every time (#307).\n• Turning shuffle off keeps the songs added to the queue while it was on, and the ones removed stay removed.\n• UPnP and jukebox: every song the speaker moves on to by itself is scrobbled, not only the first.\n• A playlist created offline is no longer created twice when part of its upload fails.\n• Favorites and ratings of songs deleted from the server are no longer retried forever.\n• A listen recorded right after opening the app no longer replaces the ones waiting to be sent.",
-          "downloadURL": "https://github.com/juananzzz/resonus/releases/download/v0.8.8/resonus-v0.8.8.ipa",
-          "size": 21081052,
+          "version": "0.8.9",
+          "date": "2026-12-07T23:44:08Z",
+          "localizedDescription": "Added:\n\n• What's new: an update now shows its highlights as cards to swipe through, each with a screenshot and a short explanation, above the full list of changes.\n\n• After an update, a sheet says which version is now installed, with a button to support Resonus on Ko-fi.\n• Your year's Wrapped: stories of your top artists, songs, genre, albums and more, each over a song from your library, ending on a poster to share drawn by make a wrapped, by DevMatei. A card on Home opens it until closed; Settings keeps a way in.\n• Album pages can show the cover, blurred, behind the whole page, as the player does.\n• Settings: a new profile card with the server version, a few numbers, and quick buttons to switch profile or go offline.\n• Settings: tapping the profile card opens its page, with its addresses, library and sign-in.\n• Settings: the categories are grouped under Listening, Look and App, each icon in a small tile.\n• Profiles can have a photo, kept on the phone and, on Jellyfin, on the server too.\n• Tapping a profile photo offers to change it or remove it.\n• Albums, Artists, Songs, Genres, Podcasts and Stations can be added to the navigation bar as tabs.\n• Sign in with an API key instead of a password, on Navidrome 0.65 or newer.\n• Home: a Next episode row with the newest unfinished episodes of your hearted podcasts, reorderable and hideable in Settings › Home sections.\n• Home: a Saved queues shelf of recent queues, each carrying on where it stopped; hold a card to start it over or forget it.\n• The queue's ⋯ menu: Save queue keeps the queue that is playing out of the reach of the cap, and Delete queue forgets it (both undo with one tap).\n• Lyrics: hold a line to pick it, then share the picked lines (#315).\n• Sleep timer: pause after 3, 5 or 10 songs, or any number of minutes or songs you set (#383).\n\n• Settings: Player, Appearance and Home \u0026 tabs each have a live preview above their options.\n\n• Settings: turn off or clear the search history.\n• Settings: compact list rows.\n• Settings: choose how long the fade on pause and resume takes.\n• Home: a button next to Radios builds a new set.\n• The song menu opens with its four main actions as buttons.\n• The queue removes a song with a swipe.\n\nChanged:\n\n• Turning off Save search history asks before it deletes the searches already saved.\n• A profile without a photo shows its initial on grey again instead of the accent colour.\n• The Settings previews show a random song from your library, a new one each time you open the screen, instead of sample art.\n• The Home \u0026 tabs and mini player previews use random albums from your library on each visit, with their real names instead of grey lines.\n• The Settings previews drop the phone frame and zoom in on the part each chip changes, as a card.\n• Home \u0026 tabs splits Home into Home, Home chips and Quick grid, and Player splits Animated covers from Cover art.\n• Artist radios lose their own switch and count: Home's Radios row shows or hides them, and there are nine.\n• The Settings previews zoom into the part each chip changes without cutting the card, sitting just above the chips.\n• The Settings screens show their name between the back and restore buttons, and the main Settings page has no title.\n• The Appearance preview shows the album's real description and genres, and nothing when it has none.\n• An album's page takes the same colour as the player when its songs play.\n• The list or grid button sits in the sort row in Explore too, as in Your library.\n• The profile sheet shows which servers answer, removes a profile with a long press, and Add profile goes straight to the server list.\n• The sleep timer offers its times and song counts as two rows of buttons.\n• With more than five tabs, the navigation bar shows only icons so no name is cut.\n• The player's ⋯ menu no longer lists Lyrics while the Lyrics button is on screen.\n• The OpenSubsonic logo is round like the others.\n• The sign-in screen shows each saved profile with its photo.\n• Radios have a new card and screen design, each with its own colourful background.\n• Internet radio is called Stations.\n• Artists are separated by commas everywhere.\n• A playlist's header shows who made it.\n• Clearing the history or the queue happens at once, with Undo.\n• First run and sign in explain what went wrong when a login fails.\n• About is grouped into sections, with Restore default settings set apart.\n• Streaming quality has one card with Wi-Fi and mobile data tabs.\n• Every song on an album page names its artist again.\n• The Player, Appearance and Home \u0026 tabs settings drop descriptions that only repeated their label.\n\nFixed:\n\n• Settings previews match the real screens: the Home title without a greeting, Favorites pinned in the quick grid, and playlists first in Your library.\n• Settings previews come up close to the queue, Explore and Your library, and fade where they cut through the page.\n• The Appearance preview picks an album with several songs, and the Queue preview shows a full queue.\n• The settings search finds the blurred cover background option.\n• On the album, playlist or Favorites page that is playing, the big button pauses and resumes instead of starting over.\n• Home opens on its own layout instead of the default one for a moment, so its buttons, tabs and quick grid no longer pop in.\n• The player opens on the cover's colour instead of grey before its blurred background appears.\n• Radio cards no longer show a grey silhouette when the server has no photo of the artist.\n• The Settings previews open on their song instead of a stand-in replaced a moment later.\n• Switching profile while radios are being made no longer gives them to the other profile.\n• The Lists preview shows a playlist description when that switch is on.\n• Artist radios belong to their profile: switching no longer shows the other profile's radios, and switching back keeps yours.\n• Saved queues no longer show the same album twice when it was started from another song.\n• The Home preview in Settings greets you the way Home does.\n• Genre cards drop a cover that fails to load instead of showing a grey square.\n• Play next keeps the order songs were added in (#184).\n• Reorderable lists keep scrolling when the finger leaves them.",
+          "downloadURL": "https://github.com/juananzzz/resonus/releases/download/v0.8.9/resonus-v0.8.9.ipa",
+          "size": 21444602,
           "minOSVersion": "16.4"
         }
       ],
@@ -12558,7 +12558,7 @@
       "bundleIdentifier": "app.naviamp.ios",
       "developerName": "goosepod",
       "subtitle": "Windows, Mac, iOS, tvOS, Linux, Android, Android TV with Android Auto and Apple CarPlay player for Navidrome and Jellyfin",
-      "localizedDescription": "Naviamp:\n\nYour music stays with the server you choose. Naviamp brings the player.\n\nNaviamp is an independent third-party client and is not affiliated with or endorsed by the Navidrome project.\n\nGet Naviamp:\n\nDownload for macOS from the Mac App Store or for Windows from the Microsoft Store.\n\nBeta builds are available through TestFlight for macOS and iOS.\n\nand share feedback.\n\nLinux Flatpak:\n\nInstall the official Linux x86_64 Flatpak from Naviamp's signed GitHub Pages repository. The signed package contains v2.12.1, including Java, and runs on X11 or XWayland. Existing Flatpak installations can update through the same signed remote.\n\nare hosted on GitHub Releases. A Flathub listing is not required; Flathub supplies the Freedesktop runtime. Linux DEB, RPM, and portable ZIP downloads remain on.",
+      "localizedDescription": "Naviamp:\n\nYour music stays with the server you choose. Naviamp brings the player.\n\nNaviamp is an independent third-party client and is not affiliated with or endorsed by the Navidrome project.\n\nGet Naviamp:\n\nDownload for macOS from the Mac App Store or for Windows from the Microsoft Store.\n\nBeta builds are available through TestFlight for macOS and iOS.\n\nand share feedback.\n\nLinux Flatpak:\n\nInstall the official Linux x86_64 Flatpak from Naviamp's signed GitHub Pages repository. The signed package contains v2.13.0, including Java, and runs on X11 or XWayland. Existing Flatpak installations can update through the same signed remote.\n\nare hosted on GitHub Releases. A Flathub listing is not required; Flathub supplies the Freedesktop runtime. Linux DEB, RPM, and portable ZIP downloads remain on.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/app.naviamp.ios.png",
       "tintColor": "#037ecf",
       "category": "entertainment",
@@ -12571,11 +12571,11 @@
       ],
       "versions": [
         {
-          "version": "2.12.2",
-          "date": "2026-12-03T00:16:11Z",
-          "localizedDescription": "Naviamp 2.12.2:\n\nNaviamp 2.12.2 helps get crashes fixed: if Naviamp closes unexpectedly, it tells you the next time you open it and lets you review and share a crash report.\n\nUpgrade notes:\n\n• Crash reports stay on your device until you share them; nothing is sent automatically.\n• Debug logging stays off unless you turn it on. Crashes are recorded either way.\n• Store and Flatpak updates may arrive separately.\n\nKnown issues:\n\n• On desktop windows of about 1280×800 or smaller, the full player can hide some of its controls.",
-          "downloadURL": "https://github.com/goosepod/naviamp/releases/download/v2.12.2/Naviamp-v2.12.2-ios-unsigned.ipa",
-          "size": 21385946,
+          "version": "2.13.0",
+          "date": "2026-12-08T02:33:39Z",
+          "localizedDescription": "Naviamp v2.13.0:\n\nNaviamp 2.13.0 rebuilds Naviamp Connect around one code or QR code that links your devices, signs them in with all your accounts, and shows which ones are ready to play. Downloaded playlists now work offline, Naviamp starts straight into offline listening and reconnects by itself, and the whole interface follows the language you choose. Queue Undo, Play something new, a sleep timer fade-out, font choices and smart playlist duplication round it out.\n\nHighlights:\n\n• Connect a phone, computer or TV with one code or QR code, sign it in with all your accounts and settings, and play or continue on any of your devices (beta).\n\n• Every menu, control, notification and message follows the language you select, including Android Auto.\n• Undo queue changes, play a track you have never heard with Play something new, and fade out at the end of a sleep timer.\n\nBug fixes:\n\n• While offline, radio, mixes, playlists, cover art, and track details no longer try to reach your server, playlist changes ask you to reconnect, and plays and favorites are sent once you reconnect. (Commit fa41c4b, c52836c, 0224f6c).\n• Home playlists no longer show stale artwork or \"playlist not found\" after a Navidrome upgrade. Fixed. ().\n\nUpgrade notes:\n\n• Font, text size, prefetch depths, sleep timer fade and album defaults are included in settings export, import and sync. Older exports keep this device's prefetch depths and use the defaults for the rest. Update all devices before syncing settings.\n\nKnown issues:\n\n• Naviamp Connect is beta and is not included on iPhone, iPad or Apple TV. In-app QR scanning is Android only. A device reached only by address shows no live status, and Forget on it is local only.\n• When the network is up but the server cannot be reached, startup still waits for the server timeout before going offline. Desktop cannot detect a missing network, so it always tries to connect first.\n\n• On desktop windows of about 1280×800 or smaller, the full player can hide some of its controls.\n\nThanks:\n\n• @TowedJam requested font choices and swipe to minimize the player.\n• @mgonzalezm reported the sleep timer not stopping playback.\n• @tamlok fixed stale Home playlists after a Navidrome upgrade.\n• @theeasternfurry reported notices hidden behind the Android navigation bar.\n\nWelcome to all four, and thank you for your first contributions to Naviamp!",
+          "downloadURL": "https://github.com/goosepod/naviamp/releases/download/v2.13.0/Naviamp-v2.13.0-ios-unsigned.ipa",
+          "size": 23997296,
           "minOSVersion": "17.2"
         }
       ],
@@ -12831,11 +12831,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "6.4.6",
-          "date": "2026-11-14T17:48:27Z",
-          "localizedDescription": "[6.4.6] - 2026-11-14:\n\n• Add session-only Adult Mode with mandatory 18+ confirmation and separate anime, manga, novel, search and trending catalogs.\n• Reuse standard catalog layouts and transitions, with theme-aware NSFW logos and a lime header marker.\n• Connect PornhwaDB series, characters and chapter appearances to verified AniList and canonical catalog identities, including source-only titles.\n• Show character portraits in chapter rows, hide scene tags behind spoiler controls, and save the optional chapter spoiler warning preference.\n• Redesign Gallery with searchable filters, grid and masonry views, automatic pagination and decoded next/previous image preloading.\n• Keep home previews visible in Adult Mode, recover broken cover URLs, and isolate cached content by mode and enabled categories.\n• Compact desktop navigation, align content with one sidebar gutter, remove duplicated Trending navigation, and hide the app sidebar in readers.\n• Limit the home genre cloud, provide 18+ search tags and replace ordinary infinite home feeds with adult-only catalog feeds.\n• Improve manga reading with page preloading, bounded chapter rendering, configurable controls and smoother chapter changes.\n• Render ASS subtitles and embedded fonts in web, desktop and Android players.\n• Add manual translation editing with editable layers and improved image cleanup.\n• Refine title details, search, setup, profile and update interfaces, and improve native development builds.\n\nDownloads:\n\nWindows: installer or portable EXE. macOS: choose the arm64 or x64 DMG/ZIP. Linux: AppImage or DEB. Android phone and Android TV have separate APKs. The iOS IPA requires sideload signing.\n\nProduction release.",
-          "downloadURL": "https://github.com/Snozxyx/Tatakai/releases/download/v6.4.6/Tatakai-v6.4.6-ios-unsigned.ipa",
-          "size": 65845297,
+          "version": "6.4.7",
+          "date": "2026-12-07T19:40:06Z",
+          "localizedDescription": "Themes, navigation and discovery:\n\n• Add Cinema and Morpher app themes with dedicated catalog layouts, responsive navigation, theme-aware loading screens and customizable home sections.\n• Refresh home shelves, media cards, detail previews, discovery search dialogs and recent-title suggestions across anime, manga and novels.\n• Add shared horizontal rails, sliding tabs and smoother dialogs, sheets and loading transitions, with reduced-motion support.\n• Improve anime tag searches and novel genre/tag filtering while preserving selected filters and content-safety preferences.\n• Add regional media-language matching for Castilian Spanish, Latin American Spanish and Brazilian Portuguese across source selection, audio and subtitles.\n• Improve title details with related community posts, playlists and tier lists, relation artwork and episode stills.\n• Refresh setup, calendar, mobile navigation, update banners and changelog sheets, and regenerate launcher and maskable PWA branding assets.\n\nWrapped, libraries and community:\n\n• Rebuild Tatakai Wrapped as an illustrated annual recap covering viewing activity, manga and novel reading, genres, tags, favorites and community statistics.\n\n• Add library comparisons with friends and discoverable users, shared/new-title filters, preview counts and actions to save titles without overwriting existing library entries.\n• Add swipe-based library browsing and improve continue-watching and continue-reading cards, progress recovery and history removal.\n• Record playlist views once per session and keep playlist likes and statistics synchronized across collection cards and detail pages.\n• Allow users to choose a featured badge from profiles and saved collections, with clearer badge descriptions and selection feedback.\n• Improve custom profile theme loading, CSS validation, editor save behavior and embedded theme navigation while retaining access to the original profile.\n• Refresh community post grids, media previews, message panels, notifications and shared image/GIF lightboxes.\n\n• Add Incognito mode to pause supported history/progress recording, analytics and tracker integrations, with controls to clear search history and recent title visits.\n• Extend session-only Adult Mode with isolated catalog routes, category controls, search tags, theme-aware branding and explicit entry/exit boundaries.\n• Improve adult gallery filtering, masonry/grid browsing and adjacent-image preloading, plus Pornhwa chapter identities, editions, character appearances and spoiler controls.\n\nReading and offline access:\n\n• Rework manga page preparation, resource caching, image transport and chapter windowing to improve preloading, retries, continuous reading and position restoration.\n• Add configurable reader tap actions, continuous or interval auto-scroll, cursor hiding and migrated reading preferences.\n• Adapt watch pages, manga readers and mobile web fullscreen controls to supported foldable viewport segments and hinge geometry without replacing active playback.\n\n• Serialize reading-progress removal with pending saves so queued writes cannot restore a cleared reading position.\n\nPlayback, subtitles and translation:\n\n• Add a persistent miniplayer with route restoration, desktop picture-in-picture window handling and media-session controls on supported playback paths.\n• Expand styled ASS/SSA subtitle rendering, font handling and native Android subtitle support; add bitmap subtitle loading for supported PGS, VobSub and Matroska sources.\n• Improve subtitle track selection, frame-rate handling, translation alignment and single-track rendering across built-in and optional players.\n• Add playback diagnostics and improve media probing, torrent buffering feedback, source switching and saved video settings.\n• Improve Anime4K restoration and RTX runtime/build handling, and add an opt-in AMD AMF VideoSR benchmark for evaluation in the unpackaged Windows desktop app.\n• Add a manual translation workflow with individual detection, OCR, translation and cleanup steps, selected-region processing, editable geometry and painted cleanup masks.\n• Add native desktop wallpaper actions with bounded image handling and platform-specific application support.\n\nDevelopment and supporting infrastructure:\n\n• Add isolated contributor development configuration, API startup helpers, Electron development proxy handling and native build-cache improvements.\n• Expand sitemap and server-rendered share metadata support, including novel details and public Wrapped previews.\n• Improve extension-store error handling, mobile proxy requests, desktop local-service checks and external media operations.\n• Add database migrations for adult catalog data, featured badges, regional manga languages, title-related collections, playlist views, library comparisons and Wrapped shares.\n\nDownloads:\n\nWindows: installer or portable EXE. macOS: choose the arm64 or x64 DMG/ZIP. Linux: AppImage or DEB. Android phone and Android TV have separate APKs. The iOS IPA requires sideload signing.\n\nProduction release.",
+          "downloadURL": "https://github.com/Snozxyx/Tatakai/releases/download/v6.4.7/Tatakai-v6.4.7-ios-unsigned.ipa",
+          "size": 127786434,
           "minOSVersion": "15.0"
         }
       ],
@@ -13408,11 +13408,11 @@
       ],
       "versions": [
         {
-          "version": "6.4.8",
-          "date": "2026-12-07T15:57:10Z",
-          "localizedDescription": "Flashcards:\n\n• See installed versions for publisher-linked note types and manage their updates from one screen.\n• Create named copies of unmodified Manatan note types that receive publisher updates independently.\n• Link an existing note type to Manatan updates when it matches a recognized publisher version.\n\nDictionaries:\n\n• Load compact .mnaudio packs for local word audio. Existing .db files still work.\n• Diagnostic traces now help identify slow dictionary lookups in the novel reader.\n\nDownloads:\n\n• The manatan-app and manatan-launcher archives are updater payloads, not the normal manual install path.\n• The legacy Manatan archives are one-time migration assets for older clients.\n• Android requires Android 8.0 or newer. Choose ARM64 for a 64-bit Android system, or ARM32 for a 32-bit Android system.\n• ARM32 support is experimental.\n\n• Firefox store updates require Mozilla validation/review. The Firefox ZIP is an unsigned submission package, not an installable signed XPI; use the AMO listing.",
-          "downloadURL": "https://github.com/KolbyML/Manatan/releases/download/v6.4.8/Manatan-v6.4.8-iOS.ipa",
-          "size": 300341422,
+          "version": "6.4.9",
+          "date": "2026-12-08T06:28:47Z",
+          "localizedDescription": "Dictionaries and reading:\n\n• Import publisher ZIPs that contain an MDX dictionary and its matching MDD resources.\n• See rare Han characters in dictionary entries and clearer frequency labels in the popup.\n• Scroll dictionary results in the EPUB reader without accidentally turning the page.\n• On Android, opening the dictionary in the novel reader no longer makes the page flicker.\n\nMedia and playback:\n\n• Reuse saved AI subtitles in the native video player and the in-app YouTube player.\n• Skip forward 15 seconds in podcasts with headphone controls.\n\nManatan Browser Extension:\n\n• Reuse saved AI subtitles on YouTube in the browser extension.\n\nDownloads:\n\n• The manatan-app and manatan-launcher archives are updater payloads, not the normal manual install path.\n• The legacy Manatan archives are one-time migration assets for older clients.\n• Android requires Android 8.0 or newer. Choose ARM64 for a 64-bit Android system, or ARM32 for a 32-bit Android system.\n• ARM32 support is experimental.\n\n• Firefox store updates require Mozilla validation/review. The Firefox ZIP is an unsigned submission package, not an installable signed XPI; use the AMO listing.",
+          "downloadURL": "https://github.com/KolbyML/Manatan/releases/download/v6.4.9/Manatan-v6.4.9-iOS.ipa",
+          "size": 316216746,
           "minOSVersion": "16.1"
         }
       ],
