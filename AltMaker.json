@@ -9,9 +9,9 @@
   "patreonURL": "https://ripestore.github.io/",
   "tintColor": "#6156e2",
   "featuredApps": [
-    "com.juananzzz.resonus",
-    "io.github.possiblypengu.pageturner",
-    "net.clynamic.e1547"
+    "com.example.cyport",
+    "com.opentune.ios",
+    "com.suwayomi.tachideskSorayomi.tsumiru"
   ],
   "apps": [
     {
@@ -6666,11 +6666,11 @@
       "category": "games",
       "versions": [
         {
-          "version": "0.8.62",
-          "date": "2026-11-30T01:18:48Z",
+          "version": "0.8.63",
+          "date": "2026-12-09T04:19:50Z",
           "localizedDescription": "Download the correct version for your computer below.",
-          "downloadURL": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.62/Gen2Recomped-0.8.62-ios.ipa",
-          "size": 37208946,
+          "downloadURL": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.63/Gen2Recomped-0.8.63-ios.ipa",
+          "size": 37870183,
           "minOSVersion": "14.0"
         }
       ],
@@ -7509,10 +7509,10 @@
       "versions": [
         {
           "version": "2.20.0",
-          "date": "2026-12-08T21:33:50Z",
-          "localizedDescription": "Pageturner from run 48164597510, commit cc705f9. Unsigned: sideload it, or add the source to AltStore / SideStore for updates.",
-          "downloadURL": "https://github.com/PossiblyPengu/PageTurner/releases/download/ios-build-48164597510/Pageturner.ipa",
-          "size": 30018447,
+          "date": "2026-12-08T22:24:35Z",
+          "localizedDescription": "Pageturner from run 48174678392, commit 524d1cb. Unsigned: sideload it, or add the source to AltStore / SideStore for updates.",
+          "downloadURL": "https://github.com/PossiblyPengu/PageTurner/releases/download/ios-build-48174678392/Pageturner.ipa",
+          "size": 30023404,
           "minOSVersion": "17.0"
         }
       ],
@@ -8901,10 +8901,10 @@
       "versions": [
         {
           "version": "1.9.0",
-          "date": "2026-12-08T09:04:06Z",
-          "localizedDescription": "Automated unsigned dev build from main at commit 5f6f109. This build is for testing and may be unstable.",
-          "downloadURL": "https://github.com/AtiinLabs/Ito/releases/download/dev-289/Ito-1.9.0-dev.289-unsigned.ipa",
-          "size": 17495097,
+          "date": "2026-12-08T22:59:13Z",
+          "localizedDescription": "Automated unsigned dev build from main at commit ae218b4. This build is for testing and may be unstable.",
+          "downloadURL": "https://github.com/AtiinLabs/Ito/releases/download/dev-292/Ito-1.9.0-dev.292-unsigned.ipa",
+          "size": 17495526,
           "minOSVersion": "15.4"
         }
       ],
@@ -9946,11 +9946,11 @@
       ],
       "versions": [
         {
-          "version": "0.8.146",
-          "date": "2026-12-08T03:02:05Z",
+          "version": "0.8.147",
+          "date": "2026-12-09T00:07:29Z",
           "localizedDescription": "",
-          "downloadURL": "https://github.com/kevinch3/NicotinD/releases/download/v0.8.146/NicotinD-0.8.146-unsigned.ipa",
-          "size": 1778708,
+          "downloadURL": "https://github.com/kevinch3/NicotinD/releases/download/v0.8.147/NicotinD-0.8.147-unsigned.ipa",
+          "size": 1781032,
           "minOSVersion": "15.0"
         }
       ],
@@ -11581,11 +11581,11 @@
       "category": "games",
       "versions": [
         {
-          "version": "0.3.0",
-          "date": "2026-11-21T05:35:47Z",
-          "localizedDescription": "• Fix: restore WASM save persistence.\n• Refactor: migrate from SDL2 to SDL3.\n\n• Fix: render WASM at display resolution.\n• Refactor: format CLI version output and drop dead SEH info.\n• Fix: always prevent six-lane boss crashes.\n• Feat: upgrade Android to API 37 and modernize the toolchain.\n• Fix: restore original Dancing Zombie render order, head scale, and arm loss.\n• Feat: enable LTO for native and -Os for WASM.",
-          "downloadURL": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.3.0/pvz-portable-ios-arm64.ipa",
-          "size": 4329117,
+          "version": "0.3.1",
+          "date": "2026-12-09T01:44:01Z",
+          "localizedDescription": "• Fix: prevent WASM stack overflow and redundant SwapWindow sleep.\n• Fix: build Emscripten sysroot before WASM ports.\n• Refactor: replace fcaseopen with C++20 filesystem layer for faster startup.\n• Chore: remove unused TextWidget.\n• Refactor: C++20 modernization and code hygiene batch.\n• Fix: resolve 64-to-32 integer narrowing warnings (-Wshorten-64-to-32).\n• Chore: unify header guards and clean up compile-time macros.\n• Fix: fetch SDL3 and SDL3_mixer by git tag in Linux static CI.\n• Fix: resolve Clang/GCC -Wall -Wextra warnings and latent UB.\n• Chore: remove unused polygon fill and AA line code.\n• Refactor: decouple header dependencies and reduce transitive includes.\n• Fix: char the whole bobsled team instead of removing the followers.\n• Chore: remove unused includes from source files.\n• Fix: resolve null dereferences and SharedImageRef assignment bugs.\n• Chore: remove obsolete prototype tools.",
+          "downloadURL": "https://github.com/wszqkzqk/PvZ-Portable/releases/download/0.3.1/pvz-portable-ios-arm64.ipa",
+          "size": 4337383,
           "minOSVersion": "16.4"
         }
       ],
@@ -13288,18 +13288,18 @@
       "subtitle": "A manga and webtoon reader for your Suwayomi server",
       "localizedDescription": "Tsumiru (積みる) takes the 積, \"pile up\", from tsundoku (積ん読), the Japanese habit of buying books faster than you can read them. It swaps the \"read\" for miru, \"to look\".\n\nFeatures:\n\n• Webtoon reader. Chapters scroll into each other, and pinch-to-zoom keeps working mid-scroll.\n• Guided setup. The first launch looks for your server on the local network and connects to it.\n• Incognito mode. Read without adding to your history. Library categories can be hidden too.\n• Themes. 13 built-in themes, a custom accent colour and a pure black mode for OLED screens.\n• Server login. Supports the server's simple_login and ui_login modes and keeps credentials in the device's secure storage.\n\nWindows, macOS and web:\n\nDownload the build for your platform from Releases.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.suwayomi.tachideskSorayomi.tsumiru.png",
-      "tintColor": "#6b70ba",
+      "tintColor": "#4d7dca",
       "category": "entertainment",
       "screenshotURLs": [
         "https://cdn.jsdelivr.net/gh/Suwayomi/Suwayomi-Tsumiru@main/.github/readme-images/phone-series-framed.png"
       ],
       "versions": [
         {
-          "version": "1.6.6",
-          "date": "2026-12-02T17:52:32Z",
-          "localizedDescription": "A manga and webtoon reader for your Suwayomi server.\n\n✨ New Features:\n\n• Added a Page gap slider to Long strip with gaps, saved per series and shared with WebUI (@aaronbamblett).\n• Added support for both iPhone Duo displays (@saralilyb).\n\n⚙️ Changes:\n\n• Made Open in browser on Browse covers open the source page (@aaronbamblett).\n• Made finishing a chapter also mark its copies from other groups as read (@aaronbamblett).\n\n🚀 Improvements:\n\n• Made the library appear sooner after launch (@yohanim).\n• Made the app settle on a server address within 2 seconds at launch, even on mobile data (@yohanim, @aaronbamblett).\n• Made long strip remember your position inside tall pages across devices (@yohanim).\n• Made Split tall images use less memory (@yohanim).\n• Made covers stay on the device after switching between the local and external server addresses (@yohanim).\n• Made the series header backdrop clearer and faster to draw (@aaronbamblett).\n\n🧩 Fixes:\n\n• Fixed the library stuttering right after it loads (@yohanim).\n• Fixed the app picking a local address where your Suwayomi server isn't running (@yohanim).\n• Fixed every screen reloading when the app switches between the local and external server addresses (@yohanim).\n• Fixed the app retrying endlessly when the network drops (@yohanim).\n• Fixed the app getting stuck on Tsumiru couldn't start when no account is signed in (@saralilyb).\n• Fixed the failed updates count next to Update not refreshing after a library update (@aaronbamblett).\n• Fixed empty lists showing a blank screen instead of their message (@aaronbamblett).\n• Fixed Server was updated showing on every launch (@yohanim).\n• Fixed new-chapter notifications missing chapters after restarting the app or switching server addresses (@yohanim).\n• Fixed new-chapter notifications ignoring a series' custom cover (@yohanim).\n• Fixed wide and square covers not filling their tiles in Browse on desktop and tablet (@Kythros).\n• Fixed blurry covers in Library and Browse grids (@Kythros).\n• Fixed tall long-strip pages making the reader jump as they load (@aaronbamblett).\n• Fixed WebView on the series page failing when the web UI is turned off (@aaronbamblett).\n• Fixed lists jumping to the top when you select items on tablets and narrow desktop windows (@aaronbamblett).\n• Fixed going back to an earlier page not updating your reading progress (@yohanim).\n• Fixed the reader ignoring Preferred groups (@aaronbamblett).\n• Fixed the reader opening two copies of the same chapter in a row (@aaronbamblett).\n• Fixed the mouse wheel needing Shift to scroll the legacy continuous horizontal modes (@aaronbamblett).\n• Fixed the app taking several seconds to close on Windows (@KatoSred, @aaronbamblett).\n• Fixed the window flashing at the wrong size at launch on Windows (@KatoSred, @aaronbamblett).\n\nThanks to our Weblate translators: Constantin Piber for German, Damien O'Neil for French, Kisnov for Catalan and js850604 for Traditional Chinese.\n\nMobile:\n\nAndroid: download the universal APK below and open it to install. Smaller APKs for specific chip types are also attached.\n\n• SideStore signs and refreshes the app on the device itself, with no computer needed after setup. Best for most people.\n• AltStore expires every 7 days and only refreshes while a computer running AltServer is switched on and on the same Wi-Fi as your phone.\n• TrollStore installs permanently with no expiry, but only works on older iPhones and iOS versions with the required vulnerability.\n\nWith SideStore or AltStore the app is re-signed periodically, which those tools automate. There is no App Store build.\n\nDesktop:\n\nWindows: download …-windows-x64.zip, extract it anywhere, and run tsumiru.exe.\n\nmacOS: download …-macos-universal.zip, extract it, and move the app to Applications. If macOS blocks the first launch, approve it under System Settings → Privacy \u0026 Security.\n\nLinux: the Flatpak is recommended and auto-updates.\n\nExisting Flatpak installs keep receiving updates under io.github.aaronbamblett.tsumiru; no data, settings or logins move. AppImage/deb also keep that ID.\n\nFor a portable option, download …-linux-x86_64.AppImage, mark it executable with chmod +x, and run it.\n\nWeb:\n\nDownload …-web.zip and serve its contents with any static web server.\n\nFull documentation.",
-          "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.6.6/tsumiru-v1.6.6-ios.ipa",
-          "size": 17582268,
+          "version": "1.7.0",
+          "date": "2026-12-09T05:08:14Z",
+          "localizedDescription": "A manga and webtoon reader for your Suwayomi server.\n\n✨ New Features:\n\n• Added E-ink mode under Appearance with a flat black and white theme, no animations, periodic screen refreshes and automatic e-ink display detection (@aaronbamblett).\n• Added paged lists and a Go to page dialog for Library, Browse and Updates in E-ink mode (@aaronbamblett).\n• Added password manager autofill across sign-in, account, tracker and server forms (@aaronbamblett).\n• Added a Trackers not logged into warning before restoring a backup (@aaronbamblett).\n\n• Added Advanced search mode to migration for searching by title keywords (@aaronbamblett).\n• Added hosted web mode with a dedicated login page when Suwayomi-Server serves Tsumiru as its web interface (@aaronbamblett).\n• Added a cover size slider to the desktop library tab strip (@aaronbamblett).\n• Added a Show rating toggle under Appearance for the star rating on series pages (@aaronbamblett).\n\n• Added Always show navigation labels under Appearance on phones to hide labels on inactive tabs when turned off (@aaronbamblett).\n• Added Show History in navigation bar under Appearance on phones, keeping the bar capped at five tabs (@aaronbamblett).\n• Added a Start screen setting under General to pick which screen opens at launch (@aaronbamblett).\n• Added an All tab to Library combining every visible category when you have multiple categories, with Show All tab under Library Group settings to toggle it (@aaronbamblett).\n• Added Verbose logging under Advanced to include extra timings and traces in the debug log (@yohanim).\n• Added Load ahead only on Wi-Fi under Reader on Android and iOS to limit page preloading on mobile data (@aaronbamblett).\n• Added a per-source Default category option, synced to your account and applied to both single and bulk adds (@aaronbamblett).\n• Added fullscreen mode on Windows and Linux with F11, an Enter fullscreen button in the reader and Toggle fullscreen under Keyboard shortcuts (@aaronbamblett).\n• Added zoom down to 20% in the continuous reader on desktop and web via Ctrl/⌘ plus scroll or trackpad pinch, listed as Zoom in/out under Keyboard shortcuts (@DattatreyaReddy).\n• Added Hide status bar in portrait under General on tablets and unfolded phones (@saralilyb).\n• Added Navigation side under Appearance on Android and iOS to place the navigation rail or sidebar on the left or right (@saralilyb, @aaronbamblett).\n• Added a Categories filter to Updates (@aaronbamblett).\n• Added a synced new-chapters badge on the Updates tab that clears across devices when opened, with Show unread count on Updates icon under Library to toggle it (@aaronbamblett).\n\n⚙️ Changes:\n\n• Updated the app icon across every platform (@aaronbamblett).\n• Updated to Flutter 3.50.2, which includes an upstream fix for random crashes on Windows PCs with NVIDIA graphics (@aaronbamblett).\n• Raised the default cover size on desktop and tablet layouts to 160 px for new installs while keeping 128 px on phones (@aaronbamblett).\n• Excluded chapters in Updates from groups hidden in a series' chapter list (@aaronbamblett).\n• Excluded chapters in Updates that a series already had when added to your library (@aaronbamblett).\n\n🚀 Improvements:\n\n• Focused the existing window when launching Tsumiru a second time on Windows (@aaronbamblett).\n• Enabled source settings on every source, including Local source (@aaronbamblett).\n• Carried Notes over when migrating or copying a series (@aaronbamblett).\n• Laid out the Data to migrate options in an even two-column grid (@aaronbamblett).\n• Made collapsing the sidebar on web instant, with no covers flashing back to placeholders (@aaronbamblett).\n• Increased debug log retention to 4 MB while keeping Copy debug log capped at the newest 256 KB (@yohanim).\n• Allowed offline library reads to run alongside background writes (@yohanim).\n\n• Sped up returning to the app on large offline libraries (@yohanim).\n• Sped up startup on large libraries by skipping cache checks for already-cached covers (@yohanim).\n• Sped up library loading by sending the server request first and skipping unchanged offline writes (@yohanim).\n\n• Sped up offline startup checks on large libraries by loading chapters in batches (@yohanim).\n• Sped up launching on mobile data when your sign-in expired while the app was closed (@yohanim, @aaronbamblett).\n• Allowed double-tap in the reader to reset zoom after zooming out as well as in (@DattatreyaReddy).\n• Moved the reader's side seek bar into iPhone Duo's cover-screen status column when Ignore safe area is on (@saralilyb).\n• Moved compact navigation tabs into iPhone Duo's cover-screen side column (@saralilyb).\n\n🧩 Fixes:\n\n• Fixed sign-in failing when switching between your server's local and external address mid-request (@yohanim).\n• Fixed the web app losing its sign-in after a page reload over plain HTTP (@aaronbamblett).\n• Fixed first-time visitors who skip onboarding seeing a session-expired error instead of This server needs a login (@aaronbamblett).\n• Fixed reversing a swipe from the edge of a zoomed page turning the page instead of panning (@aaronbamblett).\n• Fixed new-chapter notifications firing for groups hidden in a series' chapter list (@aaronbamblett).\n• Fixed missing extensions with no name appearing as blank rows before a backup restore (@aaronbamblett).\n• Fixed enabling server sign-in when authentication was set to None (@aaronbamblett).\n• Fixed a newly selected web interface not installing immediately after saving (@aaronbamblett).\n• Fixed server update checks offering versions that are not newer than the current one (@aaronbamblett).\n• Fixed the live-update server connection dropping roughly every minute (@yohanim).\n• Fixed the app retrying endlessly when the server cannot be reached (@yohanim).\n\n• Fixed background notification checks repeatedly saving the same sign-in tokens (@yohanim).\n\n• Fixed library unread counts and reading progress going stale after returning to the app or leaving a series (@aaronbamblett).\n• Fixed the built-in uncategorised option in Default category showing a long description instead of Default (@aaronbamblett).\n• Fixed swiping back from the left edge in iPhone Safari playing the back animation twice (@aaronbamblett).\n• Fixed filtering by the Default category in Library and Updates matching no series (@aaronbamblett).\n\nThanks to our Weblate translators: Constantin Piber for German, Damien O'Neil for French and Kisnov for Catalan.\n\nMobile:\n\nAndroid: download the universal APK below and open it to install. Smaller APKs for specific chip types are also attached.\n\n• SideStore signs and refreshes the app on the device itself, with no computer needed after setup. Best for most people.\n• AltStore expires every 7 days and only refreshes while a computer running AltServer is switched on and on the same Wi-Fi as your phone.\n• TrollStore installs permanently with no expiry, but only works on older iPhones and iOS versions with the required vulnerability.\n\nWith SideStore or AltStore the app is re-signed periodically, which those tools automate. There is no App Store build.\n\nDesktop:\n\nWindows: download …-windows-x64.zip, extract it anywhere, and run tsumiru.exe.\n\nmacOS: download …-macos-universal.zip, extract it, and move the app to Applications. If macOS blocks the first launch, approve it under System Settings → Privacy \u0026 Security.\n\nLinux: the Flatpak is recommended and auto-updates.\n\nExisting Flatpak installs keep receiving updates under io.github.aaronbamblett.tsumiru; no data, settings or logins move. AppImage/deb also keep that ID.\n\nFor a portable option, download …-linux-x86_64.AppImage, mark it executable with chmod +x, and run it.\n\nWeb:\n\nDownload …-web.zip and serve its contents with any static web server.\n\nFull documentation.",
+          "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.7.0/tsumiru-v1.7.0-ios.ipa",
+          "size": 17464944,
           "minOSVersion": "15.0"
         }
       ],
@@ -13442,17 +13442,17 @@
       "bundleIdentifier": "com.example.cyport",
       "developerName": "Thijs2004",
       "subtitle": "Run your own copy of Cyberpunk 2077 for Mac natively on iPhone and iPad (no game files included)",
-      "localizedDescription": "CyPort contains no game files. You need your own legally bought copy of Cyberpunk 2077 for Mac (GOG, version 2.3.1). The app is built on your Mac from that copy. CyPort is an independent fan project and is not affiliated with or endorsed by CD PROJEKT RED. Cyberpunk 2077 is a trademark of CD PROJEKT S.A.",
+      "localizedDescription": "CyPort contains no game files. You need your own legally bought copy of Cyberpunk 2077 for Mac (GOG 2.3.1, 2.5 or 2.51). The app is built on your Mac from that copy. CyPort is an independent fan project and is not affiliated with or endorsed by CD PROJEKT RED. Cyberpunk 2077 is a trademark of CD PROJEKT S.A.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.example.cyport.png",
       "tintColor": "#887428",
       "category": "games",
       "versions": [
         {
-          "version": "1.6.1",
-          "date": "2026-11-26T10:53:41Z",
-          "localizedDescription": "Performance:\n\n• Menus run at up to 60 FPS instead of 120 (main menu, pause menu, map, inventory, loading screens). A menu doesn't need more, and at 120 FPS the phone used to be throttling (thermal HOT) about 40 seconds after launch, before a save had even loaded. Now the phone stays cool in the menus and starts gameplay cooler. Gameplay keeps the game's own frame rate.\n• Fewer audio wake-ups: CyPort asks iOS for a bigger audio buffer, so the audio thread wakes up less often.\n• Memory clean-up backs off when it can't free anything, instead of retrying every 3 seconds for the whole session.\n\nStability:\n\n• Memory headroom switches itself on for phones with 10 GB+ of RAM that iOS only gives ~6 GB per app (for example iPhone Air or iPhone 17 Pro inside LiveContainer, or without the full entitlement). On those phones the game could be closed by iOS at character creation (#19). You can still turn it off on the start screen. 8 GB phones and phones with the full memory limit keep the old default.\n\niPhone Duo:\n\n• No more black bar at the side: builds are now marked with the iOS 27.1 SDK, the first one an iPhone Duo shows full screen. Before, builds made with Xcode 27.0 got a narrower window.\n\nMods:\n\n• The Framework plugins list is hidden for now, so everyone gets the same Mods screen. .archive and .reds script mods work as in 1.6; framework mods (Cyber Engine Tweaks, ArchiveXL, TweakXL, RED4ext…) are planned for a later update.\n• Steam 2.5.0 builds without the plugin pack run the same game program as in 1.5.\n\nTips for more FPS:\n\n• Frame generation gives the highest frame rate once the phone is hot (45–58 FPS measured in the city on an iPhone 16 Pro Max, 20–30 without it).\n• Start with a cool phone and don't play while charging: a phone that is already warm throttles within a minute or two.\n\nFor tinkerers (macshim.plist):\n\nNew keys: MenuFPS (menu frame cap, default 60, 0 = off), AudioBufferMs (default 20), HeadroomAuto = NO, GPUBreakdown = NO, and the experimental PassMerge = YES (joins back-to-back render passes; off because Cyberpunk's frames never allow it).\n\nFound a bug? Please open an issue with your macshim.log (Files → On My iPhone → CyPort).\n\nAs always, no game files are included: you need your own copy of Cyberpunk 2077 for Mac.",
-          "downloadURL": "https://github.com/Thijs2004/CyPort/releases/download/v1.6.1/CyPort-1.6.1-2.3.1%2B2.5-unsigned.ipa",
-          "size": 127899186,
+          "version": "1.7",
+          "date": "2026-12-09T10:17:52Z",
+          "localizedDescription": "Cyberpunk 2.51 works:\n\n• GOG Mac 2.51 runs on the phone: tested from the main menu into gameplay in the city. One app holds 2.3.1, 2.5 and 2.51 and picks the version that fits your game files.\n\n• No more memory kill during the update: \"Checking the game files\" used to grow the app by the size of every file it checked until iOS closed it. Checking and writing now use a constant, small amount of memory.\n\nPerformance:\n\n• Shader cache: CyPort now keeps its own cache of compiled shaders, so a shader is compiled only once. Unlike iOS's own cache, it survives reinstalling or updating the app. Stutters when you first see something (up to ~0.7 s) only happen the first time. The second time you visit a place it plays without them.\n• Extra performance (start screen): Game / Lighter / Potato. Lighter turns off volumetric fog, ambient occlusion and the sharpening pass. Potato also turns off clouds, distant lighting, reflections, bloom, blur, film effects, and distant and contact shadows. These are effects the game's own Low preset still draws.\n• Fewer parked cars (start screen): cars on 30 % of parking spots instead of 80 %, so there's less to stream in and draw while driving.\n• Lighter textures (start screen): textures at the sharpness the screen actually shows, instead of 2–3 levels sharper than needed with MetalFX, which means less memory traffic.\n• Memory clean-up runs off the main thread, so an iOS memory warning no longer freezes the game for a moment.\n• Smooth pacing doesn't try a higher frame rate on a hot phone or with less than 512 MB of memory left.\n\nSaves:\n\n• LiveContainer: Load Game list no longer empty. Inside LiveContainer the save folder path was so long that the game skipped every save. The game now sees a short path to the same folder (automatic in LiveContainer; switch Short save path on the start screen). Your saves don't move. Thanks @tthmatt (#32).\n• Saves in long folders are no longer skipped (the game ignored any save folder path over 200 characters).\n• Steam Mac build: the Load Game list now shows your saves, and saving no longer always goes to slot 0. Thanks @flyingsquirrel0419.\n• Save import: folders or ZIP files, copied to a safe spot first. Identical saves are skipped, and a save that replaces another always leaves a backup.\n\nKeyboard and mouse:\n\n• Mouse wheel scrolls one step per notch, the middle button works, there's a separate mouse speed, adaptive smoothing, no more stuck keys after switching apps, and more keys work.\n\nIn the city the GPU is the limit, even at a low resolution. From our own logs on an iPhone 16 Pro Max, these help the most:\n\n• Cap the frame rate at 30 in the game's settings (Graphics → Maximum FPS on, 30). Uncapped, the phone heats up within ~90 seconds and frame times jump between 25 and 42 ms. A steady 30 feels smoother and stays cooler.\n• Extra performance: Potato on the start screen.\n• Start with a cool phone, and don't play while it's charging.\n\nFor tinkerers (macshim.plist):\n\nNew keys: GraphicsTrim (0 / 1 / 2), ParkedCars (0–1), MipBias, ShaderCache = NO, ShaderCacheMax (default 4000), SaveDiagnostics = YES.\n\nFound a bug? Please open an issue with your macshim.log (Files → On My iPhone → CyPort).\n\nAs always, no game files are included: you need your own copy of Cyberpunk 2077 for Mac.",
+          "downloadURL": "https://github.com/Thijs2004/CyPort/releases/download/v1.7/CyPort-1.7-2.3.1%2B2.5%2B2.51-unsigned.ipa",
+          "size": 191505944,
           "minOSVersion": "18.0"
         }
       ],
@@ -13739,6 +13739,37 @@
           "NSCameraUsageDescription": "Used only to scan the QR code shown by the TwitchUnblock TV app, to connect your TV. Nothing is recorded.",
           "NSMicrophoneUsageDescription": "This app doesn't use the microphone."
         }
+      }
+    },
+    {
+      "name": "NepTune",
+      "bundleIdentifier": "com.opentune.ios",
+      "developerName": "justshivv",
+      "subtitle": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes",
+      "localizedDescription": "·.\n\n· Web player ·.\n\n·.\n\nEvery release publishes SHA-256 checksums. The app checks for updates daily and lets you know when a new version is ready.\n\nNepTune is extensible: connect an addon to add audio sources, including lossless, on your terms. How addons work.\n\nAerTune is the official addon — lossless audio for NepTune, free, with no account.\n\nNo ads, no account, no tracking of what you play. Anonymous usage counting sends a random installation ID, the app version and daily play totals, and can be turned off in Settings › About. What is counted · Privacy policy.\n\nNepTune is built by an independent community of contributors. It is not a Google or YouTube product, and it is not endorsed by or affiliated with Google LLC, YouTube or YouTube Music.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.opentune.ios.png",
+      "tintColor": "#3b82f6",
+      "category": "entertainment",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/justshivv/Opentune@main/docs/cards/01-taste.webp",
+        "https://cdn.jsdelivr.net/gh/justshivv/Opentune@main/docs/cards/02-mood.webp",
+        "https://cdn.jsdelivr.net/gh/justshivv/Opentune@main/docs/cards/04-lyrics.webp",
+        "https://cdn.jsdelivr.net/gh/justshivv/Opentune@main/docs/cards/05-radio.webp",
+        "https://cdn.jsdelivr.net/gh/justshivv/Opentune@main/docs/cards/06-together.webp"
+      ],
+      "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-09T06:16:10Z",
+          "localizedDescription": "OpenTune is now NepTune. This release adds Connect between your own devices, music videos in the player, an on-device recommendation engine, Telegram and Amazon Music as sources, and a new desktop app built from the web player.\n\nThe files have new names: NepTune-v1.2.0-\u003cabi\u003e.apk for phones, NepTune-TV-… and NepTune-Wear-…, and NepTune-Classic-… for the original desktop app, now called NepTune Classic. If the app's update check can't reach GitHub's API, version 1.1.0 looks for the old file name and fails; download this one from the release page instead. Your settings, library and sign-ins carry over.\n\nConnect and your devices.\n\n• Connect: play on one device and control it from another. Hand a song over between your phone, the web player and the desktop app, edit Up next from any of them, and control the device playing from the media notification and headphone buttons. Devices talk over public Nostr relays, encrypted with a key only your devices hold.\n• Your devices can share plays, so Replay and Wrapped count everything you listened to on the phone and the computer.\n\nPlayback.\n\n• An on-device recommendation engine picks up next and orders shuffle from a profile of what you play. It runs on Android, iOS, the web player and the desktop app.\n• Up next follows the song playing: a recently played song plays with its own radio, not the rest of the list it was in.\n• Automix plays the two songs together through the blend with the beats lined up and no gap, and you can set its length and how hard it matches tempo. Fades on pause, play and skip, and gapless albums, are in Settings.\n• Smart preload readies what you are likely to play next, and a Data saver setting limits how far ahead songs and covers load.\n• Each output keeps its own equalizer settings.\n• Podcasts and audiobooks get -10 s and +30 s buttons and a speed picker. Podcasts cover every public show from Apple's directory, with a library of your own and transcripts where lyrics go.\n• Lossless add-ons can be added from a link, after an approval sheet in the app. A setting keeps FLAC off the phone's speaker, and FLAC no longer streams on mobile data.\n• Dolby E-AC-3 and AC-3 decode on any phone, and the app says plainly when AC-4 can't play.\n• \"Resume after other apps\" plays on once a Reel or Short stops.\n• By default, autoplay is on, and Skip silence and skipping non-music parts are off.\n\nMusic videos and lyrics.\n\n• Switch between the song and its music video in every player style, full screen or picture-in-picture. Video quality adapts to the connection, with Auto or a fixed size for Wi-Fi and mobile data. Home has rows of music videos and live performances.\n• Translate lyrics line by line from the lyrics page.\n• Share lyrics as a video: the lines sung over the album's moving cover, with the song.\n• Floating lyrics show the sung line in a small pill over other apps, and widgets can show it under the title.\n• Lyrics are word by word wherever a source has the timing, and stay in time through a music video's non-music parts.\n\nLibrary and sources.\n\n• Bring an Amazon Music Personal Data backup over as playlists, likes and plays.\n• Pick a folder of local music through Android's folder picker.\n• A redesigned Library with switchable faces, including artists and smart playlists, and a YouTube Music sync status pill.\n\n• Song credits show who performed, wrote and produced a song, and song rows name every performer.\n• Comments can be liked and replied to.\n• Wrapped and Replay are retold as full-screen stories over your own covers, and Replay has a stats page in your music's colours.\n• Save the queue as a playlist, or clear Up next with Undo. Songs already played sit folded under \"Played\".\n\nDesign.\n\n• A Material look switch for flat, blur-free Material You.\n• Albums and playlists can open out of the cover you tapped.\n• Tablets and foldables get two-column pages, the cover beside the songs, and a player laid out for the width.\n• New home-screen widgets: Glass, Frost, Nightstand, Marquee, Cassette, Pocket player, Music hub and Retro TV.\n• Arabic and Urdu read right to left in lyrics, titles and the mini player.\n• The opening animation no longer bounces before it dives into the logo.\n\nOther platforms.\n\n• Both desktop apps can update themselves from Settings, About. An update installs only after its signature and checksum match the key built into the app.\n• TV: a new design, a Lyrics and Queue toggle on Now Playing, and a \"Pause when leaving NepTune\" setting.\n• iOS: playback no longer stops at 0:00 with \"unknown error\", and the app is redesigned in the style of Apple Music. The unsigned .ipa is attached for sideloading.\n\n• The browser extension and the web player are called NepTune, and the web player gets loudness normalization and Subscribe on artist pages.\n\nInstall over the official app to keep your settings. Choose arm64-v8a for most recent phones or universal if unsure. The release uses the official signing identity; SHA256SUMS.txt contains APK checksums.",
+          "downloadURL": "https://github.com/justshivv/Opentune/releases/download/v1.2.0/NepTune-iOS-v1.2.0-unsigned.ipa",
+          "size": 1289204,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
       }
     }
   ]
