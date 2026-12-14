@@ -9,9 +9,9 @@
   "patreonURL": "https://ripestore.github.io/",
   "tintColor": "#6156e2",
   "featuredApps": [
-    "com.bettermifitness.sync",
-    "com.sanobld.laststats",
-    "io.nekohasekai.screensharing"
+    "io.github.friesi23.mhabit",
+    "com.wyatthoutz.birding",
+    "io.github.possiblypengu.pageturner"
   ],
   "apps": [
     {
@@ -1144,11 +1144,11 @@
       "category": "other",
       "versions": [
         {
-          "version": "2.32.0",
-          "date": "2026-12-13T00:36:05Z",
-          "localizedDescription": "F1699: Add Region Scorecard to My Bird List and Target Birds. Compare your official regional Year List with reconciled current-year regional birds, filter All/Unseen, and sort by Last reported or explicitly sampled 30-day commonness. Show honest unknown, sensitive and stale-data states. Current-year Top 100 adds compatible published-total percentages, not a claimed per-birder membership intersection.\n\nF1700: Show independently acquired participating-birder totals for the matching current-year region. All-time totals remain explicitly unavailable rather than borrowing annual counts.\n\nF1667: Restore native Show/Hide Hierarchy Details, including Enter/Space access, for bird and spuh results.\n\nF1668: Distinguish exact taxonomy membership/equivalence from unpublished bounded groups; remove falsely inferred candidates while preserving exact controls.\n\nF1666: Keep long Year List bird names readable on narrow screens and enlarged text, with Watch beside metadata below the name.\n\nF1696: Apply the approved compact Birder Patches rows: plain names, dedicated Notes actions, regular typography and a reachable horizontal reader for long content.\n\nF1697: Consolidate retained/fresh Patagonia evidence only for the same verified public-hotspot occurrence, preserving distinct sites and qualification dates.\n\nValidation: actual DOM consumers, real-Chrome typography and controls, native keyboard activation, and 21 independent behavioral mutation proofs. Complete catalog, six layouts and private parity are mandatory release gates. Annual source failures do not invent scores; commonness is a capped public sample, not annual frequency or continued-presence probability.\n\nInstallation: BirdChaser-unsigned.ipa is for sideloading and requires your own signing. TestFlight signing, Apple processing and account eligibility are separate delivery steps. These changes have not yet been exercised on an iPhone; desktop controls do not establish device behavior or TestFlight availability.\n\nThe .ipa below is UNSIGNED and was built by CI from 4cd51c6, the commit this Release points at. Sideload with AltStore.",
-          "downloadURL": "https://github.com/WyattHoutz/birding-app/releases/download/v2.32.0/BirdChaser-unsigned.ipa",
-          "size": 143663255,
+          "version": "2.33.0",
+          "date": "2026-12-14T00:42:42Z",
+          "localizedDescription": "Bird Chaser v2.33.0 - Paper Scorecard and useful progressive results.\n\nF1711: Add the approved compact paper Scorecard with annual, recent and family coverage bars. Printed fractions, percentages and Near/Complete labels accompany continuous blue/neutral/orange color. Search the full annual checklist, sort Name/Date, filter verified Unseen birds, or open independently paged family groups. Bird names retain their full accessible text and open the existing Stakeout Bird view.\n\nF1708: Report year-list coverage of species with known regional reports in the last 14 inclusive calendar dates, separately from annual coverage. Unknown/withheld dates and unknown personal membership remain explicit. A January-crossing window is unavailable when prior-year completeness is unproved; recent reports never promise continued presence.\n\nF1705: Accept the demonstrated official Last Observed link that omits its default rank parameter. Keep one owned annual browser acquisition through personal-list repaint, close its matching browser once, and prevent retired navigation from repainting or seeding a replacement reader.\n\nF1701: Distinguish held, failed and retired Busy Patches work. Obsolete progress cannot overwrite a newer reader, and malformed sources do not become successful empty coverage. The original native queue-delay cause remains unproved; no native speedup or rate-limit change is claimed.\n\nF1702: Dispatch the verified current county before other eligible counties, then order the existing bounded plan by measured county-edge distance. Saved Home alone is not current-location evidence; stale or missing location/bounds retain safe fallbacks without widening acquisition.\n\nF1709: Publish useful Today cards as county sources finish, including when a reader joins an existing acquisition. Empty/failed current-county sources do not block wider useful evidence. Partial coverage is labelled, final projection remains consistent, and retired base/navigation owners cannot replace current results.\n\nF1704: Paint independent current-region API/HTML RBA evidence before optional county work. Preserve each source's last-good cards while the other refreshes or fails. Keep mounted cards, unchanged actions and focused controls during qualified county enrichment. Potentially capped primary feeds can recover independently qualified eligible-county occurrences; uncapped feeds keep exact-match enrichment. Caps, incomplete coverage and source failures remain visible.\n\nF1703: Autosave Advanced Debug choices with latest-completion ownership and honest persistence rollback. Enlarged-text controls and save status remain reachable. Entry capacity, timing capture and local-disk history stay independent.\n\nF1706: Emphasize Birder Patches names and ranks without changing approved text sizes or independent Notes/site actions.\n\nF1707/F1710: Share independently qualified current-year and All-time participant totals across the cache-only compact rank header and prominent scoped leaderboard heading. Annual/All-time caches and pending reads are separate; historical unsupported years stay unknown. Parse current public runtime configuration without evaluation, recover failed reads and retire obsolete profile/day/region/period consumers.\n\nValidation: The complete exact-source public catalog passes 3040 tests: 3035 pass, zero failures and five intentional skips. All six real-Chrome layout profiles pass. Both genuine unsigned and original signed IPAs match all 11050 tracked web blobs, with generated build identity verified separately; 31 actual/dependent DOM consumers and five focused narrow/enlarged Chrome profiles pass against each extracted bundle. Forty-nine removal controls are assertion-killed across the original full and focused correction runs, not represented as one new full mutation run. All four galleries and every one of 168 live PNGs match their published archive and Pages source.\n\nUnverified on device: desktop/native-bridge controls do not establish an iPhone capture result, native queue speedup or exact-build TestFlight access. Unknown source coverage is never replaced with invented data.\n\nInstallation: BirdChaser-unsigned.ipa is for sideloading and requires your own signing. Signed TestFlight delivery, Apple processing and account eligibility are separate milestones.\n\nCo-authored-by: Copilot Copilot-Session: 9d8cd7c8-a492-4a84-9bbd-930fe9393094.",
+          "downloadURL": "https://github.com/WyattHoutz/birding-app/releases/download/v2.33.0/BirdChaser-unsigned.ipa",
+          "size": 143668891,
           "minOSVersion": "15.0"
         }
       ],
@@ -3665,7 +3665,7 @@
       "bundleIdentifier": "com.EduAlexxis.MusicManager",
       "developerName": "EduAlexxis",
       "subtitle": "The first app of its kind: seamless, on-device music and ringtone injection for iOS. Bypass iTunes and manage your native library directly. Auto-fetch metadata, organize playlists, and keep your files clean. The true local music experience is here",
-      "localizedDescription": "ByeTunes 🎵:\n\nSay goodbye to iTunes sync!\n\nByeTunes is a native iOS app that lets you inject music (MP3, M4A, FLAC, WAV, Opus) directly into your device's media library, without needing a computer connection for every sync. It communicates directly with the iOS media database, giving you the power to manage your music on your terms.\n\nFeatures:\n\n• Direct Music Injection: Add songs to your Apple Music library without a PC.\n• Pair This iPhone (iOS 27+): Pair the phone with itself, no computer or pairing file needed.\n• Mobile Data Mode: Connect and inject without Wi-Fi.\n• Playlists: Create and manage playlists, folders, covers and descriptions, and pin playlists, albums and artists to Music.",
+      "localizedDescription": "ByeTunes 🎵:\n\nWant the hotd0g-based s0da edition instead (no VPN, no pairing, faster)? Switch to the s0da branch.\n\nSay goodbye to iTunes sync!\n\nByeTunes is a native iOS app that lets you inject music (MP3, M4A, FLAC, WAV, Opus) directly into your device's media library, without needing a computer connection for every sync. It communicates directly with the iOS media database, giving you the power to manage your music on your terms.\n\nFeatures:\n\n• Direct Music Injection: Add songs to your Apple Music library without a PC.\n• Pair This iPhone (iOS 27+): Pair the phone with itself, no computer or pairing file needed.\n• Mobile Data Mode: Connect and inject without Wi-Fi.\n• Playlists: Create and manage playlists, folders, covers and descriptions, and pin playlists, albums and artists to Music.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.EduAlexxis.MusicManager.png",
       "tintColor": "#e11449",
       "category": "entertainment",
@@ -5088,17 +5088,20 @@
       "category": "other",
       "versions": [
         {
-          "version": "0.2.9",
-          "date": "2026-12-11T19:00:18Z",
-          "localizedDescription": "• fixes to annotations/highlights menu.\n• import works inspired by and other linked ao3 works directly.\n• unify in app notifications.\n• blacklist by title strings e.g. [podfic].\n• fixes to share sheet.",
-          "downloadURL": "https://github.com/kyrielie/nectar/releases/download/v0.2.9/Nectar-unsigned.ipa",
-          "size": 7882472,
+          "version": "0.3.0",
+          "date": "2026-12-13T23:11:33Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/kyrielie/nectar/releases/download/v0.3.0/Nectar-unsigned.ipa",
+          "size": 8945662,
           "minOSVersion": "16.0"
         }
       ],
       "appPermissions": {
-        "entitlements": [],
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
         "privacy": {
+          "NSLocalNetworkUsageDescription": "Nectar uses the local network to sync with Ambrosia and self-hosted feeds on your Wi-Fi network.",
           "NSPhotoLibraryAddUsageDescription": "Grant permission to save images from the article."
         }
       }
@@ -5513,11 +5516,11 @@
       ],
       "versions": [
         {
-          "version": "1.27.25",
-          "date": "2026-11-25T04:00:03Z",
-          "localizedDescription": "Released: v1.27.25+214:\n\nThis release is intended for F-Droid only.\n\n🐛 Fixes:\n\n• Pin the Android NDK to r28c (28.2.13676358) so APK rebuilds can use the.\n\n🌐 Localization:\n\n• Complete the Welsh app translation and update Esperanto. Thanks to Jon Stevenson for both contributions on Weblate (#721).",
-          "downloadURL": "https://github.com/FriesI23/mhabit/releases/download/v1.27.25%2B214/mhabit-unsigned.ipa",
-          "size": 17659609,
+          "version": "1.27.27",
+          "date": "2026-12-14T01:22:28Z",
+          "localizedDescription": "✨ Features:\n\n• Choose whether each habit locks its score at 100 or continues scoring after reaching 100. Keep locks the score by default. Continue lets missed days lower the score and later check-ins raise it again. Backups and WebDAV sync preserve this setting (#734, #736).\n\n🐛 Fixes:\n\n• Keep chart scores within the 0–100 range (#733, #736).\n\n🌐 Localization:\n\n• Update Welsh translation, thanks to Jon Stevenson's contribution on Weblate. Welsh is now available in the app, and the iOS widget translation is complete (#726, #730).\n• Update Esperanto translation, thanks to Jon Stevenson's contribution on Weblate. This includes updates to the app and iOS widget (#726, #730).\n• Update Spanish translation, thanks to Jon Stevenson's contribution on Weblate. This includes updates to the app and iOS widget (#730).",
+          "downloadURL": "https://github.com/FriesI23/mhabit/releases/download/v1.27.27%2B216/mhabit-unsigned.ipa",
+          "size": 17678586,
           "minOSVersion": "15.0"
         }
       ],
@@ -5931,7 +5934,7 @@
       "versions": [
         {
           "version": "0.1.0",
-          "date": "2026-12-12T22:56:34Z",
+          "date": "2026-12-13T22:37:49Z",
           "localizedDescription": "Automated nightly build from main @ 052389f.\n\nRecent all changes so far:\n\n• fix(background): full console surface on the headless SW global (#478) (052389f).\n• fix(extensions): gate runtime.getBrowserInfo to Firefox builds only (#477) (26e0e1c).\n• feat(extensions): expose chrome.tabs enums on page + background (#476) (1aa4120).\n• feat(sandbox): add chrome.action.onUserSettingsChanged page event (#475) (dff8ebd).\n• feat(sandbox): add tabs static constants for Chrome parity (#474) (217fb37).\n• feat(browser): more free-proxy sources + live health-check before listing (#473) (d15f5b8).\n• fix(extensions): link ALL module scripts in an MV2 background page (Sidebery) (#471) (6191a4a).\n• feat(extensions): Firefox sessions values + theme/contextualIdentities (Sidebery) (#470) (08967e3).\n• fix(extensions): tabs.getCurrent returns the page's tab (OneTab) (#469) (4186545).\n• fix(engine): live-binding rewrite falls back to snapshot if uncompilable (#468) (08cad32).\n• fix(extensions): failed page module stays failed (Momentum newtab) (#467) (68f4706).\n• fix(extensions): content bridge survives LavaMoat scuttling (Phantom on pages) (#466) (e5eeb66).\n• fix(extensions): page bridge survives LavaMoat scuttling (MetaMask popup) (#465) (2de2394).\n• fix(extensions): inert MediaSource on extension pages (MetaMask UI boot) (#464) (37d8acc).\n• fix(engine): live ES-module import bindings (Phantom SW boot) (#463) (57c39d4).\n• feat(extensions): add runtime.onSuspendCanceled + management enums (#462) (ee4cea2).\n• fix(browser): toggles use the themed toggleOn tint (dark-mode match) (#461) (ee66a83).\n• feat(browser): force translation + target-language picker (#460) (ea36f49).\n• fix(extensions): give executeScript-injected code the extension's chrome (#459) (680e193).\n• feat(browser): in-page translation UI + Apple on-device backend (#458) (747168f).\n• fix(extensions): read web-accessible helpers natively, not via fetch (#457) (a6de0a7).\n• feat(browser): in-page translation foundation (engine + native core) (#456) (5db29ec).\n• feat(extensions): add chrome.tabs.removeCSS (pairs with insertCSS) (#455) (481ace8).\n• fix(extensions): run web-accessible helpers past page CSP (#454) (bf7a658).\n• fix(browser): restore chrome-extension:// page tabs across relaunch (#453) (6935d96).\n• fix(extensions): persist extension-page window.localStorage (#452) (6919d69).\n• fix(browser): keep a tab's URL across renderer reclamation (#451) (27f4799).\n• feat(extensions): expose chrome.storage area quota constants (#450) (c23150e).\n• feat(sandbox): GM_addStyle/GM_addElement return a thenable element (#449) (fc30535).\n• fix(extensions): chrome.alarms returns Promises in the MV3 worker shim (#448) (7859357).\n• feat(extensions): serve web_accessible_resources to pages (fail-closed) (#447) (a147f08).\n• feat(sandbox): stream GM_xhr responseText on progress (TM/VM parity) (#446) (8ff1d5a).\n• feat(extensions): implement chrome.identity.launchWebAuthFlow (iOS 17.4+) (#445) (20e2f24).\n• fix(sandbox): GM_addElement('style') gets the GM_addStyle CSP fallback (#444) (fc2932f).\n• feat(sandbox): live-sync dashboard value delete/clear to open pages (#443) (fae3f0e).\n• fix(sandbox): GM_getResourceURL returns a blob: URL for img-src parity (#442) (2b0edaf).\n• feat(browser): proxy quick-toggle + config in the browser menu (#441) (6f768b7).\n• feat(browser): browse \u0026 activate free proxies by country (#440) (83efdf7).\n• feat(browser): add an HTTP/HTTPS/SOCKS5 browser proxy (iOS 17+) (#439) (7415474).\n• fix(engine): GMAssetCache eviction must never wipe the lone cached asset (#438) (f81f54e).\n• feat(extensions): crypto.subtle RSA (PKCS1v15/PSS/OAEP) in the worker (#437) (975c214).\n• feat(extensions): auto-run ScriptCat-class managers in one isolated world (#436) (ae0ad4a).\n• feat(extensions): opt-in IndexedDB persistence for extension pages (#435) (981adb7).\n• feat(engine): bound GMAssetCache with a size cap + LRU eviction (#434) (b2a8b13).\n• feat(extensions): All-Isolated single-world mode for ScriptCat compat (#433) (3299e23).\n• feat(extensions): probe whether ScriptCat's runner fires an injected body (#432) (439348a).\n• fix(extensions): gate verbose .debug runtime logs behind a flag (#430) (cfa31fb).\n• test(extensions): perf-bridge carries a 90KB+ pageLoad reply intact (#431) (8346c22).\n• chore(extensions): on-device eval/CSP probe for ScriptCat eval-loader (#429) (2bdc7b9).",
           "downloadURL": "https://github.com/DudeAint/brownbear/releases/download/nightly/BrownBear-nightly.ipa",
           "size": 7484767,
@@ -6138,10 +6141,10 @@
       "versions": [
         {
           "version": "1.1",
-          "date": "2026-12-13T00:04:58Z",
+          "date": "2026-12-13T19:28:01Z",
           "localizedDescription": "The nightly release is generated after each commit to develop and contains the newest engine and screenpack files. It is intended for testing and may contain regressions or changes not yet covered by the stable documentation.",
           "downloadURL": "https://github.com/ikemen-engine/Ikemen-GO/releases/download/nightly/Ikemen_GO-dev-ios.ipa",
-          "size": 56531181,
+          "size": 56550955,
           "minOSVersion": "17.0"
         }
       ],
@@ -7454,10 +7457,10 @@
       "versions": [
         {
           "version": "2.20.0",
-          "date": "2026-12-13T05:21:08Z",
-          "localizedDescription": "Pageturner from run 49070627683, commit 4ef1ebb. Unsigned: install it with Sideloadly, which signs it with your Apple ID.",
-          "downloadURL": "https://github.com/PossiblyPengu/PageTurner/releases/download/ios-build-49070627683/Pageturner.ipa",
-          "size": 30756952,
+          "date": "2026-12-14T00:38:12Z",
+          "localizedDescription": "Pageturner from run 49185486546, commit 278d865. Unsigned: install it with Sideloadly, which signs it with your Apple ID.",
+          "downloadURL": "https://github.com/PossiblyPengu/PageTurner/releases/download/ios-build-49185486546/Pageturner.ipa",
+          "size": 29638760,
           "minOSVersion": "17.0"
         }
       ],
@@ -7639,11 +7642,11 @@
       ],
       "versions": [
         {
-          "version": "1.13.2",
-          "date": "2026-12-03T12:59:07Z",
-          "localizedDescription": "TumoCompanion 1.13.2 (294):\n\nSHA256 TumoCompanion-unsigned.ipa: d6566dce87c2c71902fba7cc46464bc1fa4da5f6e527a0a85688b2c8650fe13f.",
-          "downloadURL": "https://github.com/squazaryu/TumoCompanion/releases/download/v1.13.2/TumoCompanion-unsigned.ipa",
-          "size": 27001778,
+          "version": "1.13.3",
+          "date": "2026-12-13T19:10:28Z",
+          "localizedDescription": "TumoCompanion 1.13.3 — Stale BLE recovery:\n\n• Settings → Connectivity → Saved Flipper: new Forget saved Flipper and scan action. It removes the cached lastFlipperID used for automatic reconnection, drops the stale GATT link and starts a fresh BLE scan.\n• Automatic recovery now stops retrying a cached peripheral after two ready timeouts or three connect failures, clears the saved identifier and scans instead of looping on a dead link. This covers Flipper BLE key resets, replaced devices and stale iOS bonds.\n\nUpdate and use:\n\nRefresh the TumoCompanion source in Feather and install 1.13.3 (295) with your own signing certificate. Do not add a duplicate source. No new firmware or FW Packages release is required.\n\nLocal unsigned IPA: build/TumoCompanion-unsigned.ipa SHA-256: 997d1aa0bd81b88f5f0a3dd16f523022e58c2e82c80e34a69501e172b1a311d5.\n\nIf the app still shows no Flipper after updating, open Settings → Connectivity → Saved Flipper, tap Forget saved Flipper and scan, and keep the app in the foreground while it scans. The action does not change iOS Bluetooth pairing; use iOS Settings if the stale bond itself must be removed.",
+          "downloadURL": "https://github.com/squazaryu/TumoCompanion/releases/download/v1.13.3/TumoCompanion-unsigned.ipa",
+          "size": 26730768,
           "minOSVersion": "17.0"
         }
       ],
@@ -7695,7 +7698,7 @@
       "bundleIdentifier": "com.google.ios.youtube",
       "developerName": "itzzace",
       "subtitle": "YTKACE is a free, open-source YouTube enhancer and downloader for iOS with SponsorBlock, background playback, player controls, and interface customization including liquid glass",
-      "localizedDescription": "YTKACE:\n\nAn open-source YouTube enhancement for iOS.\n\nNews, test builds and giveaways: Telegram.\n\nCompatibility:\n\n• iOS: 15.0 and newer (tweak packages); the prebuilt IPAs follow their YouTube base.\n• Architecture: arm64.\n• YTKACE: 1.2.1.\n\nYouTube 21.49.5 requires iOS 17, so two IPAs are published:\n\nPick the 21.49.5 build unless you are on iOS 16. Either one installs with TrollStore or a developer-certificate sideloader.\n\nNeed a certificate? FlareStore.\n\nBuild:\n\nFork the repository, enable Actions, open the IPA workflow and provide a direct link to a decrypted YouTube IPA you are legally allowed to use. The completed workflow provides the injected IPA as an artifact. The Deb workflow builds the tweak package.",
+      "localizedDescription": "YTKACE:\n\nAn open-source YouTube enhancement for iOS.\n\nNews, test builds and giveaways: Telegram.\n\nCompatibility:\n\n• iOS: 15.0 and newer (tweak packages); the prebuilt IPAs follow their YouTube base.\n• Architecture: arm64.\n• YTKACE: 1.2.2.\n\nYouTube 21.50.4 requires iOS 17, so two IPAs are published:\n\nPick the 21.50.4 build unless you are on iOS 16. Either one installs with TrollStore or a developer-certificate sideloader.\n\nNeed a certificate? FlareStore.\n\nBuild:\n\nFork the repository, enable Actions, open the IPA workflow and provide a direct link to a decrypted YouTube IPA you are legally allowed to use. The completed workflow provides the injected IPA as an artifact. The Deb workflow builds the tweak package.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.google.ios.youtube.png",
       "tintColor": "#ff0638",
       "category": "entertainment",
@@ -7708,11 +7711,11 @@
       ],
       "versions": [
         {
-          "version": "1.2.1",
-          "date": "2026-12-07T17:57:10Z",
-          "localizedDescription": "• What's new:.\n• Updated to YouTube 21.49.5.\n\n• Added Classic Font (turns off YouTube's new title font).\n• Added Remove Comment GIFs.\n• Added YouTube Volume Boost gesture to boost the player's volume past 100%.\n• Added PiP Only With Button.\n• Added Remove Ask.\n• Added Remove Lens.\n• Ukrainian translation.\n\n• Dynamic Island showing Now Playing while the app is open with Background Audio on.\n• Menu icons and text not lining up.\n• Profile picture not showing in the iPhone Duo tab bar.\n\n• Tab bar freezing after swiping out of a Short.\n• Hidden Save button coming back when a Short is paused.\n\n• Thanks not hiding and Ask not moving into ⋯.\n• iPad fullscreen bar cutting off buttons.\n• ⋯ rows in right-to-left languages.\n• Missing Shorts and post markers.\n\n• YouTube 21.49.5 requires iOS 17, so there are two IPAs:.\n• YTKACE_1.2.1_YouTube_21.49.5.ipa for iOS 17 and newer.\n• YTKACE_1.2.1_YouTube_iOS16_21.33.6.ipa for iOS 16.",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.1/YTKACE_1.2.1_YouTube_iOS16_21.33.6.ipa",
-          "size": 134790043,
+          "version": "1.2.2",
+          "date": "2026-12-13T21:15:42Z",
+          "localizedDescription": "• What's new:.\n• Updated to YouTube 21.50.4.\n\n• Added YTKACE Compact tab bar (about the size of YouTube's).\n• Added Portrait Fullscreen.\n• Added Still Frame Thumbnails.\n• Shorts speed up to 5x, plus a Shorts speed button.\n• Added Low Contrast.\n• Added update alerts.\n• Added app icon picker.\n• Added 120 Hz.\n• Added Quick Setup on first launch.\n• Added Fullscreen When Unfolded and Avoid Camera Hole for the iPhone Duo.\n• Casting finds TVs on sideloaded installs.\n\n• Hide Voice Search not hiding the mic.\n• Hold Search to Open Link doing nothing.\n• OLED action sheets not going black.\n• Renaming the Library tab not sticking.\n• Feed posts removing the whole section instead of just the post.\n• Custom tabs vanishing on the Shorts tab bar.\n• Disable HDR in LiveContainer.\n• Crash on video start with Classic Quality Menu.\n\n• Play Shorts Once not working on its own.\n• TV stream playback.\n\n• YouTube 21.50.4 requires iOS 17, so there are two IPAs:.\n• YTKACE_1.2.2_YouTube_21.50.4.ipa for iOS 17 and newer.\n• YTKACE_1.2.2_YouTube_iOS16_21.33.6.ipa for iOS 16.",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.2/YTKACE_1.2.2_YouTube_iOS16_21.33.6.ipa",
+          "size": 134948183,
           "minOSVersion": "16.0"
         }
       ],
@@ -13153,21 +13156,24 @@
       "name": "Floe Agent",
       "bundleIdentifier": "org.floeagent.ios",
       "developerName": "JiangNanGenius",
-      "subtitle": "An on-device AI workspace for iOS, iPadOS and Android",
-      "localizedDescription": "Get started:\n\nApp Store, TestFlight and GitHub releases update independently. Use the selected release notes and dated channel status to choose a build; publication on GitHub does not establish availability in an Apple channel.\n\nUse the Self-signing button above, choose Feather or AltStore on the shared page, then follow your signing method.\n\nOr copy the source URL manually:\n\nSource and signing guide.\n\nFeatures:\n\nWorkflows vary by platform and release. Choose the build described in the linked guide and its release notes.\n\nOn-device work, with your own models:\n\nFloe's workspaces and persistent Linux environment run on your hardware. Run shell commands, Python, Node, packages and local web services, then keep the files and execution history with the task. The environment image is downloaded separately; packages must support its architecture.",
+      "subtitle": "An open-source AI workspace for code, documents and design",
+      "localizedDescription": "See Floe at work:\n\nTry asking Floe on iPad to “build a weekend stargazing website with a packing checklist.” Preview the page, edit a line of HTML and refresh to see the change.\n\nGet started:\n\nApp Store, TestFlight and GitHub releases update independently. Use the selected release notes and dated channel status to choose a build; publication on GitHub does not establish availability in an Apple channel.\n\nUse the Self-signing button above, choose Feather or AltStore on the shared page, then follow your signing method.\n\nOr copy the source URL manually:\n\nSource and signing guide.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/org.floeagent.ios.png",
       "tintColor": "#3665ed",
       "category": "other",
       "screenshotURLs": [
-        "https://cdn.jsdelivr.net/gh/JiangNanGenius/floe-agent@main/docs/assets/video/floe-en-20261108.jpg"
+        "https://cdn.jsdelivr.net/gh/JiangNanGenius/floe-agent@main/docs/images/showcase/code-en.jpg",
+        "https://cdn.jsdelivr.net/gh/JiangNanGenius/floe-agent@main/docs/images/showcase/preview-en.jpg",
+        "https://cdn.jsdelivr.net/gh/JiangNanGenius/floe-agent@main/docs/images/showcase/notes-en.jpg",
+        "https://cdn.jsdelivr.net/gh/JiangNanGenius/floe-agent@main/docs/images/showcase/office-sheet-en.jpg"
       ],
       "versions": [
         {
-          "version": "1.8.100",
-          "date": "2026-12-13T04:46:02Z",
-          "localizedDescription": "English:\n\n• Search the iPhone toolbox and return to your previous category. The full-screen level follows device rotation and returns to portrait when you leave it.\n• Follow Linux startup stages and elapsed time from Start Linux, shell commands and other actions that wake the shared environment. Linux checks for pending work before going idle to reduce unnecessary waits.\n• Browse 3D editor commands before typing, with more room for long names and easier access on narrow screens.\n• Import triangular OBJ and text or binary STL models for slicing. Check model dimensions in CAM and jump directly to slicing settings that need attention.\n\nGitHub IPA 未签名，不能直接安装，也不是 App Store 上传包。 The GitHub IPA is unsigned, cannot be installed directly, and is not the App Store upload package.",
-          "downloadURL": "https://github.com/JiangNanGenius/floe-agent/releases/download/v1.8.100/Floe-Agent-1.8.100-build421-unsigned.ipa",
-          "size": 751686347,
+          "version": "1.8.101",
+          "date": "2026-12-14T00:09:54Z",
+          "localizedDescription": "English:\n\n• In the Linux terminal, run graphics, compute and video checks together or individually. See separate results for device detection, offscreen rendering, a project window and hardware processing.\n• Choose a Linux environment and add essentials, development tools, scientific Python packages, media tools or graphics diagnostics as needed.\n• Update the offline acceleration tools to test H.264 encoding and decoding. H.264 and HEVC output from the updated encoder can go directly back to the decoder.\n\nGitHub IPA 未签名，不能直接安装，也不是 App Store 上传包。 The GitHub IPA is unsigned, cannot be installed directly, and is not the App Store upload package.",
+          "downloadURL": "https://github.com/JiangNanGenius/floe-agent/releases/download/v1.8.101/Floe-Agent-1.8.101-build422-unsigned.ipa",
+          "size": 751778830,
           "minOSVersion": "26.0"
         }
       ],
@@ -13357,11 +13363,11 @@
       ],
       "versions": [
         {
-          "version": "6.4.13",
-          "date": "2026-12-12T07:28:58Z",
-          "localizedDescription": "Novel reader:\n\n• Open Search Web from the text-selection menu on Android.\n• Display novel glyphs using the active learning profile’s language.\n\nPodcasts:\n\n• Keep tracking podcast listening time on iOS while Manatan is in the background.\n\nDownloads:\n\n• The manatan-app and manatan-launcher archives are updater payloads, not the normal manual install path.\n• The legacy Manatan archives are one-time migration assets for older clients.\n• Android requires Android 8.0 or newer. Choose ARM64 for a 64-bit Android system, or ARM32 for a 32-bit Android system.\n• ARM32 support is experimental.\n\n• Firefox store updates require Mozilla validation/review. The Firefox ZIP is an unsigned submission package, not an installable signed XPI; use the AMO listing.",
-          "downloadURL": "https://github.com/KolbyML/Manatan/releases/download/v6.4.13/Manatan-v6.4.13-iOS.ipa",
-          "size": 316609348,
+          "version": "6.4.14",
+          "date": "2026-12-13T21:37:53Z",
+          "localizedDescription": "Manga and novels:\n\n• Track reading progress by chapter or volume.\n• Customize novel reader colors and fix pagination and chapter progress in EPUBs with illustrations.\n• Keep chapter progress and bookmarks when moving to a different manga source.\n• Search manga sources in parallel and improve recovery when a novel catalog fails to load.\n• Fix missing chapter images on manga sources that embed image server details in the page.\n• Restore hidden Home titles from the language menu.\n\nSync and device transfers:\n\n• Keep immersion stats syncing through large catch-ups and temporary database contention.\n• Sync changed vocabulary by revision and stream flashcard collection transfers.\n• Keep device transfers responsive after reconnecting and open remote novels without waiting for a full transfer.\n\nAndroid:\n\n• Fix local media setup after choosing a folder.\n• Resume app update checks when the connection returns while the app is in the background.\n\nDownloads:\n\n• The manatan-app and manatan-launcher archives are updater payloads, not the normal manual install path.\n• The legacy Manatan archives are one-time migration assets for older clients.\n• Android requires Android 8.0 or newer. Choose ARM64 for a 64-bit Android system, or ARM32 for a 32-bit Android system.\n• ARM32 support is experimental.\n\n• Firefox store updates require Mozilla validation/review. The Firefox ZIP is an unsigned submission package, not an installable signed XPI; use the AMO listing.",
+          "downloadURL": "https://github.com/KolbyML/Manatan/releases/download/v6.4.14/Manatan-v6.4.14-iOS.ipa",
+          "size": 316620929,
           "minOSVersion": "16.1"
         }
       ],
@@ -13723,7 +13729,7 @@
       "name": "LastStats",
       "bundleIdentifier": "com.sanobld.laststats",
       "developerName": "SanoBld",
-      "subtitle": "A modern, multiplatform Flutter and Material You application to visualize and analyze your real-time Last.fm listening statistics",
+      "subtitle": "A modern, cross-platform Kotlin and Compose Multiplatform app built with Material 3 Expressive to visualize and analyze your real-time Last.fm \u0026 ListenBrainz stats, charts, and recaps",
       "localizedDescription": "LastStats:\n\nLastStats is a free app that shows what you really listen to. It reads your Last.fm history and turns it into stats, rankings, recaps and animated artist pages. It is written in Kotlin with Compose Multiplatform and Material 3 Expressive: one code base for Android, Windows, macOS, Linux and iPhone.\n\nWhat you can do with it:\n\n• Dashboard: now playing, recent tracks, friends activity and a calendar of your recent weeks.\n• Artist, album and track pages: your stats, global stats, tags, popular tracks, translated biographies, lyrics, animated posters and a 3D flip cover.\n• Look back: charts, multi-year heatmap, rankings, day-by-day history, and daily, weekly, monthly and yearly recaps you can share as images.\n\n• Favorites: love tracks, artists and albums, with folders and filters.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.sanobld.laststats.png",
       "tintColor": "#e91e1e",
@@ -13737,11 +13743,11 @@
       ],
       "versions": [
         {
-          "version": "5.0.0",
-          "date": "2026-12-13T17:39:48Z",
-          "localizedDescription": "Highlights:\n\n• A whole new LastStats: native apps for Android, Windows, macOS, Linux and iPhone.\n• Material 3 Expressive design with light, dark and pure black (AMOLED) themes.\n• Last.fm and ListenBrainz together: connect both services, merge their histories and see your friends from both.\n• A brand new year recap: a story to swipe, collectible card packs, a friend to compare with and 9:16 cards to share.\n• Home screen widgets.\n\nDesign:\n\n• Material 3 Expressive everywhere: button groups, rounded shapes that morph when pressed, spring animations and wavy progress lines.\n• Expressive titles in wide, heavy and rounded Google Sans Flex.\n• Pure black (AMOLED) theme: the page is black while cards, buttons and menus keep a dark tinted tone.\n• Colour styles in a bubble menu with a preview of each palette: Dynamic, Expressive, Rainbow, Fruit salad, Content, Grey and more.\n• Navigation bar with a pill indicator, or a floating tab bar to choose in Appearance.\n• Large top bars on pages: the big title shrinks into the bar while scrolling.\n• Pages grow from where they were tapped and shrink back there.\n• Nothing app icons (black and white, with the red dot) and Nothing fonts (Ndot 57, Ndot 55, NType 82).\n\nYear recap:\n\n• A story to swipe: a \"Ready for your year?\" screen, your total revealed with rolling digits, questions that turn into their answers, a spinning disc for the song that plays, and the song of each slide chosen from your year.\n• Slides for your first song of the year, your music status (soul mate, love triangle, explorer or loyal), your #1 artist and song against the world, your hidden gem, your music twin and your friend tree.\n• Collectible card packs for your top artists, tracks and albums: cut the pack open with a finger, turn the cards, and tap one to see its plays, share of the year, first listen and favourite track or month.\n\n• 9:16 share cards to swipe (summary, profile, top artists, tracks, albums), each with its own background: #1 picture, #1 full screen, mosaic of your covers, gradient, profile picture or none.\n• Shared pictures speak in the first person (\"My year in music\", \"My top artists\") in every language.\n• Background choice for the slides and an \"Artwork colours\" option.\n• The recap opens from December 1st, with a bubble on the Dashboard on January 1st.\n• Artists written several ways (\"GIMS\", \"Gims\") count as one when \"merge spellings\" is on in the settings, as on the rankings page.\n• The music stops when you leave the app and plays again when you come back.\n\nLast.fm and ListenBrainz:\n\n• Connections page with both services side by side: connect, merge or disconnect each one.\n• Sign in with Last.fm, ListenBrainz or both, in a few steps; with Last.fm only your username is needed.\n• Merge: the app compares both histories year by year and adds only the missing listens you choose, in the background, with notifications.\n• When you switch service with a saved history, choose to send it to ListenBrainz, merge it or start fresh.\n• Friends from both services in one list, with a tag for each service; a friend can be linked or unlinked by hand.\n• ListenBrainz mode also shows the facts from Last.fm (listeners, plays, bio, tags).\n\nArtists, albums and tracks:\n\n• Trend card from your own history and events card with concerts from MusicBrainz.\n• Add, edit and remove your Last.fm tags.\n\n• Full screen picture with its sources (scrobbles, artwork, audio preview, animated cover) and your play tier with the progress to the next one.\n• A top bar with the title once the picture has scrolled away.\n\nStats and friends:\n\n• Rankings podium with rounded steps and the first place in the accent colour.\n• Day, week and month recaps in Material 3 Expressive, with a rolling count and spring bars.\n\n• Friends on the dashboard take the accent colour while they are listening.\n• Friend pages with a 3D card and a QR code to share; the app scans QR codes too.\n• Share cards with a new profile card; on computer the link is copied with the picture.\n• Achievements in a grid of categories with wavy progress lines.\n\nWidgets:\n\n• Today's scrobbles, scrobble count, weekly scrobbles, streak, top artist, week chart, heatmap, loved tracks, year recap and overview, in your own colours.\n\nSettings:\n\n• Use your own Last.fm API key, restore a backup and turn on favourites from the first login.\n• Power saving mode for less powerful devices: fewer animations, no blur, no animated covers, automatic or always on or off.\n• Animation level setting.\n• Windows, macOS and Linux: Material You follows the system accent colour.\n• Android 16 progress notifications.\n• News with a \"Read all\" button.\n\n• Formal address in every language.\n\nWebsite:\n\n• Each listen with its length, player, loved status and links, and optional pictures of artists, tracks and albums.\n• A new look in Material You blocks, like the app dashboard, with the colour styles applied to the whole site.\n• A home page with a living logo and the LastStats title in rounded letters.\n\nDownloads:\n\n• Windows and Linux ARM64 builds.\n• Windows installer per user, with silent updates that reopen the app.",
-          "downloadURL": "https://github.com/SanoBld/LastStats/releases/download/v5.0.0/LastStats.ipa",
-          "size": 28726987,
+          "version": "5.0.1",
+          "date": "2026-12-13T23:22:22Z",
+          "localizedDescription": "Widgets:\n\n• The Scrobbles, This week and Loved widgets, and the four counters widget, now show a second value inside their Material shape: plays added today, days with music this week, days in a row, and plays per day.\n• Top artists widget: the photos of your three top artists inside the Material shapes, with their rank, names and plays.\n• Artist of the week widget: the artist photo inside the clover.\n• Your profile picture in the Scrobbles, This week and Loved widgets, and the cover of the last song in the Today widget.\n• New option to show or hide the photos in the widgets.\n\nApp:\n\n• A Settings button on every error screen (Dashboard, Rankings, Charts, History, Search), so a service or API key problem can always be fixed from the app.\n• Settings: the big groups open on their own pages, no more long scrolling (Appearance: covers and shapes, interface, widgets; Dashboard: header and animations, Discover; Sync: friends; Backup: crash log; Account: API keys).",
+          "downloadURL": "https://github.com/SanoBld/LastStats/releases/download/v5.0.1/LastStats.ipa",
+          "size": 28762302,
           "minOSVersion": "15.0"
         }
       ],
