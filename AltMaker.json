@@ -9,9 +9,9 @@
   "patreonURL": "https://ripestore.github.io/",
   "tintColor": "#6156e2",
   "featuredApps": [
-    "io.github.possiblypengu.readileaf",
-    "org.masterpiece.player",
-    "rs.robius.robrix"
+    "com.xenios.jp",
+    "com.wrngwrld.Chanyan",
+    "com.handtracker.mouse"
   ],
   "apps": [
     {
@@ -612,11 +612,11 @@
       "category": "other",
       "versions": [
         {
-          "version": "fa88f0a",
-          "date": "2026-12-16T19:53:52Z",
+          "version": "310c351",
+          "date": "2026-12-17T05:25:36Z",
           "localizedDescription": "Pre-releases may contain security vulnerabilities. We do not publish advisories for vulnerabilities introduced and fixed between consecutive versioned releases.",
-          "downloadURL": "https://github.com/selkies-project/sealskin/releases/download/fa88f0a/sealskin-v0.5.3.ipa",
-          "size": 1770423,
+          "downloadURL": "https://github.com/selkies-project/sealskin/releases/download/310c351/sealskin-v0.5.3.ipa",
+          "size": 1770421,
           "minOSVersion": "26.0"
         }
       ],
@@ -1145,11 +1145,11 @@
       "category": "other",
       "versions": [
         {
-          "version": "2.40.0",
-          "date": "2026-12-16T23:42:43Z",
-          "localizedDescription": "Major Region Support (F1725):\n\n• F1729: Busy and Cold now show what is loading and how many sources have finished. Progress follows actual county history work, not a timer.\n• F1730: Returning to Busy or refreshing an aggregate region no longer replaces a qualified local search with a misleading county requirement.\n• F1731: Cold evaluates sites with dated evidence independently. A missing baseline at one site does not hide qualified neighbors, and missing evidence is not treated as silence.\n• F1732: Short Busy and Cold headings keep the feature name separate from details about the search area.\n• F1733: Home and Top 100 prefer the exact participant count from the API. The in-app fallback accepts only matching, exact published totals. A rounded figure or access refusal can still leave the count unavailable.\n• F1712: Top 100 uses the regional annual species list separately from participant totals and explains why a percentage cannot be calculated.\n• F1618: Dawn/dusk uses the saved base time zone and paired observations across 21 days in a local public county. Incomplete samples are labeled.\n• F1609: Day trips discovers nearby public counties across state and international boundaries and groups places by modeled travel time. The 8+ hour search is bounded, not an exhaustive route search.\n\nChecks:\n\nThe full app catalog, six Chrome layout profiles and native build passed on this source tree. Focused controls covered partial data, refresh, navigation and retained results.\n\nUnverified on device: live eBird participant recovery after a refusal and Apple time zone resolution for US and Canadian bases. The unsigned IPA is for sideloading, not a TestFlight installation.\n\nThe .ipa below is UNSIGNED and was built by CI from 8911e41, the commit this Release points at. Sideload with AltStore.",
-          "downloadURL": "https://github.com/WyattHoutz/birding-app/releases/download/v2.40.0/BirdChaser-unsigned.ipa",
-          "size": 143699324,
+          "version": "2.41.0",
+          "date": "2026-12-17T02:54:12Z",
+          "localizedDescription": "Cold Patches checks matched public visits for up to ten dated candidates, favors richer sites within chase distance and uses distance to break ties. Cold and Stakeout show years. Today updates cards and pins as hotspots load. Require calendar years on both ordinary and hidden Stakeout rows.\n\nThe .ipa below is UNSIGNED and was built by CI from 7622e59, the commit this Release points at. Sideload with AltStore.",
+          "downloadURL": "https://github.com/WyattHoutz/birding-app/releases/download/v2.41.0/BirdChaser-unsigned.ipa",
+          "size": 143700489,
           "minOSVersion": "15.0"
         }
       ],
@@ -1646,10 +1646,10 @@
       "versions": [
         {
           "version": "1.1.0",
-          "date": "2026-12-15T01:07:22Z",
-          "localizedDescription": "Built from 76a97dc on main. Windows: HandTracker--portable.exe (no install). Mac: HandTracker--mac-arm64.dmg (Apple silicon) or HandTracker--mac-x64.dmg (Intel); the first time, open it from System Settings → Privacy \u0026 Security → Open Anyway. Linux: hand-tracker_amd64.deb (sudo apt install ./hand-trackeramd64.deb). Raspberry Pi 4/5 and other 64-bit ARM Linux: hand-trackerarm64.deb. Android: HandTracker-.apk (HandTracker32-.apk for phones and tablets that run only 32-bit apps). iPhone and iPad: HandTracker--ios-unsigned.ipa, installed with Sideloadly or AltStore and your Apple ID (re-install every 7 days with a free Apple ID). Chrome (the hand mouse for web pages): HandTracker--chrome-extension.zip, unzipped and loaded in chrome://extensions with Developer mode on (Load unpacked). Apps of their own, for each of these the same way: Hand Mouse (the hand mouse alone): HandMouse-; Remote Recording (controlling camera rigs, or being one): RemoteRecording-; Recording Converter (opening and converting recordings and videos): RecordingConverter-; 3D Models (building 3D models of small objects from pictures, looking around them, saving them in other formats): 3DModels-; Cluster (your Raspberry Pis in one place: health, camera rigs, updates; each Pi joins with cluster/setup.sh): Cluster-* (Windows, Mac, Linux, Android, iPhone; PiCluster-.apk and .ipa are the same, for phones whose Cluster app is from before its rename; Cluster32-.apk for Android phones and tablets that run only 32-bit apps); on Linux hand-mouse.deb, remote-recording_.deb, recording-converter_.deb, 3d-models_.deb and hand-tracker-cluster_*.deb.",
+          "date": "2026-12-17T10:07:03Z",
+          "localizedDescription": "Built from 680ff5a on main. Windows: HandTracker--portable.exe (no install). Mac: HandTracker--mac-arm64.dmg (Apple silicon) or HandTracker--mac-x64.dmg (Intel); the first time, open it from System Settings → Privacy \u0026 Security → Open Anyway. Linux: hand-tracker_amd64.deb (sudo apt install ./hand-trackeramd64.deb). Raspberry Pi 4/5 and other 64-bit ARM Linux: hand-trackerarm64.deb. Android: HandTracker-.apk (HandTracker32-.apk for phones and tablets that run only 32-bit apps). iPhone and iPad: HandTracker--ios-unsigned.ipa, installed with Sideloadly or AltStore and your Apple ID (re-install every 7 days with a free Apple ID). Chrome (the hand mouse for web pages): HandTracker--chrome-extension.zip, unzipped and loaded in chrome://extensions with Developer mode on (Load unpacked). Apps of their own, for each of these the same way: Hand Mouse (the hand mouse alone): HandMouse-; Remote Recording (controlling camera rigs, or being one): RemoteRecording-; Recording Converter (opening and converting recordings and videos): RecordingConverter-; 3D Models (building 3D models of small objects from pictures, looking around them, saving them in other formats): 3DModels-; Cluster (your Raspberry Pis in one place: health, camera rigs, updates; each Pi joins with cluster/setup.sh): Cluster-* (Windows, Mac, Linux, Android, iPhone; PiCluster-.apk and .ipa are the same, for phones whose Cluster app is from before its rename; Cluster32-.apk for Android phones and tablets that run only 32-bit apps); on Linux hand-mouse.deb, remote-recording_.deb, recording-converter_.deb, 3d-models_.deb and hand-tracker-cluster_*.deb.",
           "downloadURL": "https://github.com/alexandermulholland92/hand-tracker/releases/download/latest-build/HandMouse-1.1.0-ios-unsigned.ipa",
-          "size": 18628856,
+          "size": 18628872,
           "minOSVersion": "15.0"
         }
       ],
@@ -3527,17 +3527,18 @@
       "tintColor": "#3e7998",
       "category": "social",
       "screenshotURLs": [
-        "https://cdn.jsdelivr.net/gh/NekoSurf/NekoSurf@d00979f5e64014c4aa8da5316adece7c3555a646/release_images/search.png",
-        "https://cdn.jsdelivr.net/gh/NekoSurf/NekoSurf@d00979f5e64014c4aa8da5316adece7c3555a646/release_images/answer.png",
-        "https://cdn.jsdelivr.net/gh/NekoSurf/NekoSurf@d00979f5e64014c4aa8da5316adece7c3555a646/release_images/summary.png"
+        "https://cdn.jsdelivr.net/gh/NekoSurf/NekoSurf@5e7d800c521787830e3f63be25cce81f5523c20f/release_images/search.png",
+        "https://cdn.jsdelivr.net/gh/NekoSurf/NekoSurf@5e7d800c521787830e3f63be25cce81f5523c20f/release_images/answer.png",
+        "https://cdn.jsdelivr.net/gh/NekoSurf/NekoSurf@5e7d800c521787830e3f63be25cce81f5523c20f/release_images/summary.png",
+        "https://cdn.jsdelivr.net/gh/NekoSurf/NekoSurf@5e7d800c521787830e3f63be25cce81f5523c20f/release_images/scrollbar.png"
       ],
       "versions": [
         {
           "version": "0.13.1",
-          "date": "2026-12-08T12:33:51Z",
-          "localizedDescription": "NekoSurf has a new icon, the cat surfing a wave, and you can swap it for one of 24 others or the original. The developer can now ask you questions on the Boards tab, the Saved tab can shuffle your saves, and swiping anywhere to go back can be turned off.\n\n🐱 A new app icon, and 24 more to pick from:\n\n• The cat surfing a wave, glowing on midnight blue, is NekoSurf's new icon.\n• Pick another in Settings → App icon: the cat in other colors and styles (Sky, Lagoon, Ocean, Daylight, Sunset, Sakura, Tangerine, Greentext, Yotsuba, Yotsuba B, Graphite, Glass, Deep, Frost and Neon), Minimal, Ink,:3,:3 Neon, Sleepy, Peek, Peek Night and Surf, or OG, the original icon.\n• The logo on the Boards tab and in Settings shows the icon you picked.\n\nOn Android the new icon shows once you leave the app. Some home screens then take it off the home screen; add it again from the app drawer.\n\n🗳️ Polls on the Boards tab:\n\n• Vote on the developer's questions at the top of the Boards tab, see how others voted, and change your vote until the poll ends.\n• Private by design. A vote sends only your answer and a random number for your phone; the cross hides a poll, and Settings → Privacy → Show polls turns them off.\n\n🔀 Random order in the Saved tab:\n\n• Shuffle your saves. Pick Random in the Saved tab's menu, next to Newest first and Oldest first; it stays that way, with a new shuffle each time you open the app or pick Random again.\n\n👈 Turn off swiping anywhere to go back:\n\n• Only the edge goes back. Turn off Settings → Swipe anywhere to go back, and a sideways drag while scrolling stays on the page.\n\n📲 How to install or update:\n\niPhone.\n\n• TestFlight. Join the NekoSurf beta and TestFlight keeps the app up to date. A new build shows up there once Apple has looked at it, often a day or two after it's on GitHub.\n• AltStore, SideStore, Feather or LiveContainer. Add the NekoSurf source and it offers each update.\n\nAndroid.\n\nNekoSurf tells you when there's a newer version.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.1%2B338/Runner.ipa",
-          "size": 177493899,
+          "date": "2026-12-17T10:07:07Z",
+          "localizedDescription": "Long threads are easier to find your way around. Search a thread for what you're after, see on the scrollbar where the unread posts and the busiest replies are, and on an iPhone with Apple Intelligence, get a thread summed up or ask it a question, worked out on the phone itself.\n\n🔍 Search a thread:\n\n• Find posts. Search in a thread's menu (or Cmd+F with a keyboard) opens a bar above the keyboard: the posts with every word you type are tinted and marked on the scrollbar, and the arrows (or Return) step through them.\n• Related words. On an iPhone with Apple Intelligence, the search also finds posts with words that mean the same thing, after the ones with what you typed.\n• Ask the thread. Type a question and tap the sparkles: you get a short answer from the posts the search found, with each point linked to the post that says it.\n\n✨ Summarize a thread:\n\n• The gist in a few lines. On an iPhone with Apple Intelligence, Summarize in a thread's menu sums it up in a sentence and its main points; tap a point to go to the post that says it.\n• Kept for later. Open it again and the summary is still there until the app is closed; the refresh button makes a new one when the thread has moved on.\n\nSummaries, related words and answers need an iPhone with Apple Intelligence turned on in Settings → Apple Intelligence \u0026 Siri. Nothing you read or type leaves the phone. They can get things wrong.\n\n🗺️ A map in the scrollbar:\n\n• See where to go. While a thread scrolls, a thin line beside the scrollbar shows what's unread, and orange marks the busiest replies; in threads that are mostly text, grey marks the pictures and videos, so you can drag straight to them.\n\n📲 How to install or update:\n\niPhone.\n\n• TestFlight. Join the NekoSurf beta and TestFlight keeps the app up to date. A new build shows up there once Apple has looked at it, often a day or two after it's on GitHub.\n• AltStore, SideStore, Feather or LiveContainer. Add the NekoSurf source and it offers each update.\n\nAndroid.\n\nNekoSurf tells you when there's a newer version.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.1%2B340/Runner.ipa",
+          "size": 177549826,
           "minOSVersion": "17.0"
         }
       ],
@@ -4283,15 +4284,19 @@
       "subtitle": "The iOS and MacOS port of Xenia, the Xbox 360 Emulator Research project",
       "localizedDescription": "XeniOS is an experimental Apple-focused fork of Xenia, currently based on Xenia Edge. It exists as a fast-moving place to develop, test, and ship iOS and macOS work while also carrying platform changes that benefit ARM64 Windows, Linux, and Android. Relevant improvements are intended to flow back upstream over time.\n\nCurrent Focus:\n\n• macOS (Apple Silicon).\n• macOS (Intel).\n\nCurrent published releases focus on iOS and macOS. For Windows or Linux builds, use Xenia Edge or Xenia Canary.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.xenios.jp.png",
-      "tintColor": "#91733b",
+      "tintColor": "#8c6c30",
       "category": "games",
+      "screenshotURLs": [
+        "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.0-build-12426/iphone-library.png",
+        "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.0-build-12426/minecraft-upright.png"
+      ],
       "versions": [
         {
-          "version": "2.3.5",
-          "date": "2026-11-26T14:30:13Z",
-          "localizedDescription": "2.3.5-12326:\n\n• Stage: stable.\n• Version: 2.3.5.\n• Build number: 12326.\n• Commit: 0761cac73.\n• Published at: 2026-11-26T13:49:13Z.\n• Source ref: refs/heads/xenios.",
-          "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.3.5-build-12326/xenios_ios_iphone_ipad.ipa",
-          "size": 41096850,
+          "version": "2.4.0",
+          "date": "2026-12-17T10:10:39Z",
+          "localizedDescription": "XeniOS 2.4:\n\nRequires iOS / iPadOS 26 or later, or an Apple silicon Mac on macOS 26 or later (2.3 ran on macOS 15).\n\nNew:\n\n• Redesigned Mac app. It now looks and works like XeniOS on iPhone and iPad: a Library window with a game panel, a menu bar, and play with a keyboard or a controller. Add games by linking their folders.\n• iPhone Duo. Native support: XeniOS uses the whole screen folded or unfolded, and follows it when you fold, unfold or turn it.\n• Games fill your screen. Xbox 360 games were made for 16:9 TVs, so on a phone, iPad or Mac they used to sit in a box with black bars around them. With Fill Screen the game itself draws a wider (or taller) view to match your screen instead of stretching the picture: you see more of the world, edge to edge, and the HUD and menus fit the new shape. It works upright and sideways, and follows the screen when you turn, fold or resize. 46 games have it, on by default in 41.\n• Larger picture and MetalFX. 41 games offer High, Medium and Original picture sizes. MetalFX upscaling can be turned on per game from the in-game menu.\n• Higher frame rates. 31 games have their frame rate limit lifted by default. A new Frame Rate Limit setting (Settings \u003e Display, and the pause menu) picks Screen, 120, 60 or 30.\n• Grand Theft Auto V. Fills the screen, runs past 30 fps, loads in about half the time, and no longer asks to copy its install disc first.\n• Halo 3. A wide-screen HUD and visor, sharper shadows and more detail in the distance. Optional: Sun Shafts, Water Reflections and HDR.\n• Minecraft. Fill Screen, larger pictures and the uncapped frame rate now work on the game's updates too.\n• HDR as an optional patch for Halo 3, Grand Theft Auto IV, Grand Theft Auto V and Minecraft, on screens that support it.\n• Built-in JIT on iOS 27 and later. Pair once in Settings and XeniOS turns JIT on by itself. StikDebug still works.\n• Touch controls. Larger by default and placed under your thumbs, with eight-way D-pads and sliding from one button to the next. Upright, the game sits at the top and the controls below it.\n• Patches. A game's Patches tab shows the patches for your copy of the game, grouped, with one clear name per option.\n• Library. Slow and network folders no longer hold up a scan, and games appear while it runs. Title updates and DLC show their names and pictures (contributed by vhtuan288).\n• Performance. The Metal renderer does less work for every frame.\n• Privacy. Share Diagnostics is off until you say yes; XeniOS asks once. If you say yes, it also times a frame every few minutes to show what slows games down (Settings \u003e Privacy \u003e Frame Timing turns that off).\n• App icon. The icon is now the dark one. Settings \u003e Appearance \u003e App Icon switches back.\n\nGames:\n\n46 games got new patches: Fill Screen, bigger pictures and uncapped frame rates, most on by default.\n\n• Grand Theft Auto V: fills the screen, runs past 30 fps, loads in about half the time, and no longer asks to copy its install disc.\n• Halo 3: wide-screen HUD and visor, sharper shadows, more detail in the distance. Optional Sun Shafts, Water Reflections and HDR.\n• GTA IV: Fill Screen, bigger pictures, no more ~71 fps cap, optional HDR.\n• Minecraft: Fill Screen, bigger pictures and uncapped frame rate, now on its updates too.\n• Call of Duty: World at War: new Fill Screen and FOV 90, campaign and multiplayer.\n\nFill Screen is on by default in: Alan Wake, Assassin's Creed, Assassin's Creed II, Battlefield 3, Battlefield 4, BioShock, BioShock 2, Borderlands 2, Burnout Revenge, Call of Duty 4, Call of Duty: World at War, Diablo III, Dishonored, Fable II, Final Fantasy XIII, Gears of War, Gears of War 2, GTA IV, GTA V, Halo 3, Halo 3: ODST, Left 4 Dead 2, Lost Planet, Midnight Club: Los Angeles, Minecraft, Mirror's Edge, Need for Speed: Carbon, NHL Legacy Edition, Nier, Portal 2, Red Dead Redemption, Skate 3, Sonic Unleashed, SSX, Star Ocean: The Last Hope, Tales of Vesperia, The Amazing Spider-Man, Oblivion, The Orange Box, The Simpsons Game, Virtua Fighter 5.\n\nHelp us patch more games. Patches live in one file per game, with a guide from a first change to sharing it: xenios-jp/game-patches. Missing a patch for your copy? The game's Patches tab has Ask for Support.\n\nScreenshots:\n\nNative support for iPhone Duo. The Library and games use the whole screen, folded or unfolded, upright or sideways.\n\nThe redesigned Mac app, matching iPhone and iPad.\n\nFill Screen and MetalFX. Games draw at your screen's shape, with MetalFX upscaling where the device supports it.\n\nFixed:\n\n• Dead Rising no longer shows a black picture.\n• Alan Wake's load menu and intro show the right colours.\n• When a game crashes, XeniOS says so and offers the crash report, instead of looking stuck.\n\nKnown issues:\n\n• Grand Theft Auto V's patches are for the disc version without a title update.\n• Battlefield 4 can flicker in some scenes, and Batman: Arkham City can crash while loading.\n• Phones get hot in long sessions of demanding games, and the frame rate drops as they do.\n\nBuild details:\n\n• Stage: stable.\n• Version: 2.4.0.\n• Build number: 12433.\n• Commit: a32da28d9.\n• Published at: 2026-12-17T09:13:40Z.\n• Source ref: refs/heads/xenios.",
+          "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.0-build-12433/xenios_ios_iphone_ipad.ipa",
+          "size": 46117319,
           "minOSVersion": "26.0"
         }
       ],
@@ -4300,7 +4305,7 @@
         "privacy": {
           "NSCameraUsageDescription": "The camera scans the QR code on your new device so it can sign in to your account.",
           "NSFaceIDUsageDescription": "Face ID confirms it’s you before another device signs in to your account.",
-          "NSLocalNetworkUsageDescription": "System Link uses your local network to play with other devices running XeniOS or Xenia, and with an XLink Kai engine on your network.",
+          "NSLocalNetworkUsageDescription": "System Link uses your local network to play with other devices running XeniOS or Xenia, and with an XLink Kai engine on your network. XeniOS also uses it to pair with this device and reach its debug service when it turns on JIT.",
           "NSMicrophoneUsageDescription": "Voice chat in games uses your microphone, like a headset on the first controller.",
           "NSMotionUsageDescription": "Head tracking adjusts spatial audio to your head movement when using the PHASE audio backend with supported headphones."
         }
@@ -6564,7 +6569,7 @@
           "date": "2026-12-12T12:50:35Z",
           "localizedDescription": "Added:\n\n• Android Auto: a Favourite star on the playing screen, for narrated clips and audiobooks. It shows filled for a favourite, and the app picks the change up when it opens. Starred clips show a ★ in the car's lists. Android only.\n• Filter: a cut (A/N and the like) now leaves a small ⋯ in its place; tap it to read what's hidden, and again to hide it.\n• Filter: words and cuts can be filtered for a whole collection (or series), from the Filter tab's \"Applies to\" or from a selection; clips added to it later take them too.\n• A backup keeps the global filter list, and restoring it brings the list back unless it changed here since.\n\nFixed:\n\n• Android Auto: narrating a collection's clips one after another no longer stops after about eight of them with the app closed. The car now carries 40 clips ahead for the collections you listened to or read last, goes past a clip it can't narrate instead of stopping there, and moves on as each clip ends when the app is awake. Android only.\n• Word filters are no longer lost when a phone on an older Waypage syncs: a library with filters asks those phones to update first, and if one syncs anyway, the next sync here brings the filters back.\n\nInstalling: open this page on your phone, tap Waypage.apk, and allow your browser to install apps the first time it asks. Updates install over the top and keep your data.\n\niPhone: Waypage.ipa is added here a few minutes later. It's unsigned: install it with AltStore or SideStore, which sign it with your own Apple ID.",
           "downloadURL": "https://github.com/danielnoam/waypage/releases/download/app-v1.77.0/Waypage.ipa",
-          "size": 22732002,
+          "size": 22732939,
           "minOSVersion": "15.5"
         }
       ],
@@ -6588,11 +6593,11 @@
       "category": "games",
       "versions": [
         {
-          "version": "0.8.69",
-          "date": "2026-12-16T06:19:44Z",
+          "version": "0.8.72",
+          "date": "2026-12-17T09:29:04Z",
           "localizedDescription": "Download the correct version for your computer below.",
-          "downloadURL": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.69/Gen2Recomped-0.8.69-ios.ipa",
-          "size": 37948373,
+          "downloadURL": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.72/Gen2Recomped-0.8.72-ios.ipa",
+          "size": 43453907,
           "minOSVersion": "14.0"
         }
       ],
@@ -8013,11 +8018,11 @@
       ],
       "versions": [
         {
-          "version": "2.24.3",
-          "date": "2026-12-14T12:51:29Z",
-          "localizedDescription": "• Brew tab: the large \"Brew\" title no longer lies over the cards while scrolling.\n\nAndroid \u0026 Web.",
-          "downloadURL": "https://github.com/proelio57/BrewLog/releases/download/v2.24.3/BrewLog.ipa",
-          "size": 13137048,
+          "version": "2.25.0",
+          "date": "2026-12-17T09:41:32Z",
+          "localizedDescription": "• iOS \u0026 Android.\n• Edit beans: a check mark at the top marks the bag as finished in one tap (0 g left, archived, saved); on finished beans the same button brings them back.\n• Beans list: swipe a bean to the right to mark it finished (0 g left, moved to Finished), with Undo in a banner for a few seconds; swiping a finished bean to the right brings it back.\n• Journal filters tidied up: All / Filter / Espresso as one switch across the width, below it three equal fields for bean, recipe and To review; active filters are highlighted.\n\n• Beans as tiles in two columns, so you see more at once: long press a tile for Finished or Delete. The button at the top switches back to the list.\n\n• Beans as tiles in two columns, so you see more at once: long press a tile for Finished. The button at the top switches back to the list.\n\nWeb.",
+          "downloadURL": "https://github.com/proelio57/BrewLog/releases/download/v2.25.0/BrewLog.ipa",
+          "size": 13193635,
           "minOSVersion": "17.0"
         }
       ],
@@ -9196,11 +9201,11 @@
       "category": "lifestyle",
       "versions": [
         {
-          "version": "1.1.8",
-          "date": "2026-12-14T09:00:24Z",
-          "localizedDescription": "Changes since v1.1.7:\n\n• fix(android): single-thread R8 for reproducible builds (d6addec).",
-          "downloadURL": "https://github.com/ilyasaftr/better-mi-fitness-sync/releases/download/v1.1.8/BetterMiFitnessSync-1.1.8.ipa",
-          "size": 11339358,
+          "version": "1.2.0",
+          "date": "2026-12-17T04:28:06Z",
+          "localizedDescription": "Changes since v1.1.8:\n\n• fix(ios): expose Kotlin UiState directly, banner parity (2fa6700).\n• ci: run composeApp host tests on push to main too (5a89800).\n• fix(sync): per-record write and delete outcomes (4cf673d).\n• ci: run composeApp host tests including local store (09fdd9b).\n• fix(sync): split background activity around workouts (aacf932).\n• fix(build): scope Compose compiler to Android target only (c0eb845).\n• fix(di): depend on koin-core-viewmodel in commonMain (2e518fd).\n• refactor(ui): move Android Compose UI to androidMain (eac99d1).\n• refactor(sync): dispatch by SyncMethod via SyncSourceRunner registry (e90e521).\n• refactor(sync): extract IngestPipeline and WorkoutSyncer (829f81b).\n• refactor(sync): extract HistoryProbe, serialize probe behind run lock (72dc2cf).\n• refactor(sync): per-run SyncRunState, failure tracker, auth-retry executor (77d79ae).\n• refactor(sync): inject ingestor and destination writer, move progress types (236e60c).\n• refactor(sync): MetricKeys single source, narrow ports, drop dead code (e62eed6).\n• refactor(history): share HistoryUiState with iOS, one primary CTA decision (f851b98).\n• chore: ignore kotlin error logs (efe135f).\n• fix(local-store): version payloads and fail unreadable records (c12efc9).\n\n• fix(ios): use NSNumber longLong initializer (662912a).\n• fix(settings): standardize destructive confirmations and avatar cache (2c1dddf).\n• fix(settings): shorten history subtitles and anchor erase confirmation (4a5ae13).\n• perf(sync): parallelize probe and workout enrichment (86146b9).\n• fix(sync): scope history wording to the synced range (c401128).\n• fix(sync): only prompt for older history after standard sync (4390605).\n• fix(ios): use pre-iOS 17 onChange in sync view (19103b8).\n• fix(sync): keep history card out of standard sync (ae7dc65).\n• fix(home): hide completed history row from activity card (1c054a5).\n• fix(ios): drop duplicate commonCancel from history merge (63c0a75).\n• feat(sync): back off on Mi cloud rate limits during history sync (0b63b6f).\n• feat(sync): log history probe keys and decision (1faeedb).\n• fix(test): keep handler as trailing lambda (d2c6be2).\n• fix(sync): type manual temperature rows (72849f4).\n• fix(sync): remove history limits, end entire history like Mi Fitness (66a48e9).\n• fix(sync): stop history calendar shifting and translate history strings (ab8ac38).\n• feat(sync): redesign history sheet with custom date range (714988a).\n• feat(sync): run history sync as Android foreground service with Live Update (96a5f68).\n• fix(sync): limit custom history start date to today or earlier (5ea87b4).\n• feat(sync): add older history sync with custom start date (1b40bd1).\n• fix(ios): accept nullable HealthKit type identifiers (4314eba).\n• fix(local-store): retry pending writes on empty fetch (372d752).\n• feat(settings): erase local data and show store size (2a0c9d3).\n• feat(local-store): write Health from local store (40f9d2e).\n• feat(local-store): dual-write cloud sync into local store (6cc6e9d).\n• feat(local-store): add local health record store foundation (3ca5452).",
+          "downloadURL": "https://github.com/ilyasaftr/better-mi-fitness-sync/releases/download/v1.2.0/BetterMiFitnessSync.ipa",
+          "size": 4564269,
           "minOSVersion": "16.0"
         }
       ],
@@ -10455,10 +10460,10 @@
       "versions": [
         {
           "version": "1.1.0",
-          "date": "2026-12-15T01:07:22Z",
-          "localizedDescription": "Built from 76a97dc on main. Windows: HandTracker--portable.exe (no install). Mac: HandTracker--mac-arm64.dmg (Apple silicon) or HandTracker--mac-x64.dmg (Intel); the first time, open it from System Settings → Privacy \u0026 Security → Open Anyway. Linux: hand-tracker_amd64.deb (sudo apt install ./hand-trackeramd64.deb). Raspberry Pi 4/5 and other 64-bit ARM Linux: hand-trackerarm64.deb. Android: HandTracker-.apk (HandTracker32-.apk for phones and tablets that run only 32-bit apps). iPhone and iPad: HandTracker--ios-unsigned.ipa, installed with Sideloadly or AltStore and your Apple ID (re-install every 7 days with a free Apple ID). Chrome (the hand mouse for web pages): HandTracker--chrome-extension.zip, unzipped and loaded in chrome://extensions with Developer mode on (Load unpacked). Apps of their own, for each of these the same way: Hand Mouse (the hand mouse alone): HandMouse-; Remote Recording (controlling camera rigs, or being one): RemoteRecording-; Recording Converter (opening and converting recordings and videos): RecordingConverter-; 3D Models (building 3D models of small objects from pictures, looking around them, saving them in other formats): 3DModels-; Cluster (your Raspberry Pis in one place: health, camera rigs, updates; each Pi joins with cluster/setup.sh): Cluster-* (Windows, Mac, Linux, Android, iPhone; PiCluster-.apk and .ipa are the same, for phones whose Cluster app is from before its rename; Cluster32-.apk for Android phones and tablets that run only 32-bit apps); on Linux hand-mouse.deb, remote-recording_.deb, recording-converter_.deb, 3d-models_.deb and hand-tracker-cluster_*.deb.",
+          "date": "2026-12-17T10:07:03Z",
+          "localizedDescription": "Built from 680ff5a on main. Windows: HandTracker--portable.exe (no install). Mac: HandTracker--mac-arm64.dmg (Apple silicon) or HandTracker--mac-x64.dmg (Intel); the first time, open it from System Settings → Privacy \u0026 Security → Open Anyway. Linux: hand-tracker_amd64.deb (sudo apt install ./hand-trackeramd64.deb). Raspberry Pi 4/5 and other 64-bit ARM Linux: hand-trackerarm64.deb. Android: HandTracker-.apk (HandTracker32-.apk for phones and tablets that run only 32-bit apps). iPhone and iPad: HandTracker--ios-unsigned.ipa, installed with Sideloadly or AltStore and your Apple ID (re-install every 7 days with a free Apple ID). Chrome (the hand mouse for web pages): HandTracker--chrome-extension.zip, unzipped and loaded in chrome://extensions with Developer mode on (Load unpacked). Apps of their own, for each of these the same way: Hand Mouse (the hand mouse alone): HandMouse-; Remote Recording (controlling camera rigs, or being one): RemoteRecording-; Recording Converter (opening and converting recordings and videos): RecordingConverter-; 3D Models (building 3D models of small objects from pictures, looking around them, saving them in other formats): 3DModels-; Cluster (your Raspberry Pis in one place: health, camera rigs, updates; each Pi joins with cluster/setup.sh): Cluster-* (Windows, Mac, Linux, Android, iPhone; PiCluster-.apk and .ipa are the same, for phones whose Cluster app is from before its rename; Cluster32-.apk for Android phones and tablets that run only 32-bit apps); on Linux hand-mouse.deb, remote-recording_.deb, recording-converter_.deb, 3d-models_.deb and hand-tracker-cluster_*.deb.",
           "downloadURL": "https://github.com/alexandermulholland92/hand-tracker/releases/download/latest-build/HandTracker-1.1.0-ios-unsigned.ipa",
-          "size": 50699497,
+          "size": 50700456,
           "minOSVersion": "15.0"
         }
       ],
@@ -13123,11 +13128,11 @@
       ],
       "versions": [
         {
-          "version": "1.9.4",
-          "date": "2026-12-16T19:26:38Z",
-          "localizedDescription": "English:\n\n• Open game projects directly in the IDE. Professional project files show save status, keep local edits when another version appears, and retain the assistant when you rename or move the file in the IDE. Copies start with an independent assistant.\n• Find objects and attachments across canvas pages. Save views, arrange a selection, present a sequence of scenes and export a region. Mind maps can check attachment references and arrange multiple topics.\n• Compare CAD revisions and review assembly references. Check material and time across print plates, arrange models and apply presets. Review CAM changes, reuse operations and export a report. Sending a print file never starts the printer.\n• Carry eligible 3D models with the PCB project. Inspect missing assets, review the parts list and preview component replacements.\n• Review Office edits before writing them, save PDF annotations and form entries to a copy, and follow page references in Notes. Check fonts for missing glyphs and revisit action items from a meeting.\n\n• On compatible iPads, choose a supported USB serial adapter in Serial Assistant. CarPlay adds a voice conversation with mute, interrupt and end controls.\n\nGitHub IPA 未签名，不能直接安装，也不是 App Store 上传包。 The GitHub IPA is unsigned, cannot be installed directly, and is not the App Store upload package.",
-          "downloadURL": "https://github.com/JiangNanGenius/floe-agent/releases/download/v1.9.4/Floe-Agent-1.9.4-build432-unsigned.ipa",
-          "size": 756284826,
+          "version": "1.9.5",
+          "date": "2026-12-17T02:13:42Z",
+          "localizedDescription": "English:\n\n• Serial Assistant shows USB on M-series iPads with the driver bundled. TCP, UDP and Bluetooth remain available on other devices.\n• The USB picker shows the adapter family and interface. Restoring settings refreshes the device list. Serial Assistant flags incompatible FTDI data bits and unsupported baud rates before connecting.\n\nGitHub IPA 未签名，不能直接安装，也不是 App Store 上传包。 The GitHub IPA is unsigned, cannot be installed directly, and is not the App Store upload package.",
+          "downloadURL": "https://github.com/JiangNanGenius/floe-agent/releases/download/v1.9.5/Floe-Agent-1.9.5-build433-unsigned.ipa",
+          "size": 756289537,
           "minOSVersion": "26.0"
         }
       ],
@@ -13723,11 +13728,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.20.520",
-          "date": "2026-12-17T01:20:50Z",
-          "localizedDescription": "ReadiLeaf 2.20.520 from run 49947928595, commit 2fc0604. Unsigned: install it with FlareStore (the source https://readileaf.pages.dev/flarestore.json), or with Sideloadly from a computer.",
-          "downloadURL": "https://github.com/PossiblyPengu/ReadiLeaf/releases/download/v2.20.520/ReadiLeaf.ipa",
-          "size": 32121728,
+          "version": "2.20.523",
+          "date": "2026-12-17T03:11:36Z",
+          "localizedDescription": "ReadiLeaf 2.20.523 from run 49964477016, commit 6fcdc9c. Unsigned: install it with FlareStore (the source https://readileaf.pages.dev/flarestore.json), or with Sideloadly from a computer.",
+          "downloadURL": "https://github.com/PossiblyPengu/ReadiLeaf/releases/download/v2.20.523/ReadiLeaf.ipa",
+          "size": 32121500,
           "minOSVersion": "17.0"
         }
       ],
