@@ -9,9 +9,9 @@
   "patreonURL": "https://ripestore.github.io/",
   "tintColor": "#6156e2",
   "featuredApps": [
-    "io.github.possiblypengu.readileaf",
+    "com.underdecodedhd.gen2recomped",
     "com.wyatthoutz.birding",
-    "moe.itoapp.ito"
+    "ikemen-engine.I-K-E-M-E-N-Go"
   ],
   "apps": [
     {
@@ -675,15 +675,15 @@
       "tintColor": "#ab5087",
       "category": "games",
       "screenshotURLs": [
-        "https://github.com/user-attachments/assets/e4ec56fc-7162-4526-9e0b-af75002cb9c4"
+        "https://github.com/user-attachments/assets/a5ab3306-58f5-4ed9-a90d-15e5f9d86920"
       ],
       "versions": [
         {
-          "version": "1.12.3.1",
-          "date": "2026-12-18T15:58:02Z",
-          "localizedDescription": "Misc:\n\n• Added a new setting to Audio \"On-Demand BGM Loading\".\n\n• This allows users to enable/disable on-demand loading of background music. This defaults to off, meaning the memory savings that came with the 1.12.3 update are removed.\n\nBalance:\n\n• Corrected Snover and Abomasnow's Passives.\n• Adjusted Ho-Oh, Fletchling, and Nihilego's Egg Moves further.\n• Updated Bellsprout's Learnset.\n\nFixes:\n\n• Catching a pokemon which attempts to revert its form on leaving the field (e.g. Aegislash) will no longer crash the game.\n\n• Item weights will now scale correctly in all modes.\n• Evolution items have been corrected to not have a weight of 0 for the first 10 waves of a Daily Run.\n• Dark Deal no longer gives back the same species as the pokemon that was traded.\n• Gluttony now correctly applies to Starf and Lansat Berries.\n• Berries that activate based on HP will now correctly activate when the user is at exactly 25% or 50% of their health.\n• Jumbo Pumpkaboo and Gourgeist will play their unique cries again.\n• Fixed some item sprites that compressed incorrectly.\n• Fixed Baxcalibur's Epic Shiny backsprite.\n\nDownloads:\n\nAlready have the app? It updates itself; you don't need anything from this page.\n\n• PokeRogueOffline-{x64,arm64}.app.tar.gz: macOS app bundle for the self-updater.\n• PokeRogueOffline-{Android,iOS,Desktop}-ota-{code,assets,locales}.zip and -ota-manifest.json: content updates.\n• PokeRogueOffline-{Android,iOS}-ota.zip: legacy bundle for old installs.\n\nVerify build provenance with gh attestation verify \u003cfile\u003e --repo PokeRogue-Offline/pokerogue-offline.",
-          "downloadURL": "https://github.com/PokeRogue-Offline/pokerogue-offline/releases/download/v1.12.3.1-431/PokeRogueOffline.ipa",
-          "size": 553149073,
+          "version": "1.12.3.2",
+          "date": "2026-12-19T00:39:02Z",
+          "localizedDescription": "PokeRogueOffline v1.12.3.2:\n\nIt's time! For our!\n\n❄️ Winter Holiday 2026 Event ❄️:\n\n• Event runs from December 19, 2026 at 00:00 UTC to January 5, 2027 at 00:00 UTC.\n• Adds shiny variants for 42 evolutionary lines! Geodude, Mime Jr., Sunkern, Delibird, Stantler, Numel, Baltoy, Shieldon, Combee, Snover, Purrloin, Deerling, Klink, Cubchoo, Cryogonal, Pancham, Diancie, Volcanion, Litten, Crabrawler, Stufful, Passimian, Komala, Guzzlord, Stakataka, Alolan Grimer, Scorbunny, Skwovet, Rolycoly, Arrokuda, Galarian Farfetch'd, Stonjourner, Galarian Stunfisk, Pawmi, Smoliv, Bramblin, Greavard, Paldean Wooper, Iron Bundle, Chien-Pao, Walking Wake, Raging Bolt.\n• 2x Shiny Rate on Wild Encounters!\n• 3x Shiny Catch Rate on Wild Encounters!\n• As usual, your rival will gift you a Shiny Charm, Ability Charm, and Catching Charm on Wave 8, and a second Shiny Charm on Wave 25!\n• Daily Runs start with an additional Shiny Charm and Ability Charm on Wave 1!\n• Event-themed Pokémon featured in Mystery Encounters!\n\n• Find them in the Uncommon Breed, Berries Abound, Fight or Flight, Pokémon Salesman, The GTS (Wonder Trade), and The Safari Zone encounters!\n• 50% chance to show up in these encounters.\n• Featured Pokémon get an extra shiny roll in these encounters only as well These Pokémon (and their evolutions unless stated otherwise) are featured: Geodude, Delibird, Stantler, Numel, Baltoy, Combee, Chingling, Mime Jr., Snover, Deerling (Winter), Klink, Litwick, Cubchoo, Cryogonal, Chespin, Crabrawler, Scorbunny, Rolycoly, Stonjourner, Pawmi, Smoliv, Bramblin, Gimmighoul (Roaming), Diancie, Volcanion, Iron Bundle.\n\nThis wonderful banner has been made by Splash Damage with parts from a variety of the Art Team, and there's multiple variations!\n\nDownloads:\n\nAlready have the app? It updates itself; you don't need anything from this page.\n\n• PokeRogueOffline-{x64,arm64}.app.tar.gz: macOS app bundle for the self-updater.\n• PokeRogueOffline-{Android,iOS,Desktop}-ota-{code,assets,locales}.zip and -ota-manifest.json: content updates.\n• PokeRogueOffline-{Android,iOS}-ota.zip: legacy bundle for old installs.\n\nVerify build provenance with gh attestation verify \u003cfile\u003e --repo PokeRogue-Offline/pokerogue-offline.",
+          "downloadURL": "https://github.com/PokeRogue-Offline/pokerogue-offline/releases/download/v1.12.3.2-432/PokeRogueOffline.ipa",
+          "size": 553302022,
           "minOSVersion": "15.0"
         }
       ],
@@ -1146,11 +1146,11 @@
       "category": "other",
       "versions": [
         {
-          "version": "2.49.0",
-          "date": "2026-12-18T22:39:02Z",
-          "localizedDescription": "Cold Patches.\n\n• Matching saved results and numbered pins can appear before county discovery finishes. A timestamp and partial-coverage label distinguish saved evidence from a finished refresh. Unknown activity does not make a place quiet. A verified empty update clears earlier pins. Conflicting place or activity evidence retires the affected pin. When a partial check cannot confirm any new ratings, Cold prefers an intact complete fallback.\n• In ABA Area and USA Lower 48, Debug now separates the first visible cached row, newly qualified row, verified base-county row and scan completion. A missing timing is not a zero. Rows below the screen can become visible later. Rankings and request limits are unchanged.\n\nBird Gen.\n\n• Use available cards and category filters while other sources finish. The report summary names checks still running and identifies earlier flock or Patagonia evidence kept through an incomplete refresh. Info distinguishes those results from a successful new check. Unavailable categories are not negative reports. No new alert feeds are enabled.\n\nWeather.\n\n• NOAA forecasts now identify an active Temp Home rather than always saying Home. Empty forecast periods report unavailability instead of a successful update. Canadian forecasts keep their local dates, Celsius values and attribution.\n\nValidation and installation.\n\nHeld-network replays, cross-border fixtures and Chrome viewport checks exercised these changes. Native timing, real travel conditions and service availability on your device remain unverified. Use TestFlight when offered to your account or follow the sideload instructions.\n\nThe .ipa below is UNSIGNED and was built by CI from bed4efb, the commit this Release points at. Sideload with AltStore.",
-          "downloadURL": "https://github.com/WyattHoutz/birding-app/releases/download/v2.49.0/BirdChaser-unsigned.ipa",
-          "size": 143722574,
+          "version": "2.50.0",
+          "date": "2026-12-19T03:53:50Z",
+          "localizedDescription": "What to try.\n\nOpen Busy Patches, Mega and Year Top 100 before returning to Bird Gen. Busy Patch can reuse a completed local check with four matched references and verified parties. Mega matches the selected ABA Code 3+ alert to reviewed nearby public reports. Cascade pairs distinct Year leaderboard participants with dated local observations. None of these joins starts another scan. They cover the available local sample, not every bird in the area.\n\nIn season, a supported contiguous-US saved base with a verified county and time zone can show a High BirdCast forecast for the local night. This is not a sighting. A failed refresh or expired forecast cannot keep the alert current. Canada is not covered by this forecast.\n\nLoading and counts.\n\nPatagonia skips checklist details at sites where the reports cannot form an episode. Request limits and evidence requirements are unchanged. Earlier useful cards can remain during an incomplete refresh. FOY and Sensitive still need complete area histories; unavailable does not mean zero.\n\nHome, Top 100 and Scorecard still require exact scoped participant totals. A throwing mobile bridge now falls back to WebKit. Diagnostics distinguish delivery, page challenges and parser outcomes without recording identities or counts. A blocked page can still leave a total unavailable.\n\nUnverified on device.\n\nCheck Year and All-time after a provider refusal, compare the three count surfaces, move the saved base and repeat a cold and warm Bird Gen check. Native timings, live source availability and notification delivery remain unverified. The unsigned IPA requires signing; TestFlight is separate.\n\nThe .ipa below is UNSIGNED and was built by CI from f9d001d, the commit this Release points at. Sideload with AltStore.",
+          "downloadURL": "https://github.com/WyattHoutz/birding-app/releases/download/v2.50.0/BirdChaser-unsigned.ipa",
+          "size": 143727172,
           "minOSVersion": "15.0"
         }
       ],
@@ -4292,8 +4292,8 @@
       "tintColor": "#8c6c30",
       "category": "games",
       "screenshotURLs": [
-        "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.0-build-12426/mac-library.png",
-        "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.0-build-12426/lost-planet-fill.png"
+        "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.0-build-12426/iphone-library.png",
+        "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.0-build-12426/minecraft-upright.png"
       ],
       "versions": [
         {
@@ -6125,10 +6125,10 @@
       "versions": [
         {
           "version": "1.1",
-          "date": "2026-12-18T21:23:26Z",
+          "date": "2026-12-19T02:03:42Z",
           "localizedDescription": "The nightly release is generated after each commit to develop and contains the newest engine and screenpack files. It is intended for testing and may contain regressions or changes not yet covered by the stable documentation.",
           "downloadURL": "https://github.com/ikemen-engine/Ikemen-GO/releases/download/nightly/Ikemen_GO-dev-ios.ipa",
-          "size": 56376501,
+          "size": 56376494,
           "minOSVersion": "17.0"
         }
       ],
@@ -6598,11 +6598,11 @@
       "category": "games",
       "versions": [
         {
-          "version": "0.8.72",
-          "date": "2026-12-17T09:29:04Z",
+          "version": "0.8.73",
+          "date": "2026-12-19T04:07:20Z",
           "localizedDescription": "Download the correct version for your computer below.",
-          "downloadURL": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.72/Gen2Recomped-0.8.72-ios.ipa",
-          "size": 43453907,
+          "downloadURL": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.73/Gen2Recomped-0.8.73-ios.ipa",
+          "size": 44347005,
           "minOSVersion": "14.0"
         }
       ],
@@ -8805,10 +8805,10 @@
       "versions": [
         {
           "version": "1.10.0",
-          "date": "2026-12-18T21:46:42Z",
-          "localizedDescription": "Automated unsigned dev build from main at commit 21994d4. This build is for testing and may be unstable.",
-          "downloadURL": "https://github.com/AtiinLabs/Ito/releases/download/dev-309/Ito-1.10.0-dev.309-unsigned.ipa",
-          "size": 18542920,
+          "date": "2026-12-19T00:11:12Z",
+          "localizedDescription": "Automated unsigned dev build from main at commit 84bfd9d. This build is for testing and may be unstable.",
+          "downloadURL": "https://github.com/AtiinLabs/Ito/releases/download/dev-310/Ito-1.10.0-dev.310-unsigned.ipa",
+          "size": 18789318,
           "minOSVersion": "15.4"
         }
       ],
@@ -13711,11 +13711,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.20.569",
-          "date": "2026-12-18T22:53:53Z",
-          "localizedDescription": "ReadiLeaf 2.20.569 from run 50404615047, commit b142786. Unsigned: install it with FlareStore (the source https://readileaf.pages.dev/flarestore.json), or with Sideloadly from a computer.",
-          "downloadURL": "https://github.com/PossiblyPengu/ReadiLeaf/releases/download/v2.20.569/ReadiLeaf.ipa",
-          "size": 31992961,
+          "version": "2.20.571",
+          "date": "2026-12-19T01:16:52Z",
+          "localizedDescription": "ReadiLeaf 2.20.571 from run 50423173372, commit dbba8e7. Unsigned: install it with FlareStore (the source https://readileaf.pages.dev/flarestore.json), or with Sideloadly from a computer.",
+          "downloadURL": "https://github.com/PossiblyPengu/ReadiLeaf/releases/download/v2.20.571/ReadiLeaf.ipa",
+          "size": 32002736,
           "minOSVersion": "17.0"
         }
       ],
