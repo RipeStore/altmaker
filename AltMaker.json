@@ -9,9 +9,9 @@
   "patreonURL": "https://ripestore.github.io/",
   "tintColor": "#6156e2",
   "featuredApps": [
-    "com.underdecodedhd.gen2recomped",
+    "com.wrngwrld.Chanyan",
     "com.wyatthoutz.birding",
-    "ikemen-engine.I-K-E-M-E-N-Go"
+    "com.defnf.icopc"
   ],
   "apps": [
     {
@@ -1146,11 +1146,11 @@
       "category": "other",
       "versions": [
         {
-          "version": "2.50.0",
-          "date": "2026-12-19T03:53:50Z",
-          "localizedDescription": "What to try.\n\nOpen Busy Patches, Mega and Year Top 100 before returning to Bird Gen. Busy Patch can reuse a completed local check with four matched references and verified parties. Mega matches the selected ABA Code 3+ alert to reviewed nearby public reports. Cascade pairs distinct Year leaderboard participants with dated local observations. None of these joins starts another scan. They cover the available local sample, not every bird in the area.\n\nIn season, a supported contiguous-US saved base with a verified county and time zone can show a High BirdCast forecast for the local night. This is not a sighting. A failed refresh or expired forecast cannot keep the alert current. Canada is not covered by this forecast.\n\nLoading and counts.\n\nPatagonia skips checklist details at sites where the reports cannot form an episode. Request limits and evidence requirements are unchanged. Earlier useful cards can remain during an incomplete refresh. FOY and Sensitive still need complete area histories; unavailable does not mean zero.\n\nHome, Top 100 and Scorecard still require exact scoped participant totals. A throwing mobile bridge now falls back to WebKit. Diagnostics distinguish delivery, page challenges and parser outcomes without recording identities or counts. A blocked page can still leave a total unavailable.\n\nUnverified on device.\n\nCheck Year and All-time after a provider refusal, compare the three count surfaces, move the saved base and repeat a cold and warm Bird Gen check. Native timings, live source availability and notification delivery remain unverified. The unsigned IPA requires signing; TestFlight is separate.\n\nThe .ipa below is UNSIGNED and was built by CI from f9d001d, the commit this Release points at. Sideload with AltStore.",
-          "downloadURL": "https://github.com/WyattHoutz/birding-app/releases/download/v2.50.0/BirdChaser-unsigned.ipa",
-          "size": 143727172,
+          "version": "2.52.0",
+          "date": "2026-12-19T08:47:33Z",
+          "localizedDescription": "Nearby Patches: choose a place, then explore it.\n\nFind now offers distinct matching locations instead of silently taking the first ambiguous result. Select the place you meant to see the same map and expandable cards as Here and Home. The map centers on the chosen location. Find does not save Home or Temp Home. Other sections retain their location confirmation step.\n\nQuiet hotspots and species-rich outings.\n\nNearby no longer hides public hotspots just because nobody reported birds there in the last 30 days. Existing area and privacy checks still apply. Start with Closest first, or choose Most species to rank the full eligible directory by all-time species total, nearest first on ties. Narrow the 32-km scan to 1, 5 or 10 miles without fetching another directory. Map pins print species totals;? means unknown. These are historical counts, not predictions or recent sightings. Unseen still depends on dated bird evidence.\n\nBird Gen and participant totals.\n\nUnchecked categories show their names. Info distinguishes missing nearby reports, no reviewed target and missing Mega setup. A label inside a statistics block no longer competes with its period heading; conflicting period headings and rounded totals still cannot establish an exact count. This does not add complete annual-first or monthly Sensitive inventories.\n\nUnverified on device.\n\nCompare Home, Here and Find on a quiet hotspot. Check map labels at larger text sizes and check participant totals in both periods. Provider availability, exact counts and faster completion are not guaranteed. The unsigned IPA requires signing; TestFlight is separate.\n\nCandidate correction.\n\nIndependent fixture-clock correction.\n\nThe corrected-source catalog and layout found synthetic solar samples crossing the saved-base midnight. Pin the two non-rollover DOM fixtures and start Chrome's advancing history clock at noon. A separate held-source midnight consumer still rejects genuine day changes and fails when its production guard is removed. No runtime, request-limit or provider change.\n\nThe .ipa below is UNSIGNED and was built by CI from e29cc42, the commit this Release points at. Sideload with AltStore.",
+          "downloadURL": "https://github.com/WyattHoutz/birding-app/releases/download/v2.52.0/BirdChaser-unsigned.ipa",
+          "size": 143730157,
           "minOSVersion": "15.0"
         }
       ],
@@ -2087,11 +2087,11 @@
       "category": "games",
       "versions": [
         {
-          "version": "0.12.5",
-          "date": "2026-12-15T12:28:59Z",
-          "localizedDescription": "New:\n\n• A new start-up screen: the game's title letters and one thin bar that fills once for the whole start. The letters come from your disc; the plain word ICO shows until a disc has been set up.\n• The \"heal\" track plays softly on the start-up screen. The speaker at the top right turns it off or on: tap or click it, press any controller button, or press M. The game remembers your choice, and Options \u003e Audio \u003e Music while the game prepares changes it too.\n• Button pictures for the Wii Classic Controller Pro, by MesaBlack, in Options \u003e Controls \u003e Button pictures. Pick it by hand; the game cannot tell it from the Wii Classic Controller.\n• A new look for the pause menu's statistics: no dark box, the menu's own lettering, names dim and values bright.\n• The frame rate counter (Options \u003e Display) has the menus' dark outline, so it stays readable over light parts of the picture.\n\n• Linux: the game runs on older systems: Debian 12, Ubuntu 22.04 or newer (before: Debian 13, Ubuntu 24.04). Not yet tried on those older systems.\n• Linux: when neither Vulkan nor OpenGL can start, Automatic goes on with OpenGL ES by itself, so a system that offers only OpenGL ES (some ARM handhelds, some virtual machines) gets a picture without editing a settings file. The log says why each one before it did not start.\n• Options \u003e Graphics \u003e Graphics API shows which one Automatic ended up with when it is not Vulkan, for example \"Automatic (OpenGL)\".\n\nFixed:\n\n• OpenGL and OpenGL ES: the first start after updating the game no longer prepares all of its graphics again. Measured on a Pixel 4 XL with OpenGL ES: 126 seconds before, 12 now, and 6 for later starts.\n• The game starts faster after its first start on a device: the graphics checks made at start are remembered until the game, the graphics driver or the settings they depend on change.\n• The start-up screen no longer freezes just before the game appears, and its bar keeps moving through the whole start.\n• OpenGL ES on a Pixel 4 XL: a fault in that phone's graphics driver is worked around, and the faster drawing it had switched off runs again. From New Game to the first room the game averages 41 pictures a second where it averaged 39 (Enhanced preset, Motion blur and Screen softening off). Other phones have not been tried.\n• A little faster in shadowed scenes on phones: measured on a Pixel 4 XL with Vulkan, the lamp-lit opening's picture takes 50.8 ms where it took 53.5.\n• The first start's words on a phone are shorter and in white menu lettering.\n• The touch screen buttons keep the game's button pictures during loads and from the moment the game starts, instead of the buttons' names. The names still show on the first start after installing or updating, until the title, and with a texture pack that replaces those pictures.\n• The Wii Classic Controller pictures show its L and R as pressed triggers (pictures by MesaBlack).\n• The Dreamcast pictures show its shoulder buttons as C, Z, L and R, and its D button on Select (pictures by MesaBlack).\n• The Ouya pictures show its shoulder buttons, triggers and stick presses as the Xbox controller's (pictures by MesaBlack).\n• Android save states made with v0.12.4 resume where they were saved, as those of earlier versions do; until version 1.0 a state from another version may still go back to its last checkpoint.\n• OpenGL: the game starts on graphics drivers that offer OpenGL 4.3 with fewer of its additions, as a Chromebook's Linux environment can, instead of refusing to start; and when a driver lacks something the game needs, the message names it.\n• Linux: the game now starts on desktops that tell programs to use Wayland; before, it stopped with \"Could not open the game window\". It can run as a Wayland program there, and when the window system that was asked for cannot be opened it tries the other one. With nothing asked for, it uses X11 as before, or Wayland when there is no X11. If your system asks for Wayland first and X11 second, the game now takes Wayland where it took X11 before; the troubleshooting guide says how to keep X11.",
-          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.5/ico-pc-v0.12.5-ios-unsigned.ipa",
-          "size": 11639890,
+          "version": "0.12.6",
+          "date": "2026-12-19T07:49:18Z",
+          "localizedDescription": "New:\n\n• The two Russian translations and the Brazilian Portuguese one work with every disc, not only the European one. Options \u003e Language shows on every disc: the disc's own language, then the three translations. One choice counts for all your discs.\n• With a translation, the subtitles and the game's own menus (the title, the memory card screens, the pause menu) are translated on every disc. A few words stay as the disc shows them, such as SLOT 1 and SLOT 2 and the names of some places in a save's preview.\n• Yorda's translated words show on a second playthrough. The North American disc, the August 2001 preview and the June 2001 demo never note that you finished the game, so there they show in a journey started with New Game+ turned On.\n• Button pictures for the Nintendo 64 controller, by MesaBlack, in Options \u003e Controls \u003e Button pictures, with its L button on Select. Pick it by hand.\n• Button pictures for the Xbox One and Series controllers, by MesaBlack: the Xbox pictures with the View button. Pick it by hand; Auto shows the Xbox pictures for every Xbox controller.\n• Select now has its own picture with the Xbox (Back), Nintendo, Wii Classic Controller, Wii Classic Controller Pro and Wii Remote + Nunchuk (Minus) button pictures, by MesaBlack, on the touch screen's Select button and in photo mode.\n\nFixed:\n\n• On the North American disc, the August 2001 preview and the June 2001 demo, a New Game+ journey stays New Game+ when you save it and continue later, and New Game+ starts Off again after one.\n• On the North American disc, the August 2001 preview and the June 2001 demo, Yorda was standing beside the couch after loading a save. She now wakes on the couch with Ico, as on the other discs. On the same discs, loading a save or continuing after a game over now also keeps Yorda's hand in Ico's and a burning stick, if you had them when the game was saved.\n• Android save states made with v0.12.5 resume where they were saved, as those of earlier versions do; until version 1.0 a state from another version may still go back to its last checkpoint.\n• In Options, the hint under a row of a long page (such as Language on the European disc) no longer covers the Back row.\n• In Options, long values (such as Auto (PlayStation) in Russian) fit between their arrows.\n• With a translation on the European disc, the tails and accents of some menu words (such as НЕМЕЦКИЙ, Старый мост and Caixa D'Água) are no longer cut off.\n• On Windows, some crashes closed the game with no message and nothing in the log about where they happened. They now show the error box and write the crash report to the log, so they can be found and fixed.\n• A memory error while some rooms load, which could damage the game's memory and lead to a crash later, is fixed. It was in the original game and had no known visible effect.",
+          "downloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.6/ico-pc-v0.12.6-ios-unsigned.ipa",
+          "size": 11654356,
           "minOSVersion": "15.0"
         }
       ],
@@ -3540,10 +3540,10 @@
       "versions": [
         {
           "version": "0.13.1",
-          "date": "2026-12-17T21:03:43Z",
-          "localizedDescription": "Threads you save for offline now get their new posts, images and videos by themselves when you open the app, on Wi-Fi to start with, and you can update them all at once whenever you like.\n\n🔄 Saved threads keep up to date:\n\n• By themselves. When you open the app, or come back to it after a while, threads saved for offline get their new posts with their images and videos. Posts 4chan has deleted since stay, and so does a thread 4chan deleted.\n• On Wi-Fi, or always. Choose when in Settings → Storage → Update saved threads: on Wi-Fi, on Wi-Fi and mobile data, or off.\n• All at once. Tap the update button on the Saved for offline page to update every thread there now, and see how many new posts came in.\n\nThanks to @billybobherpaderp-glitch for the idea (#103).\n\n📲 How to install or update:\n\niPhone.\n\n• TestFlight. Join the NekoSurf beta and TestFlight keeps the app up to date. A new build shows up there once Apple has looked at it, often a day or two after it's on GitHub.\n• AltStore, SideStore, Feather or LiveContainer. Add the NekoSurf source and it offers each update.\n\nAndroid.\n\nNekoSurf tells you when there's a newer version.",
-          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.1%2B341/Runner.ipa",
-          "size": 177580269,
+          "date": "2026-12-19T10:01:36Z",
+          "localizedDescription": "Polls on the Boards tab can now ask something you answer in writing, like which features you're missing, so you can say what you'd like instead of picking from a list.\n\n💬 Answer in your own words:\n\n• Write back. Now and then a question from the developer shows at the top of the Boards tab: write your answer and tap Send. You can change it until the question ends.\n• Only the developer reads it. It's sent with nothing but a random number for your phone. Turn questions and polls off in Settings → Privacy → Show polls.\n\n📲 How to install or update:\n\niPhone.\n\n• TestFlight. Join the NekoSurf beta and TestFlight keeps the app up to date. A new build shows up there once Apple has looked at it, often a day or two after it's on GitHub.\n• AltStore, SideStore, Feather or LiveContainer. Add the NekoSurf source and it offers each update.\n\nAndroid.\n\nNekoSurf tells you when there's a newer version.",
+          "downloadURL": "https://github.com/NekoSurf/NekoSurf/releases/download/v0.13.1%2B342/Runner.ipa",
+          "size": 177583723,
           "minOSVersion": "17.0"
         }
       ],
@@ -4228,11 +4228,11 @@
       "category": "other",
       "versions": [
         {
-          "version": "0.52.0",
-          "date": "2026-12-18T12:14:20Z",
-          "localizedDescription": "Offdesk v0.52.0: every component at 0.52.0, built from the same commit.",
-          "downloadURL": "https://github.com/zalify/Offdesk/releases/download/v0.52.0/offdesk-0.52.0.ipa",
-          "size": 10474204,
+          "version": "0.53.0",
+          "date": "2026-12-19T07:42:50Z",
+          "localizedDescription": "Offdesk v0.53.0: every component at 0.53.0, built from the same commit.",
+          "downloadURL": "https://github.com/zalify/Offdesk/releases/download/v0.53.0/offdesk-0.53.0.ipa",
+          "size": 10547618,
           "minOSVersion": "15.0"
         }
       ],
@@ -9207,11 +9207,11 @@
       "category": "lifestyle",
       "versions": [
         {
-          "version": "1.3.0",
-          "date": "2026-12-17T16:41:37Z",
-          "localizedDescription": "Highlights:\n\n• Local CSV export of your synced records from Settings.\n• Shareable redacted diagnostics bundle for bug reports.\n• Session-expired and sync-failure notifications, throttled.\n• iOS Live Activity for older-history sync on the lock screen and Dynamic Island. Re-signing must cover the HistoryWidget extension with the same certificate as the app.\n• 65 languages.\n• CN account login verification channels, and picture-code captcha now also works when Xiaomi demands it while sending a verification code.\n• Logout write fence, heart rate and deletion correctness fixes, hardened logging.\n\nChanges since v1.2.0:\n\n• fix(login): reuse captcha step when OTP send needs a picture code (9f81fa8).\n• fix(auth): surface OTP-send captcha as a solvable challenge (a09ead3).\n\n• fix(diagnostics): append iOS log ring via POSIX write (9be59a2).\n• fix(diagnostics): use lazy cinterop definitionFile property (f018b24).\n• fix(diagnostics): iOS AppLog compile fixes from CI (04e068c).\n• feat(diagnostics): harden app logging behind AppLog facade (594de59).\n• fix(export): avoid JVM-only sorted map in shared code (ef4126a).\n• feat(settings): add shareable redacted diagnostics bundle (6aa40a8).\n• fix(sync): propagate source deletions only on provably complete fetches (e3ada15).\n• fix(health): stop workout heart rate double-weighting background samples (519d2ff).\n• feat(settings): add local CSV export (1cfe5f2).\n• fix(ios): require iOS 16.2 for ActivityContent Live Activity API (e665f39).\n• feat: add session and sync notifications with iOS Live Activity (e683ffd).\n• ci: verify Live Activity extension is embedded in the IPA (9dcc501).\n• feat(i18n): add 16 market languages, 65 locales total (efaa9e5).\n• feat(i18n): add 26 locales for iOS language parity (9faef57).\n• fix(sync): fence writes on session generation (9a01fa8).\n• Minor fixes in the Hungarian translation for v1.2.0 (18444b4).\n• refactor(ui): extract OTP channel switch button (d412824).\n• i18n: translate OTP channel strings in all locales (08715a9).\n• fix(auth): use Xiaomi identity channels for OTP verification (9f17fc0).",
-          "downloadURL": "https://github.com/ilyasaftr/better-mi-fitness-sync/releases/download/v1.3.0/BetterMiFitnessSync-1.3.0.ipa",
-          "size": 5133292,
+          "version": "1.3.1",
+          "date": "2026-12-19T05:48:07Z",
+          "localizedDescription": "Changes since v1.3.0:\n\n• test(login): model passport client redirect handling in captcha test (705d485).\n• fix(login): show captcha picture even when ick is missing (a4ae250).\n\n• Minor fixes in the Hungarian translation for v1.3.0 (d71d225).",
+          "downloadURL": "https://github.com/ilyasaftr/better-mi-fitness-sync/releases/download/v1.3.1/BetterMiFitnessSync-1.3.1.ipa",
+          "size": 5139318,
           "minOSVersion": "16.0"
         }
       ],
@@ -9915,38 +9915,6 @@
         "privacy": {
           "NSCameraUsageDescription": "Solstice uses the camera to scan the Device Sync QR code shown by Horizon.",
           "NSLocalNetworkUsageDescription": "Solstice connects to Horizon on your local network to sync chat logs between your devices."
-        }
-      }
-    },
-    {
-      "name": "PicGuard",
-      "bundleIdentifier": "com.kjxbyz.picguard",
-      "developerName": "picguard",
-      "subtitle": "Your pictures, your signature",
-      "localizedDescription": "PicGuard:\n\nThis project is used to learn how to package Flutter applications and distribute them through app stores, package managers or binary packages.",
-      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.kjxbyz.picguard.png",
-      "tintColor": "#1f8ccd",
-      "category": "photo-video",
-      "versions": [
-        {
-          "version": "6.0.0.502",
-          "date": "2026-11-29T06:07:00Z",
-          "localizedDescription": "Release created by PicGuard workflow run #278Please refer to CHANGELOG.md for details.",
-          "downloadURL": "https://github.com/picguard/picguard/releases/download/v6.0.0.502/PicGuard-6.0.0.502.ipa",
-          "size": 33489795,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "application-identifier",
-          "beta-reports-active",
-          "com.apple.developer.team-identifier",
-          "get-task-allow",
-          "keychain-access-groups"
-        ],
-        "privacy": {
-          "NSPhotoLibraryUsageDescription": "In order to add watermarks to your images, PicGuard needs access to your photos."
         }
       }
     },
@@ -10792,10 +10760,10 @@
       "bundleIdentifier": "org.eu.eslzzyl.Pixiv-SwiftUI",
       "developerName": "Eslzzyl",
       "subtitle": "iPadOS macOS",
-      "localizedDescription": "I have been dealing with many real-life matters recently, and I am not truly knowledgeable about iOS development. I have encountered several difficult technical issues that have been hard to resolve over the past period, so the maintenance pace of this repository may slow down. Issues may remain unattended for an extended period, but I will process PRs as soon as possible.\n\nThis notice will be removed when the maintenance pace returns to normal. If you are a Contributor and would like to help maintain the project, please email eslzzyl@163.com.\n\nDeclaration This is an experimental Vibe Coding project: All code of the project is generated by large language models. The developer will try their best to test, but cannot guarantee the reliability of the project.",
+      "localizedDescription": "Declaration This is an experimental Vibe Coding project: All code of the project is generated by large language models. The developer will try their best to test, but cannot guarantee the reliability of the project.\n\nIllustrations \u0026 Manga:\n\n• Recommendation Stream: Recommended and popular content.\n• Rankings: Daily, weekly, monthly, and gender-classified rankings.\n• Ugoira Support: Ugoira GIF, allowing auto-play and manual-play settings.\n• Collection Management: Public/Private collections.\n• Comment System: View and reply to comments.\n• User Homepage: Illustrations, manga, novels, following list, user info.\n\nNovels:\n\n• Recommendation \u0026 Rankings.\n• Reader: Smooth reading experience with progress tracking.\n• Immersive Translation: Configurable translation services with bilingual display.\n• Series Management: Novel series browsing and reading.\n\nSearch:\n\n• Comprehensive Search: One-stop search for illustrations, novels, and users.\n• Trending Tags: Popular tags display.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/org.eu.eslzzyl.Pixiv-SwiftUI.png",
       "tintColor": "#08b8fb",
-      "category": "other",
+      "category": "entertainment",
       "versions": [
         {
           "version": "0.16.3",
@@ -10898,10 +10866,10 @@
       "versions": [
         {
           "version": "1.15.1",
-          "date": "2026-12-17T13:52:50Z",
-          "localizedDescription": "All platforms:\n\n• New - Book, series, author and episode details open as cards.\n• New - Simpler ebook reader controls.\n\n• New - Share your stats for a week, month or year.\n• Improved - New look for Stats.\n• Improved - Read along counts as listening time on BookOrbit, with a setting to change it.\n• Fix - Listening time counted over and over (#552).\n\nAndroid:\n\n• New - Read along and Live transcript show the words right on the player card.\n• New - New landscape layout.\n• New - Android Auto shows your last book ready to play, and Continue is sorted by last listened (#545).\n\nWindows:\n\n• New - Library list view and bigger Continue cards.\n• Fix - Jumping to another file in a book started it from the top.\n\nWeb:\n\n• New - Library list view and bigger Continue cards.\n• Fix - Covers disappearing after scrolling.\n\nWear OS:\n\n• Fix - Lists cut off on round screens.\n• Fix - Sleep countdown starting right after pressing play.\n\niOS:\n\n• New - Same card words and landscape layout as Android.\n• Improved - CarPlay Continue is sorted by last listened.",
-          "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-318/absorb-1.15.1-318-pre.ipa",
-          "size": 50603440,
+          "date": "2026-12-19T07:30:39Z",
+          "localizedDescription": "All platforms:\n\n• New - Pick one look for the app: Classic, Expressive, Flat or E-ink.\n• New - Book details match the player card.\n• Fix - Stats blank on BookOrbit 3.13.\n• Fix - Streak stopping at 365 days (#489).\n\nAndroid:\n\n• New - Haptics.\n\nWindows:\n\n• New - Full screen.\n\nWeb:\n\n• Nothing web specific in this build.\n\nWear OS:\n\n• Nothing new in this build, only the version number to match the main app.\n\niOS:\n\n• New - Haptics.\n• Improved - Same player card as Android.",
+          "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-319/absorb-1.15.1-319-pre.ipa",
+          "size": 50784460,
           "minOSVersion": "15.0"
         }
       ],
@@ -13245,11 +13213,11 @@
       "category": "games",
       "versions": [
         {
-          "version": "1.0.0",
-          "date": "2026-12-01T20:55:19Z",
-          "localizedDescription": "Immutable snapshot of alpha build 978 (b016ebc).\n\nThis tag exists so the sideload feed can link bytes that never change. Its Non-Jailbroken.ipa carries CFBundleVersion 978, matching the tag name. For the newest build, use the rolling.\n\nPruned automatically; only the most recent few are kept.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-978/Non-Jailbroken.ipa",
-          "size": 145232622,
+          "version": "1.0",
+          "date": "2026-12-01T20:55:11Z",
+          "localizedDescription": "Alpha Build 0ff5596:\n\nAutomated alpha build from develop.\n\nArtifacts:\n\n• Non-Jailbroken.ipa — SideStore / AltStore / Sideloadly.\n• TrollStore.tipa — TrollStore.\n• Jailbroken-Rootful.deb / Jailbroken-Rootless.deb — jailbroken devices.\n\nThis release is automatically updated on every successful default-branch / develop CI run.",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1419.ipa",
+          "size": 146168268,
           "minOSVersion": "17.0"
         }
       ],
@@ -13752,6 +13720,38 @@
         "privacy": {
           "NSCameraUsageDescription": "Used only to scan the QR code shown by the TwitchUnblock TV app, to connect your TV. Nothing is recorded.",
           "NSMicrophoneUsageDescription": "This app doesn't use the microphone."
+        }
+      }
+    },
+    {
+      "name": "PicGuard Pro",
+      "bundleIdentifier": "com.kjxbyz.picguard.pro",
+      "developerName": "picguard",
+      "subtitle": "Your pictures, your signature",
+      "localizedDescription": "PicGuard:\n\nThis project is used to learn how to package Flutter applications and distribute them through app stores, package managers or binary packages.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.kjxbyz.picguard.pro.png",
+      "tintColor": "#2d83c0",
+      "category": "photo-video",
+      "versions": [
+        {
+          "version": "6.0.1.503",
+          "date": "2026-12-19T05:55:16Z",
+          "localizedDescription": "Release created by PicGuard workflow run #282Please refer to CHANGELOG.md for details.",
+          "downloadURL": "https://github.com/picguard/picguard/releases/download/v6.0.1.503/PicGuard-Pro-6.0.1.503.ipa",
+          "size": 33655254,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "beta-reports-active",
+          "com.apple.developer.team-identifier",
+          "get-task-allow",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSPhotoLibraryUsageDescription": "In order to add watermarks to your images, PicGuard Pro needs access to your photos."
         }
       }
     }
