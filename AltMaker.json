@@ -9,9 +9,9 @@
   "patreonURL": "https://ripestore.github.io/",
   "tintColor": "#6156e2",
   "featuredApps": [
-    "dev.offdesk.ios",
-    "org.floeagent.ios",
-    "io.linuxserver.sealskinisolation"
+    "com.brewlog.app",
+    "com.mxfia19.TwitchUnblock.test",
+    "com.wyatthoutz.birding"
   ],
   "apps": [
     {
@@ -1146,11 +1146,11 @@
       "category": "other",
       "versions": [
         {
-          "version": "2.54.1",
-          "date": "2026-12-20T08:12:36Z",
-          "localizedDescription": "Changes:\n\nF1838 - Keep automatic participant recovery hidden. A launch-time participant API refusal could send the managed reader to Cornell login. Although its delayed reveal was disabled, login navigation still revealed the window without an owner action. The common capture boundary now honors hidden-only presentation intent. Automatic participant recovery cannot present that window; an explicit manual recovery can still show it for authentication. Existing deadlines, provider refusal and owned-window cleanup remain unchanged.\n\nF1839 - Restore Spuh and Recent discovery in default regions. Generic and custom region profiles deliberately have no legacy county array. Spuh previously selected an empty legacy feed plan, and Recent returned before acquisition. Both now select the existing bounded local public-place county source, sharing completed evidence. Legacy presets retain their existing feeds. Private places, foreign neighbors, withheld coordinates, invalid identities and unavailable sources are not promoted into results. Comment/media qualification and the eight-detail budget are unchanged. County acquisition retains two workers; checklist details retain their existing three workers. Taxonomy possibilities remain possibilities, not observations.\n\nVerification:\n\nTwenty-one affected actual DOM controls and eight syntax/version controls pass. Five independent mutations remove the presentation boundary, manual intent, Spuh routing or either Recent boundary; every mutation fails its consumer assertion. Complete isolated catalog coverage and all six real Chrome layout profiles are mandatory independent gates for this exact source before publication. No shared algorithm, provider budget, privacy threshold or color palette is changed.\n\nThe unsigned IPA is built from the exact Release commit and can be sideloaded with AltStore. Signed TestFlight delivery is independently verified; upload or Apple processing alone does not prove tester access.\n\nNot verified on device: the owner's exact Washington comment/media result and physical launch behavior after installing this build. The specific Washington Spuh check remains open in F1839. Provider challenges and missing participant-heading evidence remain explicit source limitations, not invented totals or measured empty answers.\n\nThe .ipa below is UNSIGNED and was built by CI from 52cc940, the commit this Release points at. Sideload with AltStore.",
-          "downloadURL": "https://github.com/WyattHoutz/birding-app/releases/download/v2.54.1/BirdChaser-unsigned.ipa",
-          "size": 143737357,
+          "version": "2.55.0",
+          "date": "2026-12-20T10:10:35Z",
+          "localizedDescription": "Spuh report:\n\nStart at bird sp., then browse orders, families and individual uncertain IDs from the selected region's all-years Last Observed list. Dates can be older than a week. A listed ID is not a verified comment or a confirmed species. Check public source checklists in batches of up to eight. A match needs the original observation's comment or media, not a checklist note.\n\nChoose Here, Home or Find, then Chase or All. Changing the report location does not move saved Home. All removes the distance filter from acquired results, not privacy and region checks. If the regional list cannot be read, the report identifies the bounded recent fallback.\n\nNearby Patches:\n\nEvery range ranks by all-time species count, with distance breaking ties. Closest selects the nearest ten scanned places before ranking, without a mile or Chase filter. The other options follow 1, 2, 3, 5, 8, 13 and successive Fibonacci miles below Chase, then Chase and All. The default remains five miles. The scan is still 32 km; longer ranges are partial.\n\nVerification and limits:\n\nActual report, native reader and Nearby controls are covered by focused DOM, mutation and Chrome layout checks. The public Washington page served a challenge during investigation. Native Washington Last Observed rows and a matching comment or media card remain unverified on device. The unsigned IPA can be sideloaded; Apple processing alone does not confirm tester access.\n\nThe .ipa below is UNSIGNED and was built by CI from 4426f63, the commit this Release points at. Sideload with AltStore.",
+          "downloadURL": "https://github.com/WyattHoutz/birding-app/releases/download/v2.55.0/BirdChaser-unsigned.ipa",
+          "size": 143741224,
           "minOSVersion": "15.0"
         }
       ],
@@ -8022,11 +8022,11 @@
       ],
       "versions": [
         {
-          "version": "2.26.1",
-          "date": "2026-12-18T15:31:53Z",
-          "localizedDescription": "• iOS \u0026 Android.\n• Live brew: in the last seconds before the next pour the card already shows that pour (“Up next · in 3 s”), so the instruction and the grams to go belong to the same step.\n• Finish/Stop button: hold it for 1.5 seconds instead of tapping twice; a red fill shows the progress, letting go cancels.\n\nWeb.",
-          "downloadURL": "https://github.com/proelio57/BrewLog/releases/download/v2.26.1/BrewLog.ipa",
-          "size": 13196216,
+          "version": "2.27.0",
+          "date": "2026-12-20T10:36:19Z",
+          "localizedDescription": "• iOS \u0026 Android.\n• Recipes: the brewer filter is a bar over the full width with icon and name, so all brewers are visible at once; a dot marks your brewer.\n• Water/yield after the brew: a longer bump above the brew (pressing on the brewer, the Switch valve) no longer counts as the final weight; only a weight the scale held for a few seconds does.\n• Hario Switch brews: a \"Recirculated\" switch on the review and journal screen marks a brew where the coffee was poured back into the Switch and drawn through the bed again (kept in backups).\n\nWeb.",
+          "downloadURL": "https://github.com/proelio57/BrewLog/releases/download/v2.27.0/BrewLog.ipa",
+          "size": 13221537,
           "minOSVersion": "17.0"
         }
       ],
@@ -10769,7 +10769,7 @@
           "date": "2026-12-20T05:46:45Z",
           "localizedDescription": "pixiv-tags-data commit: 541521c99539d08d1aec7a5e01dbf15068eadca0.",
           "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.0/Pixiv-SwiftUI.ipa",
-          "size": 10578087,
+          "size": 10578078,
           "minOSVersion": "17.0"
         }
       ],
@@ -13214,9 +13214,9 @@
         {
           "version": "1.0",
           "date": "2026-12-01T20:55:11Z",
-          "localizedDescription": "Alpha Build 1680101:\n\nAutomated alpha build from develop.\n\nArtifacts:\n\n• Non-Jailbroken.ipa — SideStore / AltStore / Sideloadly.\n• TrollStore.tipa — TrollStore.\n• Jailbroken-Rootful.deb / Jailbroken-Rootless.deb — jailbroken devices.\n\nThis release is automatically updated on every successful default-branch / develop CI run.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1483.ipa",
-          "size": 146244511,
+          "localizedDescription": "Alpha Build 1a6fee4:\n\nAutomated alpha build from develop.\n\nArtifacts:\n\n• Non-Jailbroken.ipa — SideStore / AltStore / Sideloadly.\n• TrollStore.tipa — TrollStore.\n• Jailbroken-Rootful.deb / Jailbroken-Rootless.deb — jailbroken devices.\n\nThis release is automatically updated on every successful default-branch / develop CI run.",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1491.ipa",
+          "size": 146255452,
           "minOSVersion": "17.0"
         }
       ],
@@ -13696,33 +13696,6 @@
       }
     },
     {
-      "name": "TwitchUnblock",
-      "bundleIdentifier": "com.mxfia19.TwitchUnblock",
-      "developerName": "MXFia19",
-      "subtitle": "Watch Twitch without a subscription, at full quality, with the real chat",
-      "localizedDescription": "TwitchUnblock:\n\nWatch Twitch without a subscription, at full quality, with the real chat. An open-source app for iPhone, iPad and Apple TV.\n\nNothing to set up: install it, sign in with Twitch if you want, and watch. Vibe-coded project: built with AI coding assistants, prompted, reviewed and tested by a human. Expect rough edges: bug reports on Discord help a lot.\n\n📺 Watching:\n\n• No subscription needed: every live and every VOD, at full quality.\n• Fewer ads: the ad segments it recognizes are cut before playback, and during an ad break the live keeps going on your other source, or in 360p through Twitch’s preview stream. Subscribed or on Turbo? No ads at all, through your account.",
-      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.mxfia19.TwitchUnblock.png",
-      "tintColor": "#9b5ab8",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "1.7.5",
-          "date": "2026-12-17T21:05:38Z",
-          "localizedDescription": "Automatic build of the master branch on 2026-12-17.\n\n• Swipe up on the video to go full screen, like on YouTube. Swiping down still shrinks the player.\n• Ads: when Twitch chains several ad breaks, the app keeps switching to an ad-free stream instead of giving up for the rest of the live.\n• Settings: after an update, new and changed settings carry a “New” or “Changed” badge, and their page a dot in the menu, until you've seen them.\n• App icons: pick “Twitch”, the Twitch app's own icon, in Settings → General → Appearance.\n• The files on GitHub now have the version number in their name.\n\n• Unlisted and deleted VODs resume where you stopped, with a progress bar on their card.\n• New relays can now be added to the live sources without an app update.\n• A live source order you never changed follows the recommended order; an order you changed keeps your first choice.\n• The Bulgaria source is now called Moldova, since its relay runs in Chisinau; your source order is kept.\n• The Bulgaria source's relay moved to a new server (now in Moldova, where Twitch places it correctly) and is reached at bg.twitchunblock.tech; lives no longer wait 8 s for the old one.\n• When the Bulgaria relay doesn't answer, the app now leaves it aside for 30 minutes instead of waiting for it at every live.\n• During an ad break, the player now first tries your other source (official Twitch or Bulgaria) in your quality, and only falls back to the 360p preview stream if that one has an ad too.\n• The ad-break setting is now called \"During ad breaks: another source or 360p\".\n• Your own channel no longer shows a Follow button (Twitch doesn't let an account follow itself).\n• Opening a clip now says \"Loading clip.\" instead of \"Loading VOD.\".\n• The Playlists tab of a channel page now shows its playlists (Twitch refused the request, so it was always empty).\n• Other improvements and fixes.",
-          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/nightly-489/TwitchUnblock.ipa",
-          "size": 5447989,
-          "minOSVersion": "16.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSCameraUsageDescription": "Used only to scan the QR code shown by the TwitchUnblock TV app, to connect your TV. Nothing is recorded.",
-          "NSMicrophoneUsageDescription": "This app doesn't use the microphone."
-        }
-      }
-    },
-    {
       "name": "PicGuard Pro",
       "bundleIdentifier": "com.kjxbyz.picguard.pro",
       "developerName": "picguard",
@@ -13751,6 +13724,33 @@
         ],
         "privacy": {
           "NSPhotoLibraryUsageDescription": "In order to add watermarks to your images, PicGuard Pro needs access to your photos."
+        }
+      }
+    },
+    {
+      "name": "TU Test",
+      "bundleIdentifier": "com.mxfia19.TwitchUnblock.test",
+      "developerName": "MXFia19",
+      "subtitle": "Watch Twitch without a subscription, at full quality, with the real chat",
+      "localizedDescription": "TwitchUnblock:\n\nWatch Twitch without a subscription, at full quality, with the real chat. An open-source app for iPhone, iPad and Apple TV.\n\nNothing to set up: install it, sign in with Twitch if you want, and watch. Vibe-coded project: built with AI coding assistants, prompted, reviewed and tested by a human. Expect rough edges: bug reports on Discord help a lot.\n\n📺 Watching:\n\n• No subscription needed: every live and every VOD, at full quality.\n• Fewer ads: the ad segments it recognizes are cut before playback, and during an ad break the live keeps going on your other source, or in 360p through Twitch’s preview stream. Subscribed or on Turbo? No ads at all, through your account.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.mxfia19.TwitchUnblock.test.png",
+      "tintColor": "#9b5ab8",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.7.127",
+          "date": "2026-12-20T10:27:09Z",
+          "localizedDescription": "Automatic build of the test-17d298 branch on 2026-12-20.\n\n• Fixed the app sometimes closing about a minute after locking the screen while a stream played (less work in the background, and ad breaks no longer hand the sound over to other apps). The app now notes in its log when iOS closed it in the background.",
+          "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-497/TwitchUnblock-Test-1.7.127.ipa",
+          "size": 5524666,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Used only to scan the QR code shown by the TwitchUnblock TV app, to connect your TV. Nothing is recorded.",
+          "NSMicrophoneUsageDescription": "This app doesn't use the microphone."
         }
       }
     }
