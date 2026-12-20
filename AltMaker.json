@@ -9,9 +9,9 @@
   "patreonURL": "https://ripestore.github.io/",
   "tintColor": "#6156e2",
   "featuredApps": [
-    "io.narl.protonstream",
-    "com.elsterlee.NeoBili",
-    "com.underdecodedhd.gen2recomped"
+    "com.getdieter.ios",
+    "com.selxo.mangatan",
+    "com.wyatthoutz.birding"
   ],
   "apps": [
     {
@@ -1146,11 +1146,11 @@
       "category": "other",
       "versions": [
         {
-          "version": "2.55.1",
-          "date": "2026-12-20T11:57:33Z",
-          "localizedDescription": "What changed:\n\nThe v2.55.0 app shipped, but its screenshot gallery stopped at the Spuh report. The offline scene supplied recent checklists while the report now looks for a regional Last Observed list first. That request had no offline answer. This patch gives the gallery a synthetic Washington list, a public hotspot and two matching checklist details. The scene must show both indexed sources, a commented loon sp. and a photo-backed Western/Clark's Grebe, not just a populated fallback.\n\nWhat stays the same:\n\nApart from the version number, the installed web app is unchanged. Start at bird sp. to browse uncertain IDs. Here, Home and Find set the report origin; Chase and All change the distance filter. Only matching public observations with comments or media qualify. In Nearby Patches, Closest selects the nearest ten scanned places before ranking them by species count. All still refers to the acquired 32-km scan.\n\nVerification and limits:\n\nGallery examples are synthetic, not sightings or evidence that the live Washington list is readable on a particular device. Real regional results and a matching comment or media card still need device confirmation. Gallery publication is separate from the unsigned IPA. Apple processing does not by itself establish TestFlight access.\n\nThe .ipa below is UNSIGNED and was built by CI from 3aab447, the commit this Release points at. Sideload with AltStore.",
-          "downloadURL": "https://github.com/WyattHoutz/birding-app/releases/download/v2.55.1/BirdChaser-unsigned.ipa",
-          "size": 143741224,
+          "version": "2.56.0",
+          "date": "2026-12-20T19:58:41Z",
+          "localizedDescription": "Nearby Patches:\n\n• F1844: Choose All to search the selected state, province or county directory, not just the local scan. If the directory fails, the app says so rather than presenting an empty region.\n• F1845: Card numbers and map pins now agree after filtering. Matching patterns and labels distinguish species counts, including unknown totals.\n• F1846: Fibonacci distances extend beyond Chase. Max stays in numerical order even with a long Chase setting.\n• F1847: Unseen looks for ten qualifying patches, checking only the deficit and at most 20 extra places automatically. Use Load more to keep looking.\n• F1848: Top in ABA and Top in Lower 48 rank up to 100 public hotspots with known species totals. An incomplete country search does not claim a regional ranking.\n• F1849: A warning identifies the local search limit of 500 km (about 310 miles). It does not apply to the regional leaders.\n\nSpuh report and Recent checklists:\n\n• F1850: Start at bird sp. and open checklist-backed branches. Selecting a parent such as passerine sp. includes narrower IDs even when no checklist names that parent directly.\n• F1851: Filter Recent by distance and observation date before checking Unseen. Confirmed matches appear as results return. Check more works in pages of eight details, checking untouched rows before retrying failures.\n\nVerification and installation:\n\nThe full local catalog, six Chrome layout profiles, app/report parity, wiring and 30 mutation checks passed. National-directory memory use and responsiveness still need iPhone testing. The earlier Recent trace did not establish an iPhone hang.\n\nBirdChaser-unsigned.ipa is for sideloading. Install with AltStore and AltServer, which sign the app at installation. TestFlight delivery is separate.\n\nThe .ipa below is UNSIGNED and was built by CI from c7f41ac, the commit this Release points at. Sideload with AltStore.",
+          "downloadURL": "https://github.com/WyattHoutz/birding-app/releases/download/v2.56.0/BirdChaser-unsigned.ipa",
+          "size": 143745108,
           "minOSVersion": "15.0"
         }
       ],
@@ -4227,11 +4227,11 @@
       "category": "other",
       "versions": [
         {
-          "version": "0.57.0",
-          "date": "2026-12-20T13:54:27Z",
-          "localizedDescription": "Offdesk apps 0.57.0 (shell-v0.57.0): the desktop app, Android and iOS, built from one commit. The Hub, node and CLI are released separately as vX.Y.Z; the desktop app ships a Hub and node from this commit and updates them from those releases.\n\nDownload: https://offdesk.dev/mac · https://offdesk.dev/windows · https://offdesk.dev/linux · https://offdesk.dev/apk",
-          "downloadURL": "https://github.com/zalify/Offdesk/releases/download/shell-v0.57.0/offdesk-0.57.0.ipa",
-          "size": 10426591,
+          "version": "0.57.1",
+          "date": "2026-12-20T19:30:36Z",
+          "localizedDescription": "Offdesk apps 0.57.1 (shell-v0.57.1): the desktop app, Android and iOS, built from one commit. The Hub, node and CLI are released separately as vX.Y.Z; the desktop app ships a Hub and node from this commit and updates them from those releases.\n\nDownload: https://offdesk.dev/mac · https://offdesk.dev/windows · https://offdesk.dev/linux · https://offdesk.dev/apk",
+          "downloadURL": "https://github.com/zalify/Offdesk/releases/download/shell-v0.57.1/offdesk-0.57.1.ipa",
+          "size": 10439539,
           "minOSVersion": "15.0"
         }
       ],
@@ -4680,7 +4680,7 @@
       "bundleIdentifier": "io.github.nikitasud.latentjam.kmp",
       "developerName": "Nikita-sud",
       "subtitle": "A local music player that understands what your library sounds like: on-device neural shuffle and rediscovery for the music you already own. Android + iOS, Kotlin Multiplatform, Apache-2.0",
-      "localizedDescription": "F-Droid · iPhone (sideload, not on the App Store) No account · no analytics · no ads · no internet permission on Android · Support · Privacy · Install guide.\n\nHelp LatentJam get onto Google Play. Google needs at least 12 people in a closed test for 14 days in a row before the app can go public. Joining takes a minute: join the testers group, then tap \"Become a tester\" on the test page and install.",
+      "localizedDescription": "F-Droid · iPhone (sideload, not on the App Store) ·.\n\nNo account · no analytics · no ads · no internet permission on Android · Support · Privacy · Install guide.\n\nHelp LatentJam get onto Google Play. Google needs at least 12 people in a closed test for 14 days in a row before the app can go public. Joining takes a minute: join the testers group, then tap \"Become a tester\" on the test page and install.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/io.github.nikitasud.latentjam.kmp.png",
       "tintColor": "#4a6eb6",
       "category": "entertainment",
@@ -4692,11 +4692,11 @@
       ],
       "versions": [
         {
-          "version": "0.9.8",
-          "date": "2026-12-10T20:15:25Z",
-          "localizedDescription": "Any audio file can be opened and played without adding it to the library, each output gets its own level for sensitive headphones, and the equaliser keeps the presets you save. Still fully on-device: no account, no catalogue, no network.\n\nNew:\n\n• 📂 Open any audio file (Android). \"Open with LatentJam\" in a file manager or a messenger now plays the file even when it is not in your library. It plays as a temporary track: it replaces the queue, and it does not enter your listening history, favorites, playlists or SMART. The track's menu has \"Add to library\" to keep it. In 0.9.7 only files already in the library could be opened this way.\n• 🎚️ Output level. Settings → Sound: make LatentJam quieter on the current output, from 0 down to −30 dB in 0.5 dB steps, for sensitive headphones. The level is remembered separately for the headphone jack, a USB DAC and each Bluetooth device, and it can only lower the sound, never raise it. Android and iPhone. The levels travel with a backup, together with the names of their outputs.equaliser's Presets card keeps the current curve and bass boost under a name. Saved presets sit after the built-in ones and can be renamed and deleted; up to 24. The output level is not part of a preset. They travel with a backup. Android and iPhone.\n\nChanged:\n\n• 🔊 Android sends 32-bit float sound to the output, so the equaliser and the output level work without rounding to 16 bits first. If a device refuses float output, the app goes back to 16-bit by itself.\n• The backup now also carries output levels and saved equaliser presets. 0.9.7 can still restore a 0.9.8 backup; it skips these two.\n\nDownload LatentJam-v0.9.8-arm64.apk (about 37 MB). It's right for virtually every phone from the last decade, so if unsure, pick this one. LatentJam-v0.9.8-armv7.apk exists for old 32-bit devices.\n\nOpen the file on your phone. It upgrades any earlier release from here in place, and your history, playlists and settings stay. You'll need to allow installing unknown apps and tap through Play Protect's sideload warning. Requires Android 7.0+.\n\nLatentJam-v0.9.8-unsigned.ipa is an unsigned build. Sideload it with AltStore, Sideloadly or similar, which re-sign it with your Apple ID. AltStore and SideStore users can also add the LatentJam source from the README to get updates. Built for iOS 15.1+, arm64.\n\nF-Droid:\n\nLatentJam is on F-Droid. F-Droid builds this version from source on its own schedule. That build is signed with F-Droid's key, not the one used here, so the two can't upgrade each other.\n\nBeta, pre-1.0. Screens and settings can still change between releases. Tag editing writes to your real files, so back up the music you care about before a big edit. Found a bug?\n\nOpen any audio file from a file manager or a messenger: it plays without joining your library, and \"Add to library\" keeps it. Output level: make LatentJam quieter for sensitive headphones, remembered separately for the jack, a USB DAC and each Bluetooth device. Save your own equaliser presets, rename and delete them; they travel in the local backup. Android now sends 32-bit float sound to the output, so the equaliser and the level control lose no detail.",
-          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.8/LatentJam-v0.9.8-unsigned.ipa",
-          "size": 46345730,
+          "version": "0.9.9",
+          "date": "2026-12-20T19:28:09Z",
+          "localizedDescription": "AAC and M4A files that stuttered on some Android versions now play through a decoder of LatentJam's own, the equaliser's graph behaves, and playback needs less memory on phones with a small heap. Still fully on-device: no account, no catalogue, no network.\n\nHeads-up if you install the APK from GitHub. LatentJam 1.0.0, the release that takes the app out of beta, will be signed with a new release key. Android cannot update an app across signing keys, so 1.0.0 will need a one-time reinstall: export your data with Settings → Local backup, uninstall, install 1.0.0, then restore. Nothing changes yet: this version and the 0.9.x releases still to come update in place as before. F-Droid, Google Play test and iPhone installs are not affected.\n\nNew:\n\nAndroid versions the system's AAC decoder reports errors on valid files and fills the gaps with silence, which is heard as stutter. AAC-LC, HE-AAC and HE-AAC v2 in mono and stereo are now decoded by the app itself, for playback, for the loudness scan and for the SMART analysis. Surround and the rarer AAC profiles still go to the system's decoder, and so does any stream the app's decoder cannot read.\n\nFixed:\n\nits scale only grows while the page is open, and it glides to a new scale instead of jumping.\n\n• 🧠 Less memory on small heaps (Android). The player reads less ahead where the heap is small, a quiet ALAC or AAC track no longer fills the heap, and the library analysis takes one window at a time there instead of running out of memory.\n• 🛡️ A native crash in the analyser (Android). A file is now read into the app's own buffer before it is handed to the system decoder. Opus files with long packets, which the analysis used to mark as unreadable, are analysed. Thanks to Jacksoor for the report and the patch in #49.\n• ▶️ Mini player. Its progress line no longer races to catch up after the screen was off, it stays inside the pill on Android 7, and the screen is redrawn far less while music plays.\n• 🏷️ Tag editor. Cancel asks before it drops your edits, as Back does, and does nothing once a save has begun. An MP4 file with an unusual sample table is refused instead of being rewritten wrongly.\n• 📄 An exported playlist keeps the name .m3u8 on Android 7.\n• 📚 Smaller fixes found while porting the app to desktop: an album title spaced with a no-break space is one album on every platform, a heart stored twice is read once, iOS reads a history line that ends in a carriage return as Android does, and a hidden track named twice is counted once.\n\nDownload LatentJam-v0.9.9-arm64.apk (about 37 MB). It's right for virtually every phone from the last decade, so if unsure, pick this one. LatentJam-v0.9.9-armv7.apk exists for old 32-bit devices.\n\nOpen the file on your phone. It upgrades any earlier release from here in place, and your history, playlists and settings stay. You'll need to allow installing unknown apps and tap through Play Protect's sideload warning. Requires Android 7.0+.\n\nLatentJam-v0.9.9-unsigned.ipa is an unsigned build. Sideload it with AltStore, Sideloadly or similar, which re-sign it with your Apple ID. AltStore and SideStore users can also add the LatentJam source from the README to get updates. Built for iOS 15.1+, arm64.\n\nF-Droid:\n\nLatentJam is on F-Droid. F-Droid builds this version from source on its own schedule. That build is signed with F-Droid's key, not the one used here, so the two can't upgrade each other.\n\nBeta, pre-1.0. Screens and settings can still change between releases. Tag editing writes to your real files, so back up the music you care about before a big edit. Found a bug?\n\nAAC and M4A files that stuttered on some Android versions now play through LatentJam's own AAC decoder (AAC-LC, HE-AAC, HE-AAC v2). The equaliser's response graph is taller and glides to a new scale instead of jumping. Playback and library analysis need less memory on phones with a small heap. The mini player's progress line no longer races to catch up, and the screen is redrawn far less while music plays.",
+          "downloadURL": "https://github.com/Nikita-sud/latentjam/releases/download/v0.9.9/LatentJam-v0.9.9-unsigned.ipa",
+          "size": 46349315,
           "minOSVersion": "15.1"
         }
       ],
@@ -6573,7 +6573,7 @@
           "date": "2026-12-17T14:08:50Z",
           "localizedDescription": "Fixed:\n\n• The library opens again after the word filter is used: it no longer stops at “Waypage couldn't open your library” (state.filter.startsWith is not a function). Picking in Show no longer wipes the word filter's list on that phone; a list it wiped comes back at the next sync.\n\nInstalling: open this page on your phone, tap Waypage.apk, and allow your browser to install apps the first time it asks. Updates install over the top and keep your data.\n\niPhone: Waypage.ipa is added here a few minutes later. It's unsigned: install it with AltStore or SideStore, which sign it with your own Apple ID.",
           "downloadURL": "https://github.com/danielnoam/waypage/releases/download/app-v1.78.1/Waypage.ipa",
-          "size": 22734674,
+          "size": 22746599,
           "minOSVersion": "15.5"
         }
       ],
@@ -10017,11 +10017,11 @@
       ],
       "versions": [
         {
-          "version": "0.7.471",
-          "date": "2026-12-20T17:16:59Z",
-          "localizedDescription": "Fixed:\n\n• DSH conversations use the providers, keys and default model from your ~/.dsh (or DSH_HOME). Model discovery runs the pinned DSH; before, it started an outdated or missing DSH build, and turns did not see your DSH configuration.\n• A DSH conversation started on an earlier DSH version continues in a new DSH session after an update instead of failing every turn. Its history stays visible in Dieter.",
-          "downloadURL": "https://github.com/dbpprt/dieter/releases/download/v0.7.471/Dieter-iOS.ipa",
-          "size": 71165157,
+          "version": "0.7.474",
+          "date": "2026-12-20T21:39:59Z",
+          "localizedDescription": "Changed:\n\n• DeepSeek Harness (DSH) runs without its own sandbox and approvals, like Codex and Claude Code, so the commands it runs can write outside the worktree (caches, tool state, your git configuration). Set DSH_PERMISSION_MODE=workspace-write in the daemon's environment to keep DSH's sandbox.",
+          "downloadURL": "https://github.com/dbpprt/dieter/releases/download/v0.7.474/Dieter-iOS.ipa",
+          "size": 71284462,
           "minOSVersion": "18.0"
         }
       ],
@@ -12414,11 +12414,11 @@
       ],
       "versions": [
         {
-          "version": "1.3.3",
-          "date": "2026-12-20T14:07:28Z",
-          "localizedDescription": "Mangatan 1.3.3 (build 225):\n\nBefore upgrading, back up your local dictionary folder if you may return to an older version. The updated HoshiDicts engine builds phf.table on first use and removes the old hash.table and bloom.filter indexes. Older releases may need the backup to read those dictionaries.\n\nLight novels and EPUBs:\n\n• Tap or click a word to look it up with the surrounding sentence and mine it to Anki. Selection follows the main text through ruby readings and inline formatting. Swiping to turn a page avoids an accidental lookup.\n• Search, return to a saved passage and follow the active text during speech. Highlights and notes remembers the exact occurrence of a repeated word and keeps each imported volume’s notes separate.\n• Open Illustrations to browse thumbnails, zoom, save or share an image.\n• In Paragraphs and audio, use word lookup, highlighting, directional swipes and optional tap-to-advance or fade-in. Choose 1, 2, 3 or 5 sentences per page. Timed audio keeps whole paragraphs aligned.\n\nDictionary lookup and Anki:\n\n• The popup now uses Hoshi Reader Android’s selection and gesture code. It supports Japanese, Chinese, Korean and English selection, nested lookups, kanji, pitch graphs, on-demand glossary images, swipe dismissal, paged scrolling and E Ink mode. Standalone search has back and forward navigation.\n• In More → Settings → Dictionaries \u0026 audio → Dictionary categories, choose Monolingual, Bilingual, None or Exclude per profile. The new Anki fields {monolingual-definition} and {bilingual-definition} use the first matching enabled dictionary in each category. Reorder dictionaries to change priority. Category choices also work with Chimahon settings.\n• now indexes metadata during import and improves Japanese matches for historical kana, emphatic っ, middle dots, katakana boundaries and forms such as 食べやしない and 食べやしません. Your choice of dictionary content stays the same.\n\nShare a Hachidori library:\n\nThanks to @bee-san for. Run Hachidori in your browser with Hachidori Relay for Anki. In Dictionaries \u0026 audio, enter the host address, choose Test connection, then Link library. On the same computer, use 127.0.0.1. The default port is 8771. Use network sharing only on a trusted network.\n\n• Reader popups and standalone search can use the shared library without a local import. Term and dictionary-specific lookups, kanji, styles, frequency, pitch and images come from the host.\n\nLibrary, History and Browse:\n\n• The Komikku–inspired refresh covers phone and tablet navigation, library covers and titles, series banners, genre chips, the More screen and theme styling. Updates and History get separate destinations when there is room.\n• History and Updates share a cover-and-date layout. History shows when you last read or watched a chapter or episode and how far you got. Filter by unread, read, bookmarked or in-library entries. Long-press to select, select all, invert or remove specific entries. Tap a cover to open the series.\n• Browse keeps Latest, Pin and dictionary profile actions in a compact source menu on narrow screens. Dictionary search remains available from More when hidden from the main navigation.\n\nLinux playback and reading:\n\n• Fixed a crash path when mpv cannot report video dimensions during startup or a stream change. The video plugin combines redundant redraws, handles rotation and cleans up pending software frames when the player closes.\n• Video sizing follows the visible physical viewport and source resolution. Window resizing causes fewer texture changes, and custom shader configurations can still use upscaling.\n• The Linux launcher prefers the system exception unwinder when available. On Void Linux with glibc, extract the entire archive and run Start-Mangatan to use the bundled startup workaround.\n• WebKitGTK 4.1 (2.40 or newer) powers the embedded novel reader, dictionary popups and standalone search. A Flutter fallback handles pages that fail to load. Video playback uses the system libmpv.so.2.\n\nBuild and integration:\n\nNative builds now fetch the dictionary submodule in CI. The iOS build prepares its embedded Mihon runtime, Windows builds use shorter paths for native dependencies, and Apple local-network prompts explain shared dictionary access. Regression coverage includes mobile layouts, the Linux render queue, dictionary categories, server updates and a live Hachidori relay check.",
-          "downloadURL": "https://github.com/1Selxo/Mangatan/releases/download/v1.3.3/Mangatan-v1.3.3-build.225-153ab0f-ios.ipa",
-          "size": 139744118,
+          "version": "1.3.4",
+          "date": "2026-12-20T20:11:15Z",
+          "localizedDescription": "Jimaku subtitles:\n\nWhen an anime and a live-action series share a title, Mangatan now downloads matching SRT tracks from both. For example, open Hana Yori Dango S01E01 and use Search Jimaku to find the anime subtitles and both versions of the live-action subtitles. Choose the track that matches your video in the subtitle menu.\n\n• Mangatan checks the season when it can identify one, including Japanese drama filenames such as 花より男子２nd ＃01.srt.\n\nSubtitle appearance and lookup:\n\n• Open Settings → Player → Subtitles \u0026 Jimaku to adjust font weight from 100 to 900, set shadow thickness or turn off automatic outlines and set the thickness yourself.\n• In Subtitle regex, preview changes as you remove speaker names, music symbols and bracketed text, combine lines or enter a custom pattern.\n• Desktop subtitles sit closer to the bottom of the video. Moving the pointer to a word for lookup keeps the subtitles in place and the playback controls out of the way.\n\nAppearance:\n\nThe Komikku layout and color themes now extend across phone, tablet and desktop views. The theme picker keeps your saved color choice. Library covers, chapter lists, navigation and settings adapt to the available space.",
+          "downloadURL": "https://github.com/1Selxo/Mangatan/releases/download/v1.3.4/Mangatan-v1.3.4-build.226-c19ca30-ios.ipa",
+          "size": 139757890,
           "minOSVersion": "15.0"
         }
       ],
@@ -13216,9 +13216,9 @@
         {
           "version": "1.0",
           "date": "2026-12-01T20:55:11Z",
-          "localizedDescription": "Alpha Build a7097e1:\n\nAutomated alpha build from develop.\n\nArtifacts:\n\n• Non-Jailbroken.ipa — SideStore / AltStore / Sideloadly.\n• TrollStore.tipa — TrollStore.\n• Jailbroken-Rootful.deb / Jailbroken-Rootless.deb — jailbroken devices.\n\nThis release is automatically updated on every successful default-branch / develop CI run.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1534.ipa",
-          "size": 146449657,
+          "localizedDescription": "Alpha Build 519e2b2:\n\nAutomated alpha build from develop.\n\nArtifacts:\n\n• Non-Jailbroken.ipa — SideStore / AltStore / Sideloadly.\n• TrollStore.tipa — TrollStore.\n• Jailbroken-Rootful.deb / Jailbroken-Rootless.deb — jailbroken devices.\n\nThis release is automatically updated on every successful default-branch / develop CI run.",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1541.ipa",
+          "size": 146452016,
           "minOSVersion": "17.0"
         }
       ],
@@ -13682,11 +13682,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.20.580",
-          "date": "2026-12-20T03:21:37Z",
-          "localizedDescription": "ReadiLeaf 2.20.580 from run 50572450610, commit 313d8aa. Unsigned: install it with FlareStore (the source https://readileaf.pages.dev/flarestore.json), or with Sideloadly from a computer.",
-          "downloadURL": "https://github.com/PossiblyPengu/ReadiLeaf/releases/download/v2.20.580/ReadiLeaf.ipa",
-          "size": 32177737,
+          "version": "2.20.582",
+          "date": "2026-12-20T19:30:04Z",
+          "localizedDescription": "ReadiLeaf 2.20.582 from run 50663586030, commit c50882d. Unsigned: install it with FlareStore (the source https://readileaf.pages.dev/flarestore.json), or with Sideloadly from a computer.",
+          "downloadURL": "https://github.com/PossiblyPengu/ReadiLeaf/releases/download/v2.20.582/ReadiLeaf.ipa",
+          "size": 32192938,
           "minOSVersion": "17.0"
         }
       ],
