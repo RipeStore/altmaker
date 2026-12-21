@@ -9,9 +9,9 @@
   "patreonURL": "https://ripestore.github.io/",
   "tintColor": "#6156e2",
   "featuredApps": [
-    "com.getdieter.ios",
-    "com.selxo.mangatan",
-    "com.wyatthoutz.birding"
+    "io.github.possiblypengu.readileaf",
+    "com.joemattiello.iCube",
+    "com.underdecodedhd.gen2recomped"
   ],
   "apps": [
     {
@@ -1891,7 +1891,7 @@
       "bundleIdentifier": "io.github.saschb2b.cyberworldendless",
       "developerName": "saschb2b",
       "subtitle": "A Battle Network roguelike: a new net every run, with viruses and Navis from BN4, BN5 and BN6 and their chips in one folder. NetBattle, trade and dive together in the online Net Square. It plays the original games from your own ROMs, on PC, phones, handhelds, consoles and the browser",
-      "localizedDescription": "· Player's guide · Project page · Discussions ·.\n\n· itch.io.\n\nYou need your own ROM: Mega Man Battle Network 6: Cybeast Gregar (USA), unmodified. Battle Network 5: Team Colonel (USA) and Battle Network 4: Red Sun (USA) beside it are optional: their areas and viruses join the runs, BN4's tournament too, and online the two fill the NetPass (NetBattles, trades, the week's DeepNet). No download and no page contains Capcom data; without the ROM there is no game. What the game checks.\n\n·.\n\n· Host a Net Square · For developers · Buy me a coffee.",
+      "localizedDescription": "· Player's guide · Project page · Discussions ·.\n\n· itch.io.\n\nBring three unmodified US ROMs from your own cartridges. You need Battle Network 6: Cybeast Gregar (.gba), Battle Network 5: Double Team DS (.nds) and one edition of Battle Network 4, either Red Sun or Blue Moon (.gba). No download or page includes game data. What the game checks.\n\n·.\n\n· Host a Net Square · For developers · Buy me a coffee.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/io.github.saschb2b.cyberworldendless.png",
       "tintColor": "#207a76",
       "category": "games",
@@ -1901,11 +1901,11 @@
       ],
       "versions": [
         {
-          "version": "0.28.1",
-          "date": "2026-12-17T21:25:51Z",
-          "localizedDescription": "Stuck after beating a guardian with a bugged NaviCust or a DarkChip:\n\nAfter beating a guardian with a bugged NaviCust or after using a DarkChip in the fight, MegaMan's BugFrag-shedding line, the DarkChip's price line, or another queued PET talk could fire during the guardian's defeat and logout sequence. The guardian's own chat script then overwrote the dialogue slot before the box opened, leaving MegaMan locked once the Guardian Data appeared: walking, L and R did nothing, and the PET's Save closed without saving. Post-battle talks now wait until the guardian's staging is over and MegaMan is free. Reloading a save taken at the arena's door also no longer repeats MegaMan's warning that the boss is just ahead. Thanks to unprimed_hunter for the report and save.\n\nCyberworld Endless is free and stays free. If you enjoy it, a coffee helps pay for the Net Square's server.",
-          "downloadURL": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.28.1/cyberworld-endless.ipa",
-          "size": 3002444,
+          "version": "0.29.0",
+          "date": "2026-12-21T02:59:42Z",
+          "localizedDescription": "Bring three US cartridges:\n\nYou now need BN6 Cybeast Gregar (.gba), BN5 Double Team DS (.nds) and BN4 Red Sun or Blue Moon (.gba). If you played with Team Colonel, add the DS file and keep your saves.\n\nDrop a folder on the desktop title screen or give the browser a folder or ZIP. On PortMaster handhelds the game also checks the gba folder next to ports.\n\nTwo staircases and a bridge:\n\nThe pink pad is straight up the boardwalk. Turn off for Requests, the Chip Archive or the Online Gate. Above them, the Sky Garden joins the Battle Lab and Virus Battler practice. Count the flowers on your way back. One opens for each act you clear this cycle.\n\nAll 27 families fit in the Virus Den:\n\nThe first Virus Battler hands you the BtlrCard with Mettaur and Gunner already on it. Win a battle against a new Rare or Rare 2 family and watch your new friend warp off the card onto the grass.\n\nStep on the blue ring beside Mettaur. Its twin in the Den brings you back. The woods draw back as the meadow fills. Call someone over, give them a pat and see how far they'll chase a throw.\n\nEight games by the pond:\n\n• Gem Dig gives Mettaur six swings to reach the rare crystal.\n• Pond Rally gives Gunner 18 seconds. Line up two crystals with one shot.\n• Manor Lights gives Haunted Candle eight casts. Each flips four windows.\n• Castle Cut gives Swordy one cut per rack. Go wide or go long?\n• School Call starts with four Piranhas and ends with a seven-note tune. Play it back.\n• In Tree Pinball, roll Armadill up the Judge Tree. Light four flowers, then shoot for the gate.\n• In Lunch Rush, help OldStov serve five dishes. Let the pan cool before you start the soup.\n• In Buoy Hop, steer Quaker onto the gold centres. How long can you keep the streak going?\n\nFinish a round at any score to earn care and leave a keepsake at the pond. Come back after a guardian and see who's asking for a game.\n\nPut a Virus Pet in your folder:\n\nPick Team on a resident's card and choose a code. The VP chip takes a Mega slot if there's room. Otherwise, look in the Pack. Give your partner an open panel in your row and four seconds to make a difference. Thanks to unprimed_hunter for the idea (issue #1022).\n\nWatch them evolve:\n\nFor V2, let your friend land a knockout in a win or survive a guardian fight you win. Back home, give them two different kinds of care and feed them spare Standard chips. Their favourite counts double. When all three rows light up in Grow, choose Evolve.\n\nBring a song home:\n\nThe Jukebox holds only the music you've found. The first Mystery Data on each new layer adds a recording alongside your usual find while there are songs left to collect. You keep it even if your run ends there. Weekly finds stay in the week's dive.\n\nDouble Team DS tracks sound clearer in the Net. On New 3DS an extra frame of audio helps the music keep playing through brief slowdowns.\n\nCollect 111 songs across the three games, including five alternate battle themes from Double Team DS. The last ten numbered tracks have names now. Beach Day plays as you arrive. Put on Green Town for Mettaur or Virus Busting for Gunner. Watch for the big jump and the hearts.\n\nCheck the pay before you promise:\n\nMr.Prog has three jobs waiting in Lan's HP. Read the chip and code on the board before you choose. Come back after the act to collect. Across seven visits in an Endless cycle, all 21 requests get a turn.\n\nPin a goal in the Navi Log:\n\nTry taking down a guardian in 15 seconds at full HP. Pin Perfect Tempo and MegaMan can remind you on the Net. The Navi Log keeps 59 Emblems across your three runs, graded Standard, Mega and Giga. Seven are on the Trials page.\n\nThe Chip Archive saves dinner:\n\nAfter a guardian, Mr.Prog files one spare per missing code. He checks all three folders and saves food for your active partner's next form. Turn off Auto at his desk, Send all when you're ready or pick one chip yourself. Thanks to Agergo100 for the suggestion (issue #1015).\n\nRecover together:\n\nYour partner carries its HP from one battle to the next. At zero, its chip stays out of the draw until you get home. Guardian Data raises MegaMan's maximum HP. The full heal comes after the greeting in Lan's HP. Two bars fill to one chime.\n\nAnother shot at your opening gift:\n\nThe Archiver looks for an attack that fits your starting folder. Want another pick? On a personal run you can reroll all three gifts once. That trades a sure 40 HP on the first row for an even chance at 20 or 60.\n\nMeet at the new Net Square:\n\nTake a lap around the landmark. The signs tell you who's at Trade Central, whether the Arena has a live bout and who's on the weekly dive. Follow the lights up to the ring or meet by the footlights on stage.\n\nTwo ways to NetBattle:\n\nThe gate takes you straight to the Square. NetPass has retired. In a one-on-one Run Battle, bring the build from your dive. For an Archive Battle, build an Arena Folder with Mr.Prog by the entrance, even when you're alone. Both players get 1,000 HP and a level 3 buster. Your run keeps its chips.\n\nHosting your own Square? Update the server and the game together for protocol 37.\n\nSee where the paths meet:\n\nFollow the spark as you switch between routes. See where a detour meets the main path, which stops you'll miss and how to get back home. When you arrive, the layer banner picks up the signal. A check beside Run saved tells you the checkpoint is ready.\n\nMore of the older Nets:\n\nToyRobo Comp is one of 22 new looks from BN4. Watch for Spidy, Boomer, Dharma, Weather, Moloko and Gaia in battle. All 19 BN4 Program Advances now work, and five more rewards from Double Team DS can turn up on your run.\n\nRoom for the fourth name:\n\nIn a crowded four-player fight the last diver's name and HP can move along the row to keep MegaMan in sight.\n\nSeaside opens out:\n\nYellow boardwalks wind down both sides of the blue. Take the long way around or run straight across the open field.\n\nFrom Oran to Nebula:\n\nNebula's paths meet the middle of each plate, with one emblem on a lone platform. Look for the ladder rungs in Oran and the joined circuits in SciLab. The blue edges of BN4's Town Area follow the turns in the road.\n\nCrosstalk on the line:\n\nThree signals. Three chips. You have to cut one. Walk across the pads to see which two lines will stay lit. Follow blue and pink in either order. The families you meet at the two relays are waiting together across the bridge. Win there for both chips.\n\nCrosstalk can turn up in the Undernet's place on an endless run over Wi-Fi on PortMaster handhelds, Linux, Windows and Android. Your signal sets the wiring on entry. Weekly dives and seeds you type in keep their usual routes.\n\nA tear in the Glitch layer:\n\nFor a moment, another area breaks through the floor under your feet. Follow the broken circuit to the raised platform and watch the copy change bodies in the beam.\n\nBeat ProtoMan's time:\n\nProtoMan closes in and puts the time to beat on the screen. He remembers your last duel. Beat him and look for the Chip Order capsule on the Net. A Security Cube marks the prize in the PET.\n\nThe guardian holds the exit:\n\nYou can see the pad. The camera finds the striped barrier, then swings back just in time for the guardian's entrance.\n\nWatch the cloak, the falling fist and the blue core in the flames. After the last hit, pick up the Guardian Data where your rival stood. The camera looks down that same path as the barrier opens.\n\nAfter Gregar, listen closely:\n\nOn the rebuilt Net you might recognize your own footsteps, or something Lan said back home. Protect the green Mystery Data and listen for an answer. Each rebuild starts with an easier fight. Later, familiar enemies bring different partners, and a wall can cover its partner's line of fire.\n\nFootprints in Central Town:\n\nDecember snow settles on the rooftops and pavement. Run through the plaza and watch your tracks fill in behind you. On New 3DS the falling snow stays at screen depth.\n\nSomeone's watching:\n\nThe downstairs TV plays the full MegaMan NT Warrior opening, silently, from the beginning on each visit. Check the set. Lan has a question for you.\n\nA new start screen:\n\nWatch the light run around the infinity mark. The prompt stays in view until you press a button, then the blue band lifts into the menu.\n\nKeep three runs at once:\n\nLeave an Endless run on layer 12 and try a short net in slot 02. CONTINUE shows the slot or Dive and layer you played last. Pick RUNS to check the date and time or switch runs. An unfinished weekly dive has its own place on the list, even offline.\n\nOlder saves show File date when the last play time is unknown. If you have both kinds of save when you update, CONTINUE picks the most recent playable personal slot first.\n\nSave the fight, even if you lost:\n\nChoose Save video on RESULT before you leave. Your last fight comes with music and sound effects. On Android, choose Share video once the export finishes. On computers and PortMaster handhelds, look in the replays folder.\n\nClips are available for run battles on native builds except New 3DS and PSP. The browser, Battle Lab, Virus Battler and online Arena sit this one out.\n\nOn New 3DS:\n\nThe Glitch layer, a full Virus Den, the games by the pond and your partner's arrival and evolution take less work to draw. With the 3D slider up, charging keeps a single MegaMan on the field. The chip order in ProtoMan's folder stays at screen depth.\n\nSee the download through:\n\nWatch the progress bar or hide the box and check the percentage in Options. If a download stops, the box tells you why and offers Retry. On Linux, keep the box open to start your package installer when the Debian package arrives.\n\nUpgrading a .deb from 0.28.0 or earlier? If Download sends you straight back to the menu, install the new package by hand once. Your saves and settings stay put.\n\nThanks for every idea, bug report and late-night NetBattle. See you by the pond!\n\nCyberworld Endless is free and stays free. If you enjoy it, a coffee helps pay for the Net Square's server and the tools.",
+          "downloadURL": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.29.0/cyberworld-endless.ipa",
+          "size": 3775785,
           "minOSVersion": "14.0"
         }
       ],
@@ -6124,10 +6124,10 @@
       "versions": [
         {
           "version": "1.1",
-          "date": "2026-12-20T15:43:15Z",
+          "date": "2026-12-21T00:49:27Z",
           "localizedDescription": "The nightly release is generated after each commit to develop and contains the newest engine and screenpack files. It is intended for testing and may contain regressions or changes not yet covered by the stable documentation.",
           "downloadURL": "https://github.com/ikemen-engine/Ikemen-GO/releases/download/nightly/Ikemen_GO-dev-ios.ipa",
-          "size": 56383707,
+          "size": 56731882,
           "minOSVersion": "17.0"
         }
       ],
@@ -6597,11 +6597,11 @@
       "category": "games",
       "versions": [
         {
-          "version": "0.8.74",
-          "date": "2026-12-20T18:21:18Z",
+          "version": "0.8.75",
+          "date": "2026-12-21T03:33:43Z",
           "localizedDescription": "Download the correct version for your computer below.",
-          "downloadURL": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.74/Gen2Recomped-0.8.74-ios.ipa",
-          "size": 46659441,
+          "downloadURL": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.75/Gen2Recomped-0.8.75-ios.ipa",
+          "size": 46658386,
           "minOSVersion": "14.0"
         }
       ],
@@ -7505,11 +7505,11 @@
       ],
       "versions": [
         {
-          "version": "1.3.6",
-          "date": "2026-12-16T20:20:43Z",
-          "localizedDescription": "• Browse folders. Find Folders in Library for supported profiles, including local files and Subsonic servers.\n• Filter Home recommendations. Choose a mood or activity under Listen now when a provider offers filters; All restores the usual feed.\n• Auto-accept song requests. Hosts can enable Auto-accept song requests for each Jam; requests already waiting still need approval.\n\n• Manage long queues. Opening or editing large queues no longer freezes desktop, Android or web.\n\nPlus 15 more bug fixes and performance improvements.",
-          "downloadURL": "https://github.com/norifm/nori/releases/download/v1.3.6/nori-ipod-1.3.6.ipa",
-          "size": 9759797,
+          "version": "1.3.7",
+          "date": "2026-12-20T23:46:10Z",
+          "localizedDescription": "• Reorder playlists. Drag songs on Android, desktop, web and iPod. Hold a song near the edge to scroll through a long playlist.\n• Organize plugins. Drag installed plugins into your preferred order on Android, desktop and web.\n• Move songs farther. Drag past the visible queue in one motion on Android, desktop and web.\n\n• Cast directly. Play music on Chromecast, Android TV and DLNA devices without installing a plugin.\n• Edit local playlists. Rearrange your local music and export playlists as M3U files.\n\nPlus 10 more bug fixes.\n\nChangelog on GitHub.",
+          "downloadURL": "https://github.com/norifm/nori/releases/download/v1.3.7/nori-ipod-1.3.7.ipa",
+          "size": 9861720,
           "minOSVersion": "12.2"
         }
       ],
@@ -9202,7 +9202,7 @@
       "bundleIdentifier": "com.bettermifitness.sync",
       "developerName": "ilyasaftr",
       "subtitle": "Sync Mi Fitness (Xiaomi Mi Band, Mi Watch, Redmi Watch) data to Health Connect on Android and Apple Health on iOS — steps, heart rate, sleep, SpO2, workouts with GPS",
-      "localizedDescription": "Sync your Mi Fitness data to Health Connect (Android) or Apple Health (iOS): steps, heart rate, sleep, workouts, and more.\n\n🤖 Install on Android:\n\n• Install it (allow Install unknown apps if asked).\n• Open the app, grant Health Connect access, sign in with your Mi account, then sync.\n\nNeeds Health Connect (or the built-in version on newer phones).\n\n🍎 Install on iOS:\n\n• Re-sign and install on your iPhone. You need a certificate with HealthKit enabled, since Apple Health sync is the core feature of the app. A free Apple ID cannot use HealthKit.\n\n• Paid Apple Developer account: enable HealthKit for the app ID in the Apple Developer portal, then sign and install the IPA with your own certificate using AltStore, SideStore, or Xcode. Signing lasts one year.",
+      "localizedDescription": "Better Mi Fitness Sync syncs your Mi Fitness data from Xiaomi Mi Band, Mi Watch, and Redmi Watch to Health Connect on Android or Apple Health on iOS: steps, heart rate, sleep, workouts, and more.\n\n🤖 Install on Android:\n\n• Install it (allow Install unknown apps if asked).\n• Open the app, grant Health Connect access, sign in with your Mi account, then sync.\n\nNeeds Health Connect (or the built-in version on newer phones).\n\n🍎 Install on iOS:\n\n• Re-sign and install on your iPhone. You need a certificate with HealthKit enabled, since Apple Health sync is the core feature of the app. A free Apple ID cannot use HealthKit.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.bettermifitness.sync.png",
       "tintColor": "#d6643c",
       "category": "lifestyle",
@@ -10767,11 +10767,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.17.0",
-          "date": "2026-12-20T05:46:45Z",
+          "version": "0.17.1",
+          "date": "2026-12-21T02:55:32Z",
           "localizedDescription": "pixiv-tags-data commit: 541521c99539d08d1aec7a5e01dbf15068eadca0.",
-          "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.0/Pixiv-SwiftUI.ipa",
-          "size": 10578078,
+          "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.1/Pixiv-SwiftUI.ipa",
+          "size": 13400842,
           "minOSVersion": "17.0"
         }
       ],
@@ -13207,18 +13207,18 @@
       "name": "iCube SL",
       "bundleIdentifier": "com.joemattiello.iCube",
       "developerName": "Provenance-Emu",
-      "subtitle": "Dolphin for iOS, re-reborn",
-      "localizedDescription": "DolphiniOS:\n\nDolphiniOS is a port of the Dolphin Emulator to iOS and iPadOS. For installation instructions and downloads, check our website.\n\nThis is the repository for the new DolphiniOS codebase.\n\nSelf-hosted game libraries:\n\niCube development builds can browse and import your own GameCube and Wii games from an Emulation Server (ECS). Direct support for self-hosted RomM libraries is in development.\n\nJIT on iOS 26 (Trusted Execution Monitor):\n\niCube runs the JIT recompiler again on iOS 26. TXM will not execute a freshly written code page until a debugger has written to that page, so iCube asks an attached broker to touch every page of its 288 MB code region once at startup. After that the broker can detach and the region stays usable for the life of the process.",
+      "subtitle": "iCube brings Dolphin to iPhone, iPad and Apple TV for GameCube and Wii emulation",
+      "localizedDescription": "iCube:\n\niCube brings Dolphin to iPhone, iPad and Apple TV for GameCube and Wii emulation.\n\nNightly builds for iPhone and iPad:\n\nFor automatic updates, add the AltStore source or SideStore source.\n\nNightlies are unsigned prereleases built from develop. The alpha tag always.\n\nuse alpha- tags. The store feeds cover up to 100 recent verified iOS builds.\n\nSelf-hosted game libraries:\n\niCube development builds can browse and import your own GameCube and Wii games from an Emulation Server (ECS). Direct support for self-hosted RomM libraries is in development.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.joemattiello.iCube.png",
       "tintColor": "#8347f6",
       "category": "games",
       "versions": [
         {
-          "version": "1.0",
-          "date": "2026-12-01T20:55:11Z",
-          "localizedDescription": "Alpha Build 519e2b2:\n\nAutomated alpha build from develop.\n\nArtifacts:\n\n• Non-Jailbroken.ipa — SideStore / AltStore / Sideloadly.\n• TrollStore.tipa — TrollStore.\n• Jailbroken-Rootful.deb / Jailbroken-Rootless.deb — jailbroken devices.\n\nThis release is automatically updated on every successful default-branch / develop CI run.",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1541.ipa",
-          "size": 146452016,
+          "version": "1.0.0",
+          "date": "2026-12-21T04:13:32Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1551/Non-Jailbroken.ipa",
+          "size": 146460189,
           "minOSVersion": "17.0"
         }
       ],
@@ -13293,11 +13293,11 @@
       "tintColor": "#1a71e4",
       "category": "entertainment",
       "screenshotURLs": [
-        "https://cdn.jsdelivr.net/gh/KolbyML/Manatan@master/docs/assets/screenshots/readme/lookup.webp",
-        "https://cdn.jsdelivr.net/gh/KolbyML/Manatan@master/docs/assets/screenshots/readme/manga.webp",
-        "https://cdn.jsdelivr.net/gh/KolbyML/Manatan@master/docs/assets/screenshots/readme/books.webp",
-        "https://cdn.jsdelivr.net/gh/KolbyML/Manatan@master/docs/assets/screenshots/readme/podcasts.webp",
-        "https://cdn.jsdelivr.net/gh/KolbyML/Manatan@master/docs/assets/screenshots/readme/video-library.webp"
+        "https://cdn.jsdelivr.net/gh/KolbyML/Manatan@master/docs/assets/screenshots/tour/ios-tour-home.webp",
+        "https://cdn.jsdelivr.net/gh/KolbyML/Manatan@master/docs/assets/screenshots/tour/ios-tour-videos.webp",
+        "https://cdn.jsdelivr.net/gh/KolbyML/Manatan@master/docs/assets/screenshots/tour/ios-tour-manga.webp",
+        "https://cdn.jsdelivr.net/gh/KolbyML/Manatan@master/docs/assets/screenshots/tour/ios-tour-books.webp",
+        "https://cdn.jsdelivr.net/gh/KolbyML/Manatan@master/docs/assets/screenshots/tour/ios-tour-browse.webp"
       ],
       "versions": [
         {
@@ -13682,11 +13682,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.20.582",
-          "date": "2026-12-20T19:30:04Z",
-          "localizedDescription": "ReadiLeaf 2.20.582 from run 50663586030, commit c50882d. Unsigned: install it with FlareStore (the source https://readileaf.pages.dev/flarestore.json), or with Sideloadly from a computer.",
-          "downloadURL": "https://github.com/PossiblyPengu/ReadiLeaf/releases/download/v2.20.582/ReadiLeaf.ipa",
-          "size": 32192938,
+          "version": "2.20.595",
+          "date": "2026-12-21T04:19:55Z",
+          "localizedDescription": "ReadiLeaf 2.20.595 from run 50726249520, commit 91d9c39. Unsigned: install it with FlareStore (the source https://readileaf.pages.dev/flarestore.json), or with Sideloadly from a computer.",
+          "downloadURL": "https://github.com/PossiblyPengu/ReadiLeaf/releases/download/v2.20.595/ReadiLeaf.ipa",
+          "size": 32270061,
           "minOSVersion": "17.0"
         }
       ],
