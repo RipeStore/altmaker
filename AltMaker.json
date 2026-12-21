@@ -10,8 +10,8 @@
   "tintColor": "#6156e2",
   "featuredApps": [
     "io.github.possiblypengu.readileaf",
-    "com.joemattiello.iCube",
-    "com.underdecodedhd.gen2recomped"
+    "com.brewlog.app",
+    "com.getdieter.ios"
   ],
   "apps": [
     {
@@ -3203,7 +3203,7 @@
       "bundleIdentifier": "com.porksphere.comical",
       "developerName": "porksphere",
       "subtitle": "A cross-platform comic reader for iOS, Android, desktop, and the web",
-      "localizedDescription": "Getting started · Install.\n\nFeatures:\n\n• Paged and long-strip readers.\n• Library, collections and groups.\n\n• New-chapter feed, with notifications.\n• AniList and MyAnimeList tracking.\n• Sync between your phones and computer.\n\niOS:\n\nInstall through SideStore or AltStore.\n\nAndroid:\n\nInstall.\n\ndirectly.\n\nWindows \u0026 Linux:\n\nInstall.\n\non Windows. On Linux, use the.\n\nor the.\n\nWarning: the installers aren't code-signed, so Windows SmartScreen will warn on first run.\n\nWeb:\n\nThe frontend and backend can be run as two Docker containers. See.\n\nA demo on sample data runs at porksphere.github.io/comical-app/demo.\n\nHow it works:\n\nRegistry → bridge → series.\n\n• A registry is a list of bridges you add in Settings. Public ones are listed under the comical-registry topic on GitHub.\n\n• Series are what a bridge sources, and what you browse and read.",
+      "localizedDescription": "Getting started · Install.\n\nFeatures:\n\n• Paged and long-strip readers.\n• Library, collections and groups.\n\n• New-chapter feed, with notifications.\n• AniList and MyAnimeList tracking.\n• Sync between your phones and computer.\n\niOS:\n\nInstall through SideStore or AltStore.\n\nAndroid:\n\nInstall.\n\ndirectly.\n\nWindows \u0026 Linux:\n\nInstall.\n\non Windows. On Linux, use the.\n\nor the.\n\nWarning: the installers aren't code-signed, so Windows SmartScreen will warn on first run.\n\nWeb:\n\nThe frontend and backend can be run as two Docker containers. See.\n\nA demo on sample data runs at porksphere.github.io/comical-app/demo.\n\nHow it works:\n\nRegistry → bridge → series.\n\n• A registry is a list of bridges you add in Settings. Public ones are listed under the comical-registry topic on GitHub, which a repository applies to itself: a directory, not an endorsement.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.porksphere.comical.png",
       "tintColor": "#6058e8",
       "category": "entertainment",
@@ -6573,7 +6573,7 @@
           "date": "2026-12-17T14:08:50Z",
           "localizedDescription": "Fixed:\n\n• The library opens again after the word filter is used: it no longer stops at “Waypage couldn't open your library” (state.filter.startsWith is not a function). Picking in Show no longer wipes the word filter's list on that phone; a list it wiped comes back at the next sync.\n\nInstalling: open this page on your phone, tap Waypage.apk, and allow your browser to install apps the first time it asks. Updates install over the top and keep your data.\n\niPhone: Waypage.ipa is added here a few minutes later. It's unsigned: install it with AltStore or SideStore, which sign it with your own Apple ID.",
           "downloadURL": "https://github.com/danielnoam/waypage/releases/download/app-v1.78.1/Waypage.ipa",
-          "size": 22746599,
+          "size": 22747609,
           "minOSVersion": "15.5"
         }
       ],
@@ -8024,11 +8024,11 @@
       ],
       "versions": [
         {
-          "version": "2.30.0",
-          "date": "2026-12-20T16:04:27Z",
-          "localizedDescription": "• iOS \u0026 Android.\n• Setup assistant asks what you brew (pour-over, espresso or both) and only shows the brewers that fit.\n• New guided tour of the Brew tab: it highlights one element at a time, explains it and goes on when you tap it (like picking a recipe). Restart it anytime under Gear › Tour of the Brew tab.\n\nWeb.",
-          "downloadURL": "https://github.com/proelio57/BrewLog/releases/download/v2.30.0/BrewLog.ipa",
-          "size": 13315133,
+          "version": "2.31.0",
+          "date": "2026-12-21T09:38:50Z",
+          "localizedDescription": "• iOS \u0026 Android.\n• Review reminder: a notification 30 minutes after a brew you haven't rated yet; tap it to open the brew. Set the delay or turn it off in Settings › Brew assistant.\n\nWeb.",
+          "downloadURL": "https://github.com/proelio57/BrewLog/releases/download/v2.31.0/BrewLog.ipa",
+          "size": 13369573,
           "minOSVersion": "17.0"
         }
       ],
@@ -10017,11 +10017,11 @@
       ],
       "versions": [
         {
-          "version": "0.7.474",
-          "date": "2026-12-20T21:39:59Z",
-          "localizedDescription": "Changed:\n\n• DeepSeek Harness (DSH) runs without its own sandbox and approvals, like Codex and Claude Code, so the commands it runs can write outside the worktree (caches, tool state, your git configuration). Set DSH_PERMISSION_MODE=workspace-write in the daemon's environment to keep DSH's sandbox.",
-          "downloadURL": "https://github.com/dbpprt/dieter/releases/download/v0.7.474/Dieter-iOS.ipa",
-          "size": 71284462,
+          "version": "0.7.475",
+          "date": "2026-12-21T09:06:30Z",
+          "localizedDescription": "Fixed:\n\n• After an update, DeepSeek Harness (DSH) offers its configured models again without a manual step. The daemon installs DSH the first time an app or dieter harness list asks for its models; that install used to be cancelled when the request timed out, so DSH showed only its default model. It now finishes in the background, and DSH lists its models a few minutes later.",
+          "downloadURL": "https://github.com/dbpprt/dieter/releases/download/v0.7.475/Dieter-iOS.ipa",
+          "size": 71284461,
           "minOSVersion": "18.0"
         }
       ],
@@ -13107,11 +13107,11 @@
       ],
       "versions": [
         {
-          "version": "1.9.9",
-          "date": "2026-12-20T16:49:13Z",
-          "localizedDescription": "English:\n\n• Turn on Proactive assistant (Beta) in Settings to follow a Markdown or text checklist in a local project. Choose whether to prepare a brief or quote once or automatically for similar items in that file. The assistant starts off.\n• Find drafts in Activity and open them in the project. Change quantities in a quote and recalculate the totals in a separate draft. Turning off follow-ups keeps saved files.\n• With calendar access, check today’s schedule and find an open hour. Add a reminder or move the event and reminder together.\n• In Review \u0026 deliver, create an independent project copy. Merge compatible edits across two copies of a 3D design and choose which changes to keep when they conflict.\n• Keep referenced models with electronics project copies and check whether a delivery still matches the design.\n• Open the device page to see remote tasks on a compatible paired Mac. Quote drafts require separate project access and a Mac that supports draft handoff.\n\nGitHub IPA 未签名，不能直接安装，也不是 App Store 上传包。 The GitHub IPA is unsigned, cannot be installed directly, and is not the App Store upload package.",
-          "downloadURL": "https://github.com/JiangNanGenius/floe-agent/releases/download/v1.9.9/Floe-Agent-1.9.9-build437-unsigned.ipa",
-          "size": 759675286,
+          "version": "1.9.10",
+          "date": "2026-12-21T05:30:32Z",
+          "localizedDescription": "English:\n\n• Organize files in an authorized local workspace with fewer prompts. Moves, renames and recoverable replacements can continue across many files. Review one list before deleting existing files in bulk or removing a folder.\n• Keep a reusable approval for this task, allow it once or remember it for the project. Revoke saved approvals in Settings. Sensitive actions still need individual confirmation.\n• Restore local file changes from recovery copies. Remote updates require an authorized project path and a server version that can be checked.\n\n• Return to Space after switching apps. Lists keep their previous contents while refreshing, and interrupted reads can recover automatically.\n\nGitHub IPA 未签名，不能直接安装，也不是 App Store 上传包。 The GitHub IPA is unsigned, cannot be installed directly, and is not the App Store upload package.",
+          "downloadURL": "https://github.com/JiangNanGenius/floe-agent/releases/download/v1.9.10/Floe-Agent-1.9.10-build438-unsigned.ipa",
+          "size": 759787084,
           "minOSVersion": "26.0"
         }
       ],
@@ -13398,11 +13398,11 @@
       ],
       "versions": [
         {
-          "version": "2.1.2",
-          "date": "2026-12-20T15:43:32Z",
-          "localizedDescription": "ci: skip slow simulator screenshots unless or manual dispatch.",
-          "downloadURL": "https://github.com/KNIGHTABDO/orfeo/releases/download/v2.1.2/Orfeo.ipa",
-          "size": 158271415,
+          "version": "2.1.3",
+          "date": "2026-12-21T09:01:50Z",
+          "localizedDescription": "Improve YouTube Music playback and live search.\n\nCheck audio before selecting a stream and initialize the visitor session on cold starts. Show songs, artists and albums while typing, keep results visible during refresh and reduce background searches.",
+          "downloadURL": "https://github.com/KNIGHTABDO/orfeo/releases/download/v2.1.3/Orfeo.ipa",
+          "size": 158273045,
           "minOSVersion": "26.0"
         }
       ],
@@ -13682,11 +13682,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.20.595",
-          "date": "2026-12-21T04:19:55Z",
-          "localizedDescription": "ReadiLeaf 2.20.595 from run 50726249520, commit 91d9c39. Unsigned: install it with FlareStore (the source https://readileaf.pages.dev/flarestore.json), or with Sideloadly from a computer.",
-          "downloadURL": "https://github.com/PossiblyPengu/ReadiLeaf/releases/download/v2.20.595/ReadiLeaf.ipa",
-          "size": 32270061,
+          "version": "2.20.597",
+          "date": "2026-12-21T12:06:04Z",
+          "localizedDescription": "ReadiLeaf 2.20.597 from run 50795975577, commit 983494d. Unsigned: install it with FlareStore (the source https://readileaf.pages.dev/flarestore.json), or with Sideloadly from a computer.",
+          "downloadURL": "https://github.com/PossiblyPengu/ReadiLeaf/releases/download/v2.20.597/ReadiLeaf.ipa",
+          "size": 32280433,
           "minOSVersion": "17.0"
         }
       ],
