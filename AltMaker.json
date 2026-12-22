@@ -9,9 +9,9 @@
   "patreonURL": "https://ripestore.github.io/",
   "tintColor": "#6156e2",
   "featuredApps": [
-    "com.wyatthoutz.birding",
-    "com.getdieter.ios",
-    "ar.kevinroberts.nicotind"
+    "io.linuxserver.sealskinisolation",
+    "com.handtracker.mouse",
+    "com.handtracker.app"
   ],
   "apps": [
     {
@@ -613,11 +613,11 @@
       "category": "other",
       "versions": [
         {
-          "version": "82243ce",
-          "date": "2026-12-20T09:07:22Z",
+          "version": "badde43",
+          "date": "2026-12-22T04:40:23Z",
           "localizedDescription": "Pre-releases may contain security vulnerabilities. We do not publish advisories for vulnerabilities introduced and fixed between consecutive versioned releases.",
-          "downloadURL": "https://github.com/selkies-project/sealskin/releases/download/82243ce/sealskin-v0.5.3.ipa",
-          "size": 1770858,
+          "downloadURL": "https://github.com/selkies-project/sealskin/releases/download/badde43/sealskin-v0.5.3.ipa",
+          "size": 1771113,
           "minOSVersion": "26.0"
         }
       ],
@@ -1647,10 +1647,10 @@
       "versions": [
         {
           "version": "1.1.0",
-          "date": "2026-12-18T02:33:55Z",
-          "localizedDescription": "Built from 48c26bf on main. Windows: HandTracker--portable.exe (no install). Mac: HandTracker--mac-arm64.dmg (Apple silicon) or HandTracker--mac-x64.dmg (Intel); the first time, open it from System Settings → Privacy \u0026 Security → Open Anyway. Linux: hand-tracker_amd64.deb (sudo apt install ./hand-trackeramd64.deb). Raspberry Pi 4/5 and other 64-bit ARM Linux: hand-trackerarm64.deb. Android: HandTracker-.apk (HandTracker32-.apk for phones and tablets that run only 32-bit apps). iPhone and iPad: HandTracker--ios-unsigned.ipa, installed with Sideloadly or AltStore and your Apple ID (re-install every 7 days with a free Apple ID). Chrome (the hand mouse for web pages): HandTracker--chrome-extension.zip, unzipped and loaded in chrome://extensions with Developer mode on (Load unpacked). Apps of their own, for each of these the same way: Hand Mouse (the hand mouse alone): HandMouse-; Remote Recording (controlling camera rigs, or being one): RemoteRecording-; Recording Converter (opening and converting recordings and videos): RecordingConverter-; 3D Models (building 3D models of small objects from pictures, looking around them, saving them in other formats): 3DModels-; Cluster (your Raspberry Pis in one place: health, camera rigs, updates; each Pi joins with cluster/setup.sh): Cluster-* (Windows, Mac, Linux, Android, iPhone; PiCluster-.apk and .ipa are the same, for phones whose Cluster app is from before its rename; Cluster32-.apk for Android phones and tablets that run only 32-bit apps); on Linux hand-mouse.deb, remote-recording_.deb, recording-converter_.deb, 3d-models_.deb and hand-tracker-cluster_*.deb.",
+          "date": "2026-12-22T03:50:15Z",
+          "localizedDescription": "Built from 2da17ca on main. Windows: HandTracker--portable.exe (no install). Mac: HandTracker--mac-arm64.dmg (Apple silicon) or HandTracker--mac-x64.dmg (Intel); the first time, open it from System Settings → Privacy \u0026 Security → Open Anyway. Linux: hand-tracker_amd64.deb (sudo apt install ./hand-trackeramd64.deb). Raspberry Pi 4/5 and other 64-bit ARM Linux: hand-trackerarm64.deb. Android: HandTracker-.apk (HandTracker32-.apk for phones and tablets that run only 32-bit apps). iPhone and iPad: HandTracker--ios-unsigned.ipa, installed with Sideloadly or AltStore and your Apple ID (re-install every 7 days with a free Apple ID). Chrome (the hand mouse for web pages): HandTracker--chrome-extension.zip, unzipped and loaded in chrome://extensions with Developer mode on (Load unpacked). Apps of their own, for each of these the same way: Hand Mouse (the hand mouse alone): HandMouse-; Remote Recording (controlling camera rigs, or being one): RemoteRecording-; Recording Converter (opening and converting recordings and videos): RecordingConverter-; 3D Models (building 3D models of small objects from pictures, looking around them, saving them in other formats): 3DModels-; Cluster (your Raspberry Pis in one place: health, camera rigs, updates; each Pi joins with cluster/setup.sh): Cluster-* (Windows, Mac, Linux, Android, iPhone; PiCluster-.apk and .ipa are the same, for phones whose Cluster app is from before its rename; Cluster32-.apk for Android phones and tablets that run only 32-bit apps); on Linux hand-mouse.deb, remote-recording_.deb, recording-converter_.deb, 3d-models_.deb and hand-tracker-cluster_*.deb.",
           "downloadURL": "https://github.com/alexandermulholland92/hand-tracker/releases/download/latest-build/HandMouse-1.1.0-ios-unsigned.ipa",
-          "size": 18628861,
+          "size": 18628859,
           "minOSVersion": "15.0"
         }
       ],
@@ -1901,11 +1901,11 @@
       ],
       "versions": [
         {
-          "version": "0.29.1",
-          "date": "2026-12-21T15:59:24Z",
-          "localizedDescription": "Play on a phone or tablet:\n\nOn some phones and tablets, the game started but the page hid it behind the blue background. The picture and buttons now stay in view when you turn the device, too. If you still have the old page open, reload it. Keep your browser data so your saves stay put.\n\nA quiet walk in the Virus Den:\n\nDesticler ran into ProtoMan SP twice on the lawn. We took a walk by the pond and ran into BomBoyEX. Random battles now stay out of the Den. They'll be waiting when you head back into the Net.\n\nOut of Armadill's way:\n\nIn 4.5 Battle Mode, MegaMan could stand still while Armadill rolled through him again and again. He now sees the charge as it crosses onto his side and can step out of the row himself. This works in the Link Relay and the Battle Lab.\n\nWhich region do I need?:\n\nAll three games need the USA version, including Double Team DS. The region now stays at the top of the ROMs screen and the startup check, even on a small screen.\n\nOne last Order Point:\n\nEver had enough points for a command even though the gauge looked empty? The number and bar now show every total from zero to eight. Commands cost the same as before.\n\nCleaner Double Team DS music:\n\nWhen several loud instruments hit together, you could hear a sharp click. We fixed that crackle in the DS tracks, including The Net and Liberation. You can hear the change in play and in the Jukebox.\n\nAndroid updates:\n\nThe game still tells you when a new version is out. Choose Open site to visit the official download page, then open the APK and confirm the update in Android. The game no longer asks for permission to install apps.\n\nDesign stays in the header:\n\nThe Design link used to disappear as soon as you left the home page. It's now in the header across the site and the wiki in English and Japanese.\n\nThanks to IronSour for the browser screenshot, Desticler for spotting ProtoMan SP in the Den, pvanstra7285 for reporting MegaMan standing still and HUB3180 for the music and missing Order Points reports.\n\nCyberworld Endless is free and stays free. If you enjoy it, a coffee helps pay for the Net Square's server and the tools.",
-          "downloadURL": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.29.1/cyberworld-endless.ipa",
-          "size": 3776647,
+          "version": "0.29.2",
+          "date": "2026-12-22T00:32:02Z",
+          "localizedDescription": "A clean race:\n\nPoison panels and a NaviCust HP bug can drain your HP without spoiling a no-hit race against ProtoMan. At 98 HP in the same fight, the clock now says NO HITS. A Gunner shot still counts.\n\nNumberBall hits for the right amount:\n\nPartners in two-on-two battles and MegaMan in Real Operation now get the right power for chips like NumberBall. With 173 HP in this hand, NumberBall was showing zero. It now shows 73.\n\nAsk again for the P-Code:\n\nIf the Navi guarding a Security Cube has a guardian rumor, talk to him again for the code. He still knows it with Virus Battler switched off. The nearby Navi keeps the hint about the hidden path.\n\nBack on the field:\n\nThe field stays in view through a PET visit, Navi Log fades with the other icons and rivals stay put during guardian introductions. GroundMan has his treads back. Exit pads also draw in the right order again.\n\nRed Data:\n\nFrom Layer 2, a red crystal gives you even odds of a rare chip or a tougher virus battle. Use Untrap for a sure chip. You can leave it and come back. If you already used Untrap in the PET, press A to collect the chip.\n\nHeals grow with MegaMan:\n\nHealing SubChips restore a quarter, half or all of your max HP. The PET shows how much you’ll get back. Heal25% restores at least 50 HP. Dealers with healing in stock sell one heal each, and AsterLand sells one per act.\n\nZenny after a rebuild:\n\nCash finds and request rewards now follow dealer prices. A job keeps the payout you accepted. Guardian Dare still pays two HPMemory below the cap. At the cap it pays the going rate for requests in that act.\n\nReplays in Navi Log:\n\nWhere you can save movies, press SELECT in Navi Log to watch them. Pause on a thumbnail for a silent preview. Share a clip or find its file on supported devices. Movies open with the matchup and close with a download code. ProtoMan’s races show the target, both clocks and the verdict.\n\nAndroid updates:\n\nThe download page now offers Recompa and Obtainium alongside the APK. You can still choose Open site in the game and install the update yourself.\n\nThanks to everyone who sent in battle clips, reported missing chip damage and suggested new uses for SubChips.\n\nCyberworld Endless is free and stays free. If you enjoy it, a coffee helps pay for the Net Square's server and the tools.",
+          "downloadURL": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.29.2/cyberworld-endless.ipa",
+          "size": 4436344,
           "minOSVersion": "14.0"
         }
       ],
@@ -2198,10 +2198,10 @@
       "versions": [
         {
           "version": "0.1.6",
-          "date": "2026-12-18T14:05:25Z",
-          "localizedDescription": "ios 0.1.6-nightly.20261218.82:\n\n• build(deps-dev): bump the development-dependencies group across 1 directory with 9 updates (#410) (49143b294).\n• build(deps): bump windows from 0.62.2 to 0.101.0 (#399) (32509f34e).\n• build(deps): bump the rust-dependencies group across 1 directory with 7 updates (#409) (127ba7e12).\n\nChanges since ios/v0.1.6-nightly.20261205.69.",
-          "downloadURL": "https://github.com/davidvanderklay/conduit/releases/download/ios/v0.1.6-nightly.20261218.82/conduit-0.1.6-nightly.20261218.82-ios-unsigned.ipa",
-          "size": 46766256,
+          "date": "2026-12-21T23:52:38Z",
+          "localizedDescription": "ios 0.1.6:\n\nChanges since the previous stable release, 0.1.5.\n\n• Add-ons no longer disappear when syncing with the server fails, and Home shows when sync is unavailable.\n• P2P playback is now on by default, and its switch in Settings is no longer greyed out.\n• Polished interface, plus home rows you can reorder, rename, and hide.\n• Audio, subtitles, and subtitle delay are remembered per title. Fix subtitle timing by ear or automatically.\n• Optional setting to play audio alongside other apps.\n• Switching sources works after reopening the mini player.\n\nUse server 0.1.6 for home rows, and for syncing with Trakt, Simkl, and MDBList (connect them in the web or desktop app).\n\nThe IPA is unsigned and requires LiveContainer or another sideloading environment that can sign or load unsigned apps.",
+          "downloadURL": "https://github.com/davidvanderklay/conduit/releases/download/ios/v0.1.6/conduit-0.1.6-ios-unsigned.ipa",
+          "size": 46765740,
           "minOSVersion": "15.0"
         }
       ],
@@ -2450,11 +2450,11 @@
       ],
       "versions": [
         {
-          "version": "1.0.0",
-          "date": "2026-10-29T03:46:48Z",
-          "localizedDescription": "此前累计变更见 CHANGELOG。.",
-          "downloadURL": "https://github.com/can4hou6joeng4/Sonar/releases/download/v1.0.0-preview.5/Sonar-1.0-build27-unsigned.ipa",
-          "size": 2936112,
+          "version": "1.0.2",
+          "date": "2026-12-22T01:44:56Z",
+          "localizedDescription": "v1.0.2 - 2026-12-22:\n\n• 版本对齐：iOS App 与 Widget 1.0.2 (37)；macOS 1.0.2 (27)；Android 1.0.2 (2)。.",
+          "downloadURL": "https://github.com/can4hou6joeng4/Sonar/releases/download/v1.0.2/Sonar-1.0.2-build37-shareable-unsigned.ipa",
+          "size": 4342147,
           "minOSVersion": "17.0"
         }
       ],
@@ -2704,11 +2704,11 @@
       ],
       "versions": [
         {
-          "version": "0.9.12",
-          "date": "2026-12-21T20:43:35Z",
+          "version": "0.9.13",
+          "date": "2026-12-22T01:38:21Z",
           "localizedDescription": "Update:\n\nEvery version: CHANGELOG.md.\n\nThe apps aren't signed by Apple or Microsoft yet: on a Mac, right-click → Open the first time; on Windows, More info → Run anyway.",
-          "downloadURL": "https://github.com/ravifrancesco/netfish/releases/download/v0.9.12/Netfish-ios.ipa",
-          "size": 4711450,
+          "downloadURL": "https://github.com/ravifrancesco/netfish/releases/download/v0.9.13/Netfish-ios.ipa",
+          "size": 4711452,
           "minOSVersion": "16.0"
         }
       ],
@@ -4267,11 +4267,11 @@
       ],
       "versions": [
         {
-          "version": "1.4.0",
-          "date": "2026-12-14T09:37:47Z",
-          "localizedDescription": "Before you update:\n\nVoxline 1.4.0 uses task format v9 and cannot open tasks saved by 1.3.0 or earlier. Back up your task files and export any subtitles you need before updating. Keep the previous app if you need to continue editing older tasks. Update all devices that share new tasks through iCloud.\n\nImproved:\n\n• Long recordings start transcribing while audio extraction continues. Translation can start as soon as a stable batch of subtitles is ready.\n• Locate a failed segment in the player, transcribe it again, or confirm that you want to skip it. Skipped ranges stay marked so you can fill them in later.\n• Keep proofreading while an export runs in the background. Reopen the export to check progress or retrieve the finished video.\n• Process independent cloud requests concurrently and save checkpoints with less work on the main thread.\n\nFixed:\n\n• Retry Whisper timing failures with new decoding windows when saved timestamps cannot be recovered. Completed segments and manual edits are preserved.\n• Keep valid media in the import batch when an accompanying subtitle file fails to load.\n• Preserve newer local edits during iCloud publication and stop queued and active original-media uploads when sync is disabled.\n\nDownloads:\n\n• macOS 15+: Voxline-1.4.0.zip (x86_64 arm64; ad-hoc signed; not notarized).\n• iOS / iPadOS 18+: Voxline-iOS-1.4.0.ipa (unsigned; sign with AltStore, SideStore or Xcode).\n\nKeep the same signing account and Bundle ID when reinstalling the IPA to preserve app data.",
-          "downloadURL": "https://github.com/yamakze/Voxline/releases/download/v1.4.0/Voxline-iOS-1.4.0.ipa",
-          "size": 6633668,
+          "version": "1.5.0",
+          "date": "2026-12-22T02:50:55Z",
+          "localizedDescription": "New:\n\n• Import videos from Photos on iPhone and iPad. Subscribe to the Voxline source in AltStore or SideStore for updates.\n\nImproved:\n\n• On Mac, use the arrow keys to move between subtitles, R to replay a line and ⌘Return to save an edit and move to the next line.\n• Cloud transcription and translation can run together as subtitles become ready. Voxline reduces concurrent uploads when the service asks it to slow down.\n\nFixed:\n\n• Resume translation after switching playback files without losing manual edits or retranslating completed lines.\n• Prevent deletion of a task while it is waiting to start processing.\n\nDownloads:\n\n• macOS 15+: Voxline-1.5.0.zip (x86_64 arm64; ad-hoc signed; not notarized).\n• iOS / iPadOS 18+: Voxline-iOS-1.5.0.ipa (unsigned; sign with AltStore, SideStore or Xcode).\n\nKeep the same signing account and Bundle ID when reinstalling the IPA to preserve app data.",
+          "downloadURL": "https://github.com/yamakze/Voxline/releases/download/v1.5.0/Voxline-iOS-1.5.0.ipa",
+          "size": 7045036,
           "minOSVersion": "18.0"
         }
       ],
@@ -4297,11 +4297,11 @@
       ],
       "versions": [
         {
-          "version": "2.4.6",
-          "date": "2026-12-21T16:38:32Z",
-          "localizedDescription": "Graphics:\n\n• GTA V now merges repeated geometry passes it previously drew separately, reducing draw calls and GPU work.\n• If the system takes GPU access away from XeniOS, the game now stops cleanly and asks you to reopen the app instead of hanging.\n\nSettings:\n\n• The FPS counter and its position are now in Settings › Display, as well as in the pause menu.\n\nStability:\n\n• Fixed a case where XeniOS could fail to close when logging was blocked.\n• XeniOS now reports an error when the Files picker fails to open, and you can retry adding or relinking a folder.\n\nDiagnostics:\n\n• Diagnostics reports now also include CPU time, time spent waiting, and counts and times of system calls and code compiles, as totals for each session. They never include game code or memory contents. If you share diagnostics, XeniOS asks you again before sending these, and Settings › Privacy lists everything that is sent.\n\nGame patches:\n\n• Red Dead Redemption's title menu is visible again with Fill Screen, and the game runs uncapped by default where its timing allows.\n\nBuild details:\n\n• Stage: stable.\n• Version: 2.4.6.\n• Build number: 12579.\n• Commit: 8f03ffc5c.\n• Published at: 2026-12-21T16:15:47Z.\n• Source ref: refs/heads/xenios.",
-          "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.6-build-12579/xenios_ios_iphone_ipad.ipa",
-          "size": 46913181,
+          "version": "2.4.7",
+          "date": "2026-12-22T01:27:04Z",
+          "localizedDescription": "Build details:\n\n• Stage: stable.\n• Version: 2.4.7.\n• Build number: 12582.\n• Commit: a743863e5.\n• Published at: 2026-12-22T00:55:57Z.\n• Source ref: refs/heads/xenios.",
+          "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.7-build-12582/xenios_ios_iphone_ipad.ipa",
+          "size": 46913203,
           "minOSVersion": "26.0"
         }
       ],
@@ -6439,11 +6439,11 @@
       ],
       "versions": [
         {
-          "version": "1.7.3",
-          "date": "2026-12-16T19:00:49Z",
-          "localizedDescription": "• Updating iGhostVT no longer ends open terminals: the helpers hand off live shells, scrollback, and terminal state across an in-place binary reload, and the app reattaches each tab when it comes back. The first update that preserves sessions is the next update from 1.7.3 onward.\n• On Mac, the relaunched app asks the running helper to reload into the verified, notarized update instead of re-registering the LaunchAgent, waiting for the helper to settle before opening tabs so no stray launch tab appears and background update launches do not steal remotely held sessions.\n• On jailbroken iOS and iPadOS, package upgrades keep running shells alive — including upgrades run from inside an iGhostVT terminal — and fall back to a full daemon restart whenever no sessions are open, the launchd plist changes, or the helper cannot reload cleanly.\n• Update confirmations, CLI messages, and remote batch update dialogs reflect when a host keeps its terminals running across an update instead of warning that every session will end.\n\nChoose iphoneos-arm64e for roothide, iphoneos-arm64 for a rootless bootstrap, iGhostVT-1.7.3-464-macos-notarized.zip for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or GhostRemote-1.7.3-464.ipa for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached compose.yml; the image is ghcr.io/owngoal-dev/ighostvt-relay, and the digest is in relay-image.txt. SHA-256 sums are in SHA256SUMS, and the Mac app's in SHA256SUMS.macos.",
-          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.3-464/GhostRemote-1.7.3-464.ipa",
-          "size": 7457780,
+          "version": "1.7.4",
+          "date": "2026-12-22T01:39:55Z",
+          "localizedDescription": "iGhostVT 1.7.4-465 completes iDroid adaptation across ighostvtd peer authentication, PTY session startup, and package architecture detection; it connects to devices on any 1.7 release.\n\n• iDroid adaptation (ighostvtd peer authentication). Adds a generic, zero-regression whole-bundle container-mirror fallback in PeerAuthenticator for environments where /var/jb/Applications/iGhostVT.app is mirrored verbatim into /private/var/containers/Bundle/Application/\u003cUUID\u003e/iGhostVT.app: after verifying audit-token credentials and the client entitlement, ighostvtd requires the container bundle to be root-owned, non-group/world-writable, and an exact file-tree and SHA-256 mirror of \u003cinstallRoot\u003e/Applications/iGhostVT.app. Standard rootless, RootHide, and macOS Catalyst installs stay on their original paths unchanged.\n• PTY exec-report resilience. Updates PTYSession exec-report waiting to poll both the report pipe and PTY master alongside child image-path checks, preventing terminal connection hangs on kernel shims (such as iDroid's ikernel) where guest execve does not close FD_CLOEXEC descriptors while preserving immediate POLLHUP behavior on XNU.\n• Package architecture detection. Recognizes root-owned container mirrors of /var/jb/Applications/iGhostVT.app as iphoneos-arm64 in UpdateCheck without affecting sideloaded or TrollStore installs.\n\nVerified on iDroid (iOS 27.2.1 rootless, live zsh terminal sessions) and RootHide virtual iPhones (iOS 26.4 and iOS 26.5), alongside the full PTY, container-mirror, and relay harnesses.\n\nChoose iphoneos-arm64e for roothide, iphoneos-arm64 for a rootless bootstrap, iGhostVT-1.7.4-465-macos-notarized.zip for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or GhostRemote-1.7.4-465.ipa for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached compose.yml; the image is ghcr.io/owngoal-dev/ighostvt-relay, and the digest is in relay-image.txt. SHA-256 sums are in SHA256SUMS, and the Mac app's in SHA256SUMS.macos.",
+          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.4-465/GhostRemote-1.7.4-465.ipa",
+          "size": 7459039,
           "minOSVersion": "15.0"
         }
       ],
@@ -6574,7 +6574,7 @@
           "date": "2026-12-17T14:08:50Z",
           "localizedDescription": "Fixed:\n\n• The library opens again after the word filter is used: it no longer stops at “Waypage couldn't open your library” (state.filter.startsWith is not a function). Picking in Show no longer wipes the word filter's list on that phone; a list it wiped comes back at the next sync.\n\nInstalling: open this page on your phone, tap Waypage.apk, and allow your browser to install apps the first time it asks. Updates install over the top and keep your data.\n\niPhone: Waypage.ipa is added here a few minutes later. It's unsigned: install it with AltStore or SideStore, which sign it with your own Apple ID.",
           "downloadURL": "https://github.com/danielnoam/waypage/releases/download/app-v1.78.1/Waypage.ipa",
-          "size": 22747609,
+          "size": 22748100,
           "minOSVersion": "15.5"
         }
       ],
@@ -8256,11 +8256,11 @@
       ],
       "versions": [
         {
-          "version": "2.11.2",
-          "date": "2026-12-21T20:44:54Z",
-          "localizedDescription": "• fix(app): line desktop controls up on one height (2.11.2).",
-          "downloadURL": "https://github.com/narrrl/proton-stream/releases/download/v2.11.2/proton-stream-2.11.2-ios.ipa",
-          "size": 29084231,
+          "version": "2.11.4",
+          "date": "2026-12-22T00:48:08Z",
+          "localizedDescription": "• fix(app): wrap a title's chips whole (2.11.4).",
+          "downloadURL": "https://github.com/narrrl/proton-stream/releases/download/v2.11.4/proton-stream-2.11.4-ios.ipa",
+          "size": 29085939,
           "minOSVersion": "17.0"
         }
       ],
@@ -8280,11 +8280,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.0",
-          "date": "2026-11-16T06:50:50Z",
-          "localizedDescription": "Nuvio Enhanced 1.0.0:\n\nThank you to everyone who has contributed to the project, tested the betas, and supported us along the way.\n\nThis is the first stable release. It has additional features and fixes from 0.6.13-beta:\n\n• feat(player): use the chosen More Like This source for end-of-movie picks @luqmanfadlli.\n• fix(details): fall back to TMDB when Simkl has no related titles @luqmanfadlli.\n• fix(simkl): look up More Like This titles through the Simkl API client @luqmanfadlli.\n• fix(ios): render mpv at the screen's backing scale (#383) @luqmanfadlli.\n• fix(streams): blend episode header artwork smoothly into background (#388) @chrisk325.\n\nNote On Android, choose Stable in Settings → About → Update channel for fewer updates and a more stable build. Choose Beta for frequent updates, with possible breaking changes. If you were already on a beta build, you stay on Beta until you switch.",
-          "downloadURL": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.0.0/nuvio-1.0.0-enhanced-release.ipa",
-          "size": 75657908,
+          "version": "1.1.0",
+          "date": "2026-12-22T01:23:45Z",
+          "localizedDescription": "Nuvio Enhanced:\n\n• daca9d0e1 fix(wetrakr): sort the library by date added and tracker order (#544) @luqmanfadlli.\n• c026cfde4 feat(library): sort the Cloud library by date added or title @luqmanfadlli.\n• 502ee5308 perf(streams): skip queued scrapers of an abandoned search @luqmanfadlli.\n• 128eff8db fix(plugins): let a timed-out scraper stop before the next one starts @luqmanfadlli.\n• cf4d97ac9 perf(plugins): send text responses to scrapers once @luqmanfadlli.\n\n• d9b8e52dc feat(library): filter the Cloud library by type, genre, year and watched @luqmanfadlli.\n• 76d4d254a fix(cloud): restore WebDAV items from the cache and skip fresh re-crawls @luqmanfadlli.\n• a8213d6d9 fix(ui): scroll dialogs and bottom sheets that are taller than the screen (#542) @luqmanfadlli.\n• 2126f9c5c fix(profiles): scroll the profile switcher popup when the PIN pad does not fit @luqmanfadlli.\n• 5ad1f18f5 fix(updater): return Unit from the iOS update action @luqmanfadlli.\n• 7233fc1b0 feat(live): match Sports games with sports addon catalogs @luqmanfadlli.\n• 293a5a1b2 fix(streams): show Best match and Last used together on one stream @luqmanfadlli.\n• f21b951ff fix(player): remember the pinch zoom for the last played stream (#517) @luqmanfadlli.\n\n• 7d65be724 feat(library): switch the saved library source from the Library tab @luqmanfadlli.\n\nUpstream (NuvioMedia/NuvioMobile):\n\n• c4c2b2475 remove the view details button from the home hero @tapframe.",
+          "downloadURL": "https://github.com/luqmanfadlli/NuvioMobile-Enhanced/releases/download/1.1.0-beta.10/nuvio-1.1.0-beta.10-enhanced-release.ipa",
+          "size": 100512854,
           "minOSVersion": "16.1"
         }
       ],
@@ -10212,11 +10212,11 @@
       ],
       "versions": [
         {
-          "version": "0.4.18",
-          "date": "2026-12-17T20:59:18Z",
-          "localizedDescription": "dev into main.",
-          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.18/gen1recomp%2B%2B-0.4.18-ios.ipa",
-          "size": 44836681,
+          "version": "0.4.20",
+          "date": "2026-12-21T23:22:43Z",
+          "localizedDescription": "Wide and tall views show no seam in the Rayquaza, Kyogre and Groudon transition backdrops.",
+          "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.20/gen1recomp%2B%2B-0.4.20-ios.ipa",
+          "size": 44833468,
           "minOSVersion": "15.0"
         }
       ],
@@ -10436,10 +10436,10 @@
       "versions": [
         {
           "version": "1.1.0",
-          "date": "2026-12-18T02:33:55Z",
-          "localizedDescription": "Built from 48c26bf on main. Windows: HandTracker--portable.exe (no install). Mac: HandTracker--mac-arm64.dmg (Apple silicon) or HandTracker--mac-x64.dmg (Intel); the first time, open it from System Settings → Privacy \u0026 Security → Open Anyway. Linux: hand-tracker_amd64.deb (sudo apt install ./hand-trackeramd64.deb). Raspberry Pi 4/5 and other 64-bit ARM Linux: hand-trackerarm64.deb. Android: HandTracker-.apk (HandTracker32-.apk for phones and tablets that run only 32-bit apps). iPhone and iPad: HandTracker--ios-unsigned.ipa, installed with Sideloadly or AltStore and your Apple ID (re-install every 7 days with a free Apple ID). Chrome (the hand mouse for web pages): HandTracker--chrome-extension.zip, unzipped and loaded in chrome://extensions with Developer mode on (Load unpacked). Apps of their own, for each of these the same way: Hand Mouse (the hand mouse alone): HandMouse-; Remote Recording (controlling camera rigs, or being one): RemoteRecording-; Recording Converter (opening and converting recordings and videos): RecordingConverter-; 3D Models (building 3D models of small objects from pictures, looking around them, saving them in other formats): 3DModels-; Cluster (your Raspberry Pis in one place: health, camera rigs, updates; each Pi joins with cluster/setup.sh): Cluster-* (Windows, Mac, Linux, Android, iPhone; PiCluster-.apk and .ipa are the same, for phones whose Cluster app is from before its rename; Cluster32-.apk for Android phones and tablets that run only 32-bit apps); on Linux hand-mouse.deb, remote-recording_.deb, recording-converter_.deb, 3d-models_.deb and hand-tracker-cluster_*.deb.",
+          "date": "2026-12-22T03:50:15Z",
+          "localizedDescription": "Built from 2da17ca on main. Windows: HandTracker--portable.exe (no install). Mac: HandTracker--mac-arm64.dmg (Apple silicon) or HandTracker--mac-x64.dmg (Intel); the first time, open it from System Settings → Privacy \u0026 Security → Open Anyway. Linux: hand-tracker_amd64.deb (sudo apt install ./hand-trackeramd64.deb). Raspberry Pi 4/5 and other 64-bit ARM Linux: hand-trackerarm64.deb. Android: HandTracker-.apk (HandTracker32-.apk for phones and tablets that run only 32-bit apps). iPhone and iPad: HandTracker--ios-unsigned.ipa, installed with Sideloadly or AltStore and your Apple ID (re-install every 7 days with a free Apple ID). Chrome (the hand mouse for web pages): HandTracker--chrome-extension.zip, unzipped and loaded in chrome://extensions with Developer mode on (Load unpacked). Apps of their own, for each of these the same way: Hand Mouse (the hand mouse alone): HandMouse-; Remote Recording (controlling camera rigs, or being one): RemoteRecording-; Recording Converter (opening and converting recordings and videos): RecordingConverter-; 3D Models (building 3D models of small objects from pictures, looking around them, saving them in other formats): 3DModels-; Cluster (your Raspberry Pis in one place: health, camera rigs, updates; each Pi joins with cluster/setup.sh): Cluster-* (Windows, Mac, Linux, Android, iPhone; PiCluster-.apk and .ipa are the same, for phones whose Cluster app is from before its rename; Cluster32-.apk for Android phones and tablets that run only 32-bit apps); on Linux hand-mouse.deb, remote-recording_.deb, recording-converter_.deb, 3d-models_.deb and hand-tracker-cluster_*.deb.",
           "downloadURL": "https://github.com/alexandermulholland92/hand-tracker/releases/download/latest-build/HandTracker-1.1.0-ios-unsigned.ipa",
-          "size": 50703124,
+          "size": 50703121,
           "minOSVersion": "15.0"
         }
       ],
@@ -10768,11 +10768,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.17.1",
-          "date": "2026-12-21T02:55:32Z",
+          "version": "0.17.2",
+          "date": "2026-12-22T03:33:47Z",
           "localizedDescription": "pixiv-tags-data commit: 541521c99539d08d1aec7a5e01dbf15068eadca0.",
-          "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.1/Pixiv-SwiftUI.ipa",
-          "size": 13400842,
+          "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.2/Pixiv-SwiftUI.ipa",
+          "size": 13402745,
           "minOSVersion": "17.0"
         }
       ],
@@ -10797,11 +10797,11 @@
       ],
       "versions": [
         {
-          "version": "1.0.8",
-          "date": "2026-11-27T20:51:06Z",
-          "localizedDescription": "Perfect Dark 1.0.8 for iPhone and Apple Vision Pro is a point release on Dab's Mod v3.15.1, the same base as 1.0.7.\n\nFixed:\n\n• GoldenEye levels: guards sent to an alarm or console on a wall (#5). In Bunker 1, the guard who runs for the alarm used to circle beside it for a long time. GoldenEye sends a guard to a point just off the wall in front of a wall-mounted alarm, console or keyboard; the converted levels sent him to the pad itself. They now follow GoldenEye's rule, so he runs straight to it. This was not related to frame rate. If you stand between the guard and the alarm he can still take a while, or be shot first, just as in the original.\n\nNew:\n\n• Third person (#6). A \"Third person\" switch under Controls in Settings (off by default) starts every level in third person. There is also an optional VIEW button for the touch layout that flips the camera during play. It is hidden by default; show it from Customize Touch Layout.\n\n1.0.7's Drag Fire to look is included.\n\nGame data:\n\nThis app ships with no game content. You supply your own Perfect Dark (USA) (Rev 1) ROM (pd.ntsc-final.z64, md5 e03b088b6ac9e0080440efed07c1e40f) by dropping it into the app's Documents folder in the Files app. PAL, JPN and US 1.0 ROMs are not supported. The XBLA art, GoldenEye 007, Goldfinger 64 and Tomorrow Never Dies 64 are optional and likewise yours to supply: drop your own files into added-content/. We cannot help you obtain any of them.\n\niPhone / iPad: https://raw.githubusercontent.com/rebelancap/all-ports/main/apps-ios.json Apple Vision Pro: https://raw.githubusercontent.com/rebelancap/all-ports/main/apps-visionos.json\n\nOn Apple Vision Pro, first install SideStore onto the headset with.\n\nthen add the source in SideStore.\n\nCredits:\n\nDab's Mod by DabDavis (this release is built on its v3.15.1), the Perfect Dark PC port, and the Perfect Dark decompilation. MIT.",
-          "downloadURL": "https://github.com/rebelancap/perfect-dark-ios/releases/download/v1.0.8/perfectdark-1.0.8-iOS.ipa",
-          "size": 9418023,
+          "version": "1.0.9",
+          "date": "2026-12-21T23:24:47Z",
+          "localizedDescription": "Perfect Dark 1.0.9 for iPhone and Apple Vision Pro moves to Dab's Mod v3.15.2.\n\nChanged (from Dab's Mod v3.15.2):\n\n• The online servers have moved to dabdavis.com: the lobbies, Ghost Trials and problem reports. The game switches over by itself, and your account and PIN stay the same. Everyone in an online room needs the same version, so update to see rooms made on v3.15.2.\n• An 8-digit PIN survives a restart in Dab's Mod itself now. This app already carried that fix, so nothing changes here if you were signed in.\n\nEverything in 1.0.8 is included.\n\nGame data:\n\nThis app ships with no game content. You supply your own Perfect Dark (USA) (Rev 1) ROM (pd.ntsc-final.z64, md5 e03b088b6ac9e0080440efed07c1e40f) by dropping it into the app's Documents folder in the Files app. PAL, JPN and US 1.0 ROMs are not supported. The XBLA art, GoldenEye 007, Goldfinger 64 and Tomorrow Never Dies 64 are optional and likewise yours to supply: drop your own files into added-content/. We cannot help you obtain any of them.\n\niPhone / iPad: https://raw.githubusercontent.com/rebelancap/all-ports/main/apps-ios.json Apple Vision Pro: https://raw.githubusercontent.com/rebelancap/all-ports/main/apps-visionos.json\n\nOn Apple Vision Pro, first install SideStore onto the headset with.\n\nthen add the source in SideStore.\n\nCredits:\n\nDab's Mod by DabDavis (this release is built on its v3.15.2), the Perfect Dark PC port, and the Perfect Dark decompilation. MIT.",
+          "downloadURL": "https://github.com/rebelancap/perfect-dark-ios/releases/download/v1.0.9/perfectdark-1.0.9-iOS.ipa",
+          "size": 9418454,
           "minOSVersion": "15.0"
         }
       ],
@@ -11819,11 +11819,11 @@
       "tintColor": "#59b4e4",
       "category": "entertainment",
       "screenshotURLs": [
-        "https://cdn.jsdelivr.net/gh/Jellify-Music/App@main/screenshots/home.png",
-        "https://cdn.jsdelivr.net/gh/Jellify-Music/App@main/screenshots/library_artists.png",
-        "https://cdn.jsdelivr.net/gh/Jellify-Music/App@main/screenshots/library_albums.PNG",
-        "https://cdn.jsdelivr.net/gh/Jellify-Music/App@main/screenshots/library_downloaded_tracks.PNG",
-        "https://cdn.jsdelivr.net/gh/Jellify-Music/App@main/screenshots/artist.png"
+        "https://cdn.jsdelivr.net/gh/Jellify-Music/App@main/screenshots/2.0.0/iphone/01_home.png",
+        "https://cdn.jsdelivr.net/gh/Jellify-Music/App@main/screenshots/2.0.0/android/01_home.png",
+        "https://cdn.jsdelivr.net/gh/Jellify-Music/App@main/screenshots/2.0.0/iphone/02_player.png",
+        "https://cdn.jsdelivr.net/gh/Jellify-Music/App@main/screenshots/2.0.0/android/02_player.png",
+        "https://cdn.jsdelivr.net/gh/Jellify-Music/App@main/screenshots/2.0.0/iphone/03_player_queue.png"
       ],
       "versions": [
         {
@@ -13216,10 +13216,10 @@
       "versions": [
         {
           "version": "1.0.0",
-          "date": "2026-12-21T04:13:32Z",
+          "date": "2026-12-22T03:13:32Z",
           "localizedDescription": "",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1551/Non-Jailbroken.ipa",
-          "size": 146460189,
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1570/Non-Jailbroken.ipa",
+          "size": 146540155,
           "minOSVersion": "17.0"
         }
       ],
@@ -13683,11 +13683,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.20.605",
-          "date": "2026-12-21T20:27:30Z",
-          "localizedDescription": "Vivarium Reader 2.20.605 from run 50890281110, commit a16147f. Unsigned: install it with FlareStore (the source https://vivarium-personal.pages.dev/flarestore.json), or with Sideloadly from a computer.",
-          "downloadURL": "https://github.com/PossiblyPengu/Vivarium-Reader/releases/download/v2.20.605/Vivarium.ipa",
-          "size": 32479469,
+          "version": "2.20.606",
+          "date": "2026-12-21T22:46:47Z",
+          "localizedDescription": "Vivarium Reader 2.20.606 from run 50916593536, commit b9f71b2. Unsigned: install it with FlareStore (the source https://vivarium-personal.pages.dev/flarestore.json), or with Sideloadly from a computer.",
+          "downloadURL": "https://github.com/PossiblyPengu/Vivarium-Reader/releases/download/v2.20.606/Vivarium.ipa",
+          "size": 32479462,
           "minOSVersion": "17.0"
         }
       ],
