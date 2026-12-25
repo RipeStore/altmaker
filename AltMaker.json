@@ -10,8 +10,8 @@
   "tintColor": "#6156e2",
   "featuredApps": [
     "com.willfaust.madeora",
-    "com.juananzzz.resonus",
-    "org.omarchy.flux.ios"
+    "com.felix.rustradar",
+    "com.handtracker.app"
   ],
   "apps": [
     {
@@ -1647,10 +1647,10 @@
       "versions": [
         {
           "version": "1.1.0",
-          "date": "2026-12-24T11:54:34Z",
-          "localizedDescription": "Built from e789895 on main. Windows: HandTracker--portable.exe (no install). Mac: HandTracker--mac-arm64.dmg (Apple silicon) or HandTracker--mac-x64.dmg (Intel); the first time, open it from System Settings → Privacy \u0026 Security → Open Anyway. Linux: hand-tracker_amd64.deb (sudo apt install ./hand-trackeramd64.deb). Raspberry Pi 4/5 and other 64-bit ARM Linux: hand-trackerarm64.deb. Android: HandTracker-.apk (HandTracker32-.apk for phones and tablets that run only 32-bit apps). iPhone and iPad: HandTracker--ios-unsigned.ipa, installed with Sideloadly or AltStore and your Apple ID (re-install every 7 days with a free Apple ID). Chrome (the hand mouse for web pages): HandTracker--chrome-extension.zip, unzipped and loaded in chrome://extensions with Developer mode on (Load unpacked). Apps of their own, for each of these the same way: Hand Mouse (the hand mouse alone): HandMouse-; Remote Recording (controlling camera rigs, or being one): RemoteRecording-; Recording Converter (opening and converting recordings and videos): RecordingConverter-; 3D Models (building 3D models of small objects from pictures, looking around them, saving them in other formats): 3DModels-; Plant \u0026 Fungus Namer (a beta: naming plants and fungi of North America with the camera, or in a photo or video): PlantFungusNamer-; Cluster (your Raspberry Pis in one place: health, camera rigs, updates; each Pi joins with cluster/setup.sh): Cluster- (Windows, Mac, Linux, Android, iPhone; PiCluster-.apk and .ipa are the same, for phones whose Cluster app is from before its rename; Cluster32-.apk for Android phones and tablets that run only 32-bit apps); on Linux hand-mouse.deb, remote-recording_.deb, recording-converter_.deb, 3d-models_.deb, plant-fungus-namer_.deb and hand-tracker-cluster_.deb.",
+          "date": "2026-12-24T23:12:24Z",
+          "localizedDescription": "Built from 6d10d9d on main. Windows: HandTracker--portable.exe (no install). Mac: HandTracker--mac-arm64.dmg (Apple silicon) or HandTracker--mac-x64.dmg (Intel); the first time, open it from System Settings → Privacy \u0026 Security → Open Anyway. Linux: hand-tracker_amd64.deb (sudo apt install ./hand-trackeramd64.deb). Raspberry Pi 4/5 and other 64-bit ARM Linux: hand-trackerarm64.deb. Android: HandTracker-.apk (HandTracker32-.apk for phones and tablets that run only 32-bit apps). iPhone and iPad: HandTracker--ios-unsigned.ipa, installed with Sideloadly or AltStore and your Apple ID (re-install every 7 days with a free Apple ID). Chrome (the hand mouse for web pages): HandTracker--chrome-extension.zip, unzipped and loaded in chrome://extensions with Developer mode on (Load unpacked). Apps of their own, for each of these the same way: Hand Mouse (the hand mouse alone): HandMouse-; Remote Recording (controlling camera rigs, or being one): RemoteRecording-; Recording Converter (opening and converting recordings and videos): RecordingConverter-; 3D Models (building 3D models of small objects from pictures, looking around them, saving them in other formats): 3DModels-; Plant \u0026 Fungus Namer (a beta: naming plants and fungi of North America with the camera, or in a photo or video): PlantFungusNamer-; Cluster (your Raspberry Pis in one place: health, camera rigs, updates; each Pi joins with cluster/setup.sh): Cluster- (Windows, Mac, Linux, Android, iPhone; PiCluster-.apk and .ipa are the same, for phones whose Cluster app is from before its rename; Cluster32-.apk for Android phones and tablets that run only 32-bit apps); on Linux hand-mouse.deb, remote-recording_.deb, recording-converter_.deb, 3d-models_.deb, plant-fungus-namer_.deb and hand-tracker-cluster_.deb.",
           "downloadURL": "https://github.com/alexandermulholland92/hand-tracker/releases/download/latest-build/HandMouse-1.1.0-ios-unsigned.ipa",
-          "size": 18629182,
+          "size": 18638232,
           "minOSVersion": "15.0"
         }
       ],
@@ -2186,22 +2186,22 @@
     {
       "name": "conduit",
       "bundleIdentifier": "media.conduit.mobile",
-      "developerName": "davidvanderklay",
+      "developerName": "conduit-media",
       "subtitle": "Self-hosted film and TV app for Stremio add-ons, with shared household profiles and watch progress. Web, native desktop, Android, iOS, and experimental Android TV",
       "localizedDescription": "Conduit:\n\nA self-hosted film and television app built around Stremio-compatible add-ons. Share household profiles, libraries, and watch progress across your devices. Clients fetch catalogs and media directly from add-ons and sources.\n\nContribute · Ask a question.\n\nPlatform status:\n\nPre-release software. Keep profile exports and database backups.\n\nHelp build Conduit:\n\nCode, documentation, reproducible bug reports, and device testing are welcome.\n\nand comment before starting.\n\n• Read the contribution guide and development setup.\n• Use Discussions for questions, ideas, and device test results.\n\nWhat Conduit does:\n\n• Shared household profiles with independent libraries and watch history.\n• Stremio-compatible catalogs, metadata, streams, and subtitles.\n• Add-ons shared between profiles, by linking to another profile or copying from it.\n• Web client, and a native desktop app for Windows, macOS, and Linux.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/media.conduit.mobile.png",
       "tintColor": "#d69f11",
       "category": "entertainment",
       "screenshotURLs": [
-        "https://cdn.jsdelivr.net/gh/davidvanderklay/conduit@main/docs/assets/screenshots/desktop-home.jpg"
+        "https://cdn.jsdelivr.net/gh/conduit-media/conduit@main/docs/assets/screenshots/desktop-home.jpg"
       ],
       "versions": [
         {
           "version": "0.1.7",
-          "date": "2026-12-24T14:21:54Z",
-          "localizedDescription": "ios 0.1.7-nightly.20261224.98:\n\n• fix(mobile): give slow torrents time to start (#515) (37551f608).\n\n• feat(mobile): notify about new episodes (#516) (9767c80ea).\n\n• feat: age limits for profiles (#512) (42fdb0b46).\n• feat: play a trailer for the title you stay on (#513) (6b21ed9be).\n• feat: add franchises, people and networks to collections (#511) (bb2c447b3).\n• feat: show ratings on posters and a large title on Home (#510) (950c50f60).\n• feat: look titles up on TMDB when the server has a token (#509) (10398e8c5).\n• feat: profile PINs and a parental PIN (#506) (d546884d7).\n• feat: put your own collections on Home (#503) (14cfd255a).\n\nChanges since ios/v0.1.7-nightly.20261224.97.",
-          "downloadURL": "https://github.com/davidvanderklay/conduit/releases/download/ios/v0.1.7-nightly.20261224.98/conduit-0.1.7-nightly.20261224.98-ios-unsigned.ipa",
-          "size": 47630534,
+          "date": "2026-12-24T22:37:20Z",
+          "localizedDescription": "ios 0.1.7-nightly.20261224.100:\n\n• feat(mobile): give dialogs and forms conduit's own look (#517) (05547ce41).\n\nChanges since ios/v0.1.7-nightly.20261224.98.",
+          "downloadURL": "https://github.com/conduit-media/conduit/releases/download/ios/v0.1.7-nightly.20261224.100/conduit-0.1.7-nightly.20261224.100-ios-unsigned.ipa",
+          "size": 47555289,
           "minOSVersion": "15.0"
         }
       ],
@@ -2704,11 +2704,11 @@
       ],
       "versions": [
         {
-          "version": "0.9.13",
-          "date": "2026-12-22T01:38:21Z",
-          "localizedDescription": "Update:\n\nEvery version: CHANGELOG.md.\n\nThe apps aren't signed by Apple or Microsoft yet: on a Mac, right-click → Open the first time; on Windows, More info → Run anyway.",
-          "downloadURL": "https://github.com/ravifrancesco/netfish/releases/download/v0.9.13/Netfish-ios.ipa",
-          "size": 4711452,
+          "version": "0.9.14",
+          "date": "2026-12-24T22:42:49Z",
+          "localizedDescription": "New:\n\n• Samsung TVs from 2020 and 2021: they get their own version of the interface, made for their older browser (it was a blank page). Films, skipping, channels and the remote work as on newer ones.\n• Text size (Settings): small, medium or large, for the menus and pages on each device.\n\nChanged:\n\n• The Samsung app is signed: a 2020 TV refused it with a certificate error.\n\nFixed:\n\n• Films stuck loading on a 2020 Samsung TV: its video player doesn't pass on the sign-in, so Samsung and LG TVs now get a link of their own for each title, as Chromecast does.\n• TV mode: the ring around tabs (the channels' days, Movies, Shows, Activity), a channel's name in the guide and titles in the storage list was cut off.\n• The profile picture at the top right was squeezed inside its button.\n• LOG_LEVEL=debug no longer writes the token in a Chromecast's links.\n\nUpdate:\n\n• Samsung app: only on TVs from 2020 and 2021.\n\nEvery version: CHANGELOG.md.\n\nThe apps aren't signed by Apple or Microsoft yet: on a Mac, right-click → Open the first time; on Windows, More info → Run anyway.",
+          "downloadURL": "https://github.com/ravifrancesco/netfish/releases/download/v0.9.14/Netfish-ios.ipa",
+          "size": 4711723,
           "minOSVersion": "16.0"
         }
       ],
@@ -3068,11 +3068,11 @@
       "category": "games",
       "versions": [
         {
-          "version": "1.7.5",
-          "date": "2026-08-15T12:02:44Z",
-          "localizedDescription": "Note: saved games from 1.6 release can be loaded in 1.7.\n\n• Player Changelog: 1.7.4 -\u003e 1.7.5.\n• Full Changelog: https://github.com/vcmi/vcmi/compare/1.7.4.1.7.5",
-          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.7.5/VCMI-iOS.ipa",
-          "size": 28187923,
+          "version": "1.8.0",
+          "date": "2026-12-24T19:37:40Z",
+          "localizedDescription": "Note: saved games from 1.7 release can be loaded in 1.8.\n\n• Player Changelog: 1.7.5 -\u003e 1.8.0.\n• Full Changelog: https://github.com/vcmi/vcmi/compare/1.7.5.1.8.0",
+          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.8.0/VCMI-iOS.ipa",
+          "size": 33501373,
           "minOSVersion": "12.0"
         }
       ],
@@ -3375,11 +3375,11 @@
       ],
       "versions": [
         {
-          "version": "0.1.89",
-          "date": "2026-12-24T09:18:42Z",
-          "localizedDescription": "Added:\n\n• Ruby, Sapphire, FireRed, LeafGreen and Emerald start games from the launcher once Settings \u003e Advanced \u003e Dev cartridges is on. The title screen, the opening speech, the field and its scripts, battles, the bag, party, PC, Pokédex, shops and saves run from your own cartridge, and so do the Safari Zones, Game Corners, Pokéblocks, the VS Seeker, the Teachy TV, the Trainer Tower and the Battle Towers. Secret bases and their decorations, the TV programmes, the Lilycove ladies and the old men of Mauville play too. They are experimental: a script has played all five to their credits, but nobody has by hand yet. Keep a second save slot.\n• Emerald's Battle Frontier runs with its seven facilities, their Frontier Brains, the apprentices who ask for advice and the three Battle Tents, and so does Trainer Hill. Pokémon Contests run in all of Hoenn, from the reception desk to the portraits in the museum. The ferry to the Sevii Islands, the cable car up Mt. Chimney and the S.S. Anne's departure are shown, and L and R open FireRed and LeafGreen's HELP system. Not there yet: link and wireless play.\n\nUpdating this release:\n\n• Reimport Generation 3 cartridges: their caches now hold the art, sound and tables the games need. Game Boy and Game Boy Color imports remain compatible, and saves are preserved.\n\nWhich file:\n\nEvery download is one file. sha256sums.txt covers all of them.\n\nFirst launch:\n\n• Windows may show a blue \"Windows protected your PC\" box, because the build is not signed by a paid certificate. Click More info, then Run anyway.\n• macOS: the app is ad-hoc signed and not notarized, so double-clicking it is refused. Right-click the app, choose Open, then Open again. Only the first launch needs this.\n• Linux: chmod +x pokerecomp-0.1.89-linux-x86_64 and run it.\n• Android: your phone will ask you to allow installing from this source.\n• Switch: extract the zip at the root of your microSD, so the file lands at switch/pokerecomp.nro, and launch pokerecomp from the homebrew menu. It needs a console that already runs homebrew; nothing here installs one.\n\nUpdating:\n\nThe launcher's about page tells you when a newer release exists. It does not install it: download the new file and replace the old one. Your saves are kept separately and survive it, on every platform.",
-          "downloadURL": "https://github.com/Decryptu/pokerecomp/releases/download/v0.1.89/pokerecomp-0.1.89-ios.ipa",
-          "size": 29619899,
+          "version": "0.1.90",
+          "date": "2026-12-24T22:38:54Z",
+          "localizedDescription": "Added:\n\n• Ruby, Sapphire, FireRed, LeafGreen and Emerald cartridge saves import into a slot, and export back into a copy of your cartridge's own .sav. A save from another game is refused by name.\n• The new-slot form offers Import .sav for every generation.\n\nChanged:\n\n• Foggy and underwater maps in Generation 3 draw about twenty times faster, and maps with rotating gates are faster too.\n• Generation 3 colour blends, fades and the opening scenes follow the cartridges much more closely.\n\nFixed:\n\n• Many Generation 3 battle details now match the real games: the opponent's choice between equally good moves, Ruby's badge boosts, Thrash, Encore, Quick Claw, friendship gains, the toxic counter after a switch, Pursuit's PP, and Mew's and Deoxys' obedience.\n• Generation 3 maps show their cave transitions, FireRed's area pictures and the rotating gates, and Dewford Gym has the right light.\n• Ruby lets Latios roam, as on the cartridge, instead of Latias. Pokédex pictures no longer come out shiny, and a caught Pokémon is shown alone.\n• Several wrong Generation 3 texts, wild encounters repeating on FireRed and LeafGreen, and Battle Frontier rooms entered right after loading a save.\n\nGeneration 3 stays experimental, behind Settings \u003e Advanced \u003e Dev cartridges: nobody has played it through by hand yet, so keep a second save slot. Not there yet: link and wireless play.\n\nUpdating this release:\n\n• Reimport every cartridge, Game Boy and Game Boy Color ones included: the cache format changed. Saves are preserved.\n\nWhich file:\n\nEvery download is one file. sha256sums.txt covers all of them.\n\nFirst launch:\n\n• Windows may show a blue \"Windows protected your PC\" box, because the build is not signed by a paid certificate. Click More info, then Run anyway.\n• macOS: the app is ad-hoc signed and not notarized, so double-clicking it is refused. Right-click the app, choose Open, then Open again. Only the first launch needs this.\n• Linux: chmod +x pokerecomp-0.1.90-linux-x86_64 and run it.\n• Android: your phone will ask you to allow installing from this source.\n• Switch: extract the zip at the root of your microSD, so the file lands at switch/pokerecomp.nro, and launch pokerecomp from the homebrew menu. It needs a console that already runs homebrew; nothing here installs one.\n\nUpdating:\n\nThe launcher's about page tells you when a newer release exists. It does not install it: download the new file and replace the old one. Your saves are kept separately and survive it, on every platform.",
+          "downloadURL": "https://github.com/Decryptu/pokerecomp/releases/download/v0.1.90/pokerecomp-0.1.90-ios.ipa",
+          "size": 29855406,
           "minOSVersion": "15.0"
         }
       ],
@@ -3536,8 +3536,7 @@
         "https://cdn.jsdelivr.net/gh/NekoSurf/NekoSurf@aa8d2cc5c5e7ce6362ee1378d2f6e93ba3e9c45f/release_images/offline-gallery.jpg",
         "https://cdn.jsdelivr.net/gh/NekoSurf/NekoSurf@57520b8a5099bee947dc333c28bbec971b225796/release_images/offline-gallery.jpg",
         "https://cdn.jsdelivr.net/gh/NekoSurf/NekoSurf@e453db0ae1e7f9a59bd4f41622fc82005abf7667/release_images/offline-gallery.jpg",
-        "https://cdn.jsdelivr.net/gh/NekoSurf/NekoSurf@4b87ba5d91a327581891eb1e4aeef1bc0de160a8/release_images/offline-gallery.jpg",
-        "https://cdn.jsdelivr.net/gh/NekoSurf/NekoSurf@bde2f32e177220b9f5813340185f753b03e66cc1/release_images/offline-gallery.jpg"
+        "https://cdn.jsdelivr.net/gh/NekoSurf/NekoSurf@4b87ba5d91a327581891eb1e4aeef1bc0de160a8/release_images/offline-gallery.jpg"
       ],
       "versions": [
         {
@@ -3777,11 +3776,11 @@
       "category": "other",
       "versions": [
         {
-          "version": "1.0.8",
-          "date": "2026-12-24T05:25:39Z",
+          "version": "1.0.9",
+          "date": "2026-12-24T23:25:31Z",
           "localizedDescription": "Installed copies update to this version automatically the next time they open.",
-          "downloadURL": "https://github.com/felixgoff/RustRadar/releases/download/v1.0.8/RustRadar_1.0.8.ipa",
-          "size": 38566328,
+          "downloadURL": "https://github.com/felixgoff/RustRadar/releases/download/v1.0.9/RustRadar_1.0.9.ipa",
+          "size": 37786053,
           "minOSVersion": "15.0"
         }
       ],
@@ -4509,7 +4508,7 @@
       "subtitle": "Altstore source and website for Apollo for Reddit (with ImprovedCustomApi)",
       "localizedDescription": "Apollo for Reddit with Apollo-Reborn:\n\nThis AltStore source distributes Apollo for Reddit (Christian Selig) powered by the Apollo-Reborn tweak.\n\nAvailable Sources:\n\nStandard and No Extensions keep Apollo's classic UIKit appearance, including the bottom-tab swipe-back gesture. The GLASS variants opt into the iOS 26 Liquid Glass redesign and bundle the Liquid Glass alternate-icon catalog — pick these only on iOS 26+.\n\nWebsite:\n\nThis project is not affiliated with Apollo or Christian Selig.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.christianselig.Apollo.png",
-      "tintColor": "#cca87a",
+      "tintColor": "#7b63d9",
       "category": "social",
       "screenshotURLs": [
         "https://cdn.jsdelivr.net/gh/Apollo-Reborn/Apollo-Reborn@main/img/settings.jpg",
@@ -4521,10 +4520,10 @@
       "versions": [
         {
           "version": "1.15.11",
-          "date": "2026-12-14T12:11:18Z",
-          "localizedDescription": "These IPAs are the official Apollo-Reborn builds, re-hosted here so this long-standing AltStore source keeps working for existing users. Apollo-Reborn also runs its own website and sources at https://apolloreborn.app\n\nFeatures:\n\n• Ship two IPAs, Apollo Reborn and Apollo Reborn No Extensions, in place of six: they're the former GLASS builds under new names and install on the same iOS versions as before (#1878: @IllIIllIllIllII).\n\n• Every source you already use, including Standard, No Extensions and GLASS Icons, now installs the matching build and updates it in place.\n• Updating from the Standard build on iOS 26 or 27 turns Liquid Glass on; switch back to the classic look under Settings → Apollo Reborn → Interface → Appearance. Below iOS 26 nothing changes, and the iPhone Duo always uses Liquid Glass.\n\n• Add Holiday extras under Settings → Apollo Reborn → Interface → Special, all off by default: Snowfall across the app, Snow on Tab Bar, and Holiday Tab Icons (a gift for Posts, a stocking for Inbox, a snowman for the profile, a candy-cane magnifier for Search and a wreath for Settings) (#1896: @IllIIllIllIllII).\n\n• Feed Shortcuts gets a Holiday Icon Style: a gingerbread house for Home, a shooting star for Popular, stacked presents for All and a checked list for Moderator.\n• Taps go straight through the snow, and it pauses for fullscreen media, Low Power Mode and Reduce Motion.\n\n• Add eight Christmas app icons: 8-Bit Noel, Frostbite and Silent Night in Helios, and Fossil Noel, Sleigh Ride, Polar Lights, North Pole and Special Delivery in Apollo Classics, with new covers for both packs (#1893: @IllIIllIllIllII).\n\n• All eight join the Christmas Daily Spotlight, which now has 15 icons.\n\n• Mark new settings with a blue dot, along with every row on the way to them, until you tap the row once (#1888: @IllIIllIllIllII).\n\n• Open in Browser keeps the old flow and stops asking. You aren't asked if you've already set Polls yourself, when signed out, or on a poll that's ended or that you've voted in.\n\n• Bring Profile Picture Tab Icon and Icon-Only Tab Bar to the iPad on Liquid Glass, with the tabs at the top or the bottom, and hide the top tabs along with the header when Hide Header on Scroll is on (#1870: @IllIIllIllIllII).\n\n• The bottom tabs are now the same bar as on iPhone, so Hide Style (Fade, Down and Minimize on iPad), badges and Swipe Tab Bar to Navigate work as they do there; a Left or Right Hide Style from an iPhone backup becomes Minimize.\n• The selected top tab takes your theme's accent instead of system blue.\n\n• Feed \u0026 Comments stays the default and works as before.\n• Link Posts picks Load Automatically or Tap to Load, and Apollo's Always Use Reader Mode opens link pages in Reader there too.\n\nFixes:\n\n• Fix a crash when you tap a comment just as the list changes, and one on the next keystroke after picking a u/ or r/ suggestion in the composer (#1849: @icpryde).\n\n• Pictures in a comment no longer get an extra \"Image\" link under them.\n\n• Open the same hold menu on a feed video or GIF as inside its post (Copy Link, Save Video or Save GIF, Share), and copy or share the post's v.redd.it link instead of a silent playback file (#1879: @IllIIllIllIllII).\n\n• In Gallery View, holding a picture right after closing its menu opens the menu again, instead of nothing for a second or two.\n\n• Play videos in comments and in a post's text on their own when inline autoplay is set to Always, instead of them staying paused behind a play button, and give them the post video's hold menu with Save Video (#1895: @IllIIllIllIllII).\n\n• Inline Media Settings' Autoplay Inline GIFs is now Autoplay GIFs \u0026 Videos and keeps your choice.\n\n• Unmute the video playing in the feed or at the top of a post when you press a volume button, as the fullscreen viewer does, instead of the press only changing the volume (#1885: @icpryde).\n\n• The video stays muted while another app is playing audio or the Picture in Picture card is playing with sound.\n\n• Zoom Gallery View out when your first finger lands near the left edge, instead of the pinch starting a swipe back to the feed (#1852: @IllIIllIllIllII).\n• Highlight a held post or comment in the color for Apollo's own light or dark mode with a custom theme, instead of the other mode's color when Apollo's mode doesn't match the iPhone's (#1865: @IllIIllIllIllII).\n• Check For You in Home's classic Sort by… menu while it's your Home feed, instead of Best (#1850: @IllIIllIllIllII).\n• Say someone's Posts may be hidden by them when their profile shows none, as Comments already does, instead of \"No submitted posts\", which read like a failed load (#1864: @icpryde).\n\n• Keep the optional text on one-photo posts when Media Upload Host is Image Chest, instead of posting just the photo (#1886: @IllIIllIllIllII).\n• Play GIFs and videos in posts and the feed again with iPad Layout on, instead of a GIF at the top of a post staying on its blurred preview and feed videos never starting (#1848: @icpryde).\n• Keep the system Picture in Picture window playing when you swipe home from a fullscreen video with Autoplay GIFs/Videos on, instead of it closing a second or two later (#1859: @cachrisman).\n• Keep feed GIFs and videos loading while one of them is slow or stuck, instead of the others sitting on their still frame behind it, and stop the feed briefly stalling while a video's size loads (#1728: @Thetromboneman1).\n• Keep the tabs when you turn on iPad Layout with Tab Bar Position set to Bottom: iPad Layout shows them at the top, and Bottom comes back when you turn iPad Layout off (#1868: @IllIIllIllIllII).\n• Keep the page title and buttons below the tabs with iPad Layout in portrait, instead of behind them (#1867: @IllIIllIllIllII).\n• Show a search button on the iPad's Search tab when the tabs are at the top, which swaps the tabs for the search field, instead of the field sitting under the tabs or taking a row of its own (#1869: @IllIIllIllIllII).\n• Fill the landscape screen with Gallery View on the open iPhone Duo: the Feed Sidebar slides away while it's open, and Gallery's Back, filter and sort buttons move to the top bar instead of covering the grid (#1851: @IllIIllIllIllII).\n• Lay out Community Highlights in the Focused feed's column on the unfolded iPhone Duo, instead of the carousel spanning the whole width beside narrower posts (#1876: @IllIIllIllIllII).\n\n• Move a profile's ••• and Accounts buttons below the status icons on the open iPhone Duo in landscape, so a Live Activity no longer covers ••• and stops it working (#1853: @IllIIllIllIllII).\n• Shorten a thread's title with \"…\" when a Live Activity pushes the buttons toward it on the unfolded iPhone Duo, instead of the title running under them, and keep the title still while a thread opens on Liquid Glass (#1882: @IllIIllIllIllII).\n• Show each section's own note in Interface settings on the iPhone Duo after switching tabs or rotating, instead of the Tab Bar note drawn over Menus (#1873: @IllIIllIllIllII).",
-          "downloadURL": "https://github.com/Balackburn/Apollo/releases/download/v1.15.11_4.2.1/Apollo-Reborn-4.2.1.ipa",
-          "size": 136008597,
+          "date": "2026-12-24T22:27:03Z",
+          "localizedDescription": "These IPAs are the official Apollo-Reborn builds, re-hosted here so this long-standing AltStore source keeps working for existing users. Apollo-Reborn also runs its own website and sources at https://apolloreborn.app\n\nFeatures:\n\n• Put the Holiday extras on one page under Settings → Appearance → Theme Manager → Reborn Themes → Holiday, with a Holiday Theme switch for all of them and a Snowfall slider for how much snow falls (#1936: @icpryde).\n\n• The slider's middle is today's amount and the right end is four times that; dragging it all the way left turns Snowfall off.\n\n• Show Apollo in your iPhone's language, or in another one you pick under Settings → Apollo Reborn → Language: its own screens, the Apollo Reborn settings, menus, alerts and what VoiceOver reads (#1961: @icpryde).\n\n• Simplified and Traditional Chinese, Japanese, Korean, German, Spanish, French, Italian, Dutch, Polish, Portuguese (Brazil) and Russian are included, and Google translates 34 more when you pick one.\n• Posts, comments and names stay as they are; translating posts is still under Settings → General → Translation.\n\n• Play YouTube videos right in the post: Settings → General → Open in App → YouTube is now a choice of Off, YouTube App, Classic Player or Play in Post, and yours stays as it was until you change it (#1965: @icpryde).\n\n• The video moves to the top of the page when you open the comments, and to the Picture in Picture card when you scroll past it there with In-App PiP on.\n• Open in YouTube, on the post, the card and in the fullscreen player's menu, carries on from the same second.\n\n• Open the Picture in Picture card from any feed video with In-App PiP on: hold the video and pick Picture in Picture, or tap the PiP button in the fullscreen player, which now also shows with autoplay on and in compact feeds (#1927: @cachrisman, @icpryde).\n\n• The card keeps playing while you scroll and open other posts, and goes back into its own post when you scroll to it.\n• Settings → General → Picture-in-Picture gets Return Video to Post, When Another Video Gets Sound and Unmute When Opened.\n• With Enable PiP When Leaving App on, YouTube videos can play in the system's PiP window too.\n\n• Add Anime Lookup under Settings → Apollo Reborn → Anime Lookup, off by default: Look Up Anime in a post's ••• menu finds the series the post is about, so you can add it to your AniList, MyAnimeList or Kitsu list or open it there (#1939: @icpryde).\n\n• Links to a series on AniList, MyAnimeList, Kitsu or AniDB open the same sheet, whichever of the trackers your list is on. Looking a series up needs no account.\n\n• Show Outside Apollo, off by default, lists your tabs in the Dynamic Island and on the Lock Screen while you're in another app (iOS 17 and a build with extensions).\n\n• Press and hold •••, Sort and the other menu buttons in the navigation bar, or the feed title, and slide to an option before letting go, the way iOS menus work, instead of the menu opening only once you lift your finger (#1921: @icpryde).\n\n• Add a Search Bars setting under Settings → Apollo Reborn → Interface → Display \u0026 Navigation on Liquid Glass: keep the search field under feed titles and Find in Comments in threads (On), hide them until you pull down (Hidden), or turn them Off (#1899: @IllIIllIllIllII, @Dragooon).\n\n• With Off, ••• → Find in Comments still opens a search bar for that one search, and Settings' own search field hides like Hidden instead.\n\n• Add Customize Editor Toolbar under Settings → Apollo Reborn → Interface: put the buttons above the keyboard in any order and hide the ones you never use (#1952: @icpryde).\n\n• With Liquid Glass off, choose which buttons sit in the row and which go in the ••• menu.\n\n• Translate your own comment or post title before posting, with a Translate button above the keyboard and Translate To… in the title's edit menu (iOS 16 and later); turn it off or pick the engine under Settings → General → Translation → Composer (#1949: @icpryde).\n• Cap the iPhone Duo side rail's Back button and its trophy and ••• pill with Snow on Tab Bar too; the caps follow the buttons through presses, menus and folds (#1905: @IllIIllIllIllII).\n\nFixes:\n\n• Fix a crash when tapping a comment to collapse it, which could happen with the same post open twice (#1964: @icpryde).\n\n• Show the GIF in a comment you just posted right away, instead of only its caption until a pull to refresh (#1938: @icpryde).\n• Look up deleted comments only in the posts you ask for: the setting is now Off or On, and On adds Show Deleted Comments to a post's ••• menu. Always Show is gone, and anyone using it moves to On (#1955: @icpryde).\n\n• When the archive behind it is down, Apollo says so. With Tap to Show on, one tap opens a hidden comment instead of two, and reopening a post no longer leaves blank rows.\n\n• Keep a spoiler you've revealed showing in Share as Image, the hold preview and Select Text, instead of it coming back as a SPOILER pill there (#1890: @Thetromboneman1).\n• Stop the feed freezing for a moment each time more posts load, a freeze that grew the further you scrolled and could make a tap to stop the feed land late (#1926: @icpryde).\n• Smooth out jerky scrolling with Profile Picture Tab Icon on: the tab's picture was redrawn for every new author that scrolled by (#1957: @icpryde).\n• Stop the picture freezing for a second or two at the start of a video on very fast connections (#1963: @icpryde).\n• Keep a video playing after you scrub it when the controls appear mid-slide, instead of it staying paused (#1954: @icpryde).\n\n• Play streamain goal clips from r/soccer in the feed again, and add streamff.top (#1968: @icpryde).\n• Stop the feed showing through for a moment while a YouTube video opens in the classic player, and mark a post read when its X link opens through Nitter or in another app (#1965: @icpryde).\n• Unmute the video in Gallery View's viewer and in the iPhone Duo's post column with a volume button, as the feed and the fullscreen viewer already do (#1932: @icpryde).\n\n• Show the lock from the first frame when you come back to Apollo the first time after turning on Lock with Face ID \u0026 Passcode, instead of the feed showing for a moment (#1931: @icpryde).\n• Spread NSFW posts through r/all with All+ on, instead of an occasional run of dozens in a row when one post on a page ranked far below the rest (#1933: @icpryde).\n\n• Dim read post titles in every Theme Gallery theme, so you can tell read posts from unread ones; in 65 of the 100 theme modes they looked almost the same (#1900: @icpryde).\n• Clear the blue dots on new app icons once you've opened their pack, and stop iOS's \"You have changed the icon\" message after every update on some sideloaded installs (#1948: @icpryde).\n• Wrap long limit titles in Settings clear of their value on narrow screens or with larger text, and close the keyboard on a tap outside the field (#1940: @icpryde, @AcornElf).\n• Forget a post's comment count when you remove it from Recently Read or clear the list, instead of the post still showing a \"+N\" new comments bubble in feeds and \"N New\" in its thread (#1945: @IllIIllIllIllII).\n• Pause Snowfall while the photo picker, the Files picker or the share sheet is open, so taps work in them again on a device, such as picking a photo, saving a backup or sending from Messages (#1902, #1915, #1944: @IllIIllIllIllII, @EricKirschenmann).\n\n• It pauses over Gallery View too, and over a photo opened full screen from the iPhone Duo's Post \u0026 Comments.\n\n• A \"more replies\" row that fails to load tries once more instead of staying put until a pull to refresh.\n\n• Hide the tab bar on the first scroll down from the top with Hide Bars on Scroll set to Left or Right, instead of it staying up after you go Back (#1920: @IllIIllIllIllII).\n• Stop comments and post text flashing on the Mac when Apollo's window gains or loses focus (#1956: @icpryde).\n• Stop blocked analytics from keeping Apollo running after you leave it, and from slowly using more memory while it's open (#1962: @icpryde).\n• Keep your place in a thread's comments when you fold or unfold the iPhone Duo, instead of the first fold jumping to the top of the thread and later unfolds moving it a few lines (#1925: @icpryde).\n• Keep your place in the feed on the folded iPhone Duo when you leave Apollo and come back, instead of it landing a few posts higher or lower each time (#1942: @Tokahiro).\n• Bring the tab names back when Icon-Only Tab Bar is turned off on the iPhone Duo after the side rail has shown, even while the bar is minimized (#1919: @IllIIllIllIllII).\n• Keep Back's glass bubble in the iPhone Duo's side rail after a menu or a scroll with Collapse Navigation Actions on (#1918: @IllIIllIllIllII).\n\n• Fix Icon-Only Tab Bar on the iPad with Liquid Glass off or on iPadOS 18: the icons are whole and evenly spaced, and turning it off brings the tab names back (#1922: @icpryde).",
+          "downloadURL": "https://github.com/Balackburn/Apollo/releases/download/v1.15.11_4.3.0/Apollo-Reborn-4.3.0-NOEXTENSIONS.ipa",
+          "size": 128107798,
           "minOSVersion": "15.0"
         }
       ],
@@ -7044,11 +7043,11 @@
       ],
       "versions": [
         {
-          "version": "1.4.0",
-          "date": "2026-12-02T16:06:13Z",
-          "localizedDescription": "Features:\n\n• Add iPhone Duo support and screenshots (1674165a).\n• Add in-app updates for side loaded APKs (ef74c429).\n• Add floating mini-player that keeps playing while you browse (#272) (#370) (431c1516).\n• Play MKV in the web build with Mediabunny (ccf33deb).\n• Add DTS and TrueHD support to WASM build (5c6a2d1c).\n• Play in-progress recordings from the start, with resume (#373) (2cf4c7f4).\n• portable Linux packages (ZIP, AppImage, deb, Flatpak) with pinned libmpv (#381) (bc50f134).\n• Favorite button on movie and series detail pages (#376) (4029d0cc).\n• Add mobile spotlight option (4f2fc4d6).\n• Android TV home screen: Continue Watching, \"On Now\" and Sports channels with background refresh (#382) (b580f6d5).\n• Add selectable color palette for customizing app style (#383) (194a5cb4).\n• Add custom icon packs for styled themes (adfe81ef).\n• Add scrollbar to EPG timeline (desktop) (d47c5774).\n\nBug Fixes:\n\n• keep the screen awake and auto-hide the header and labels in Multiscreen mode; fix tvOS build on Xcode 27 (#368) (ae0ff568).\n• Floating player order to ensure it loads above detail screens (b285c9df).\n• Resume playback retries from the current position (d12b372b).\n• Cross-origin image loading on WASM build (b6040c9e).\n• Live TV never starting in web build, convert live AC-3 audio (#371) (bdd91bf6).\n• use enableEdgeToEdge and clear the navigation bar on full-screen pages (0314a548).\n• keep focus in inline search while results reload (#377) (1336d5c2).\n• favorite channels, movies and series from global search (#378) (3db66b1f).\n• EPG guide data sync progress indicator (5c03352e).\n• Fill empty EPG content so it remains navigable via dpad (1113fead).\n• Android Homescreen channel registration and lib import order (bd592de4).\n\nMaintenance:\n\n• Fix desktop screen resolution for app screenshots (9ddcd355).\n• Bump Gradle and Firebase versions (37eee5c3).\n• Fix failing test case (fab6d42c).\n• Style badges (e8b88998).\n• iPhone Duo optimizations and screenshot updates (17db9277).\n\n• Flip OSD back button logic (a3808ee5).\n• Show error when unable to play format in web build (160a5301).\n\n• Add player backend diagnostics to web build (793bbcf9).\n• Optimize settings screens on mobile devices (823985aa).\n• bump the flutter-production group (#375) (ed42ec5b).\n• Ensure last row is fully focusable (8fff19b3).\n• Extend spotlight feature to integrations (73752d70).\n• Add missing hyperlink on README (#380) (77676487).\n• Ensure app icon is displayed on Android TV Channel rows (ba3f20b5).\n• Optimize Android TV Channel rows (323fe487).\n• Disable mini player on mobile (uses system PiP) (f7888ea6).\n• Update Cyberpunk theme (c1a6023f).\n• Update default theme styles to better align with projects (da50020e).\n• Update new settings to utilize m3ue overrides (bfb266b2).\n• Add some additional details and overrides to the new theme options (2e1f3353).\n• Updating theme picker and preview screen (bb7f2be3).\n• Update EPG UI test after desktop change to include scrollbar (45c9cb84).",
-          "downloadURL": "https://github.com/m3ue/m3u-tv/releases/download/v1.4.0/m3u-tv-v1.4.0-ios.ipa",
-          "size": 30896883,
+          "version": "1.5.0",
+          "date": "2026-12-24T21:36:31Z",
+          "localizedDescription": "Features:\n\n• Change channel with Up/Down on live TV (opt-in player setting) (#386) (b9611ebf).\n• Parental controls - lock categories behind a PIN (#387) (a91adb7a).\n• play the web build through M3U Web (@m3ue/web) (#399) (ee8234d3).\n• audio and subtitle tracks through M3U Web 0.3.0 (#401) (e639a54b).\n• live sports scores over live TV (#403) (ae633688).\n• subtitle style panel with live preview (fac35ca9).\n\nBug Fixes:\n\n• Flutter version pin comparing wrong version (69b6a412).\n• keep queued progress reports per item, and add HDMI surround on macOS (#402) (51a61e6d).\n• add Mute and Unmute to the tile menu (659337b7).\n• rename shadowed iterator in setSubtitleStyle (654978d5).\n\nMaintenance:\n\n• Bump build number for Android Play production build (31af192d).\n• Upgrade to Flutter 3.50.2 hotfix (6ba5464b).\n• bump the flutter-production group across 1 directory with 6 updates (#390) (6cb0c2ba).\n• bump the flutter-production group (#392) (359c621e).\n• Flutter 3.50.3, flutter-tvos 1.13.2, and tvOS Menu exit fix (#395) (ba89e36e).\n• re-pin mpv-build to f8bb2a6 and load libmpv lazily on Linux (#396) (cae49ae6).\n• bump the flutter-production group (#400) (1693ad8f).\n• Run builds to regenerate package files (d3ade409).\n• build with Flutter 3.50.4 and run the dependency canary on Linux (26f8f0d4).\n• sync the sqflite and secure storage ports to upstream (cff82f44).\n• Update tvOS lock file (cff47ab4).",
+          "downloadURL": "https://github.com/m3ue/m3u-tv/releases/download/v1.5.0/m3u-tv-v1.5.0-ios.ipa",
+          "size": 30289852,
           "minOSVersion": "15.0"
         }
       ],
@@ -7386,7 +7385,7 @@
       }
     },
     {
-      "name": "Madeira 0.3.4",
+      "name": "Madeira 0.3.6",
       "bundleIdentifier": "com.willfaust.madeora",
       "developerName": "willfaust",
       "subtitle": "Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT",
@@ -7394,13 +7393,19 @@
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.willfaust.madeora.png",
       "tintColor": "#9862a7",
       "category": "games",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/willfaust/Madeira@main/docs/assets/screenshots/library.png",
+        "https://cdn.jsdelivr.net/gh/willfaust/Madeira@main/docs/assets/screenshots/store.png",
+        "https://cdn.jsdelivr.net/gh/willfaust/Madeira@main/docs/assets/screenshots/settings.png",
+        "https://cdn.jsdelivr.net/gh/willfaust/Madeira@main/docs/assets/screenshots/search.png"
+      ],
       "versions": [
         {
-          "version": "0.3.4",
-          "date": "2026-12-24T16:41:45Z",
-          "localizedDescription": "New since 0.3.3.\n\n• When a game fails the same way twice, Madeira tries the fix it knows for that at the next start, and keeps it only if it helped. Each game has its own switch: \"Fix this game automatically\".\n• 32-bit programs made with .NET 6 or newer no longer stop at start over a missing language data file.\n\n• Controllers: buttons no longer reach the page behind an open window or question, and a steady rumble no longer stops after 30 seconds.\n• Touch and keyboard: two controls on one key no longer let go together, and holding a key on Wine Linux survives pressing another.\n• Save backups made in the first run are found by games again; removing an old version of a mod no longer takes out the new one's plugin.\n• GOG cloud saves are on again: an older save no longer replaces a newer one when the folder name differs only in capitals.\n• Xbox: a new way to read which games you own, and Xbox start-up no longer holds up the launch.\n\n• Sound that was silent before in 8-bit and 24-bit formats.\n• Many repairs for DirectX 9, 10, 11 and 12, OpenGL, 32-bit games, memory and games that hang while closing.\n• New settings for Black Ops III, Resident Evil Requiem, BeamNG.drive, Roblox Studio, PRAGMATA, SpaceEngine, Slay the Spire 2 on iPhone, and Sonic \u0026 SEGA All-Stars Racing. None has a device test on record yet.\n• New credits page.\n\nGood to know.\n\n• After Stop on the starting screen, Madeira closes itself 30 seconds later if the game is still running. Quit game already did this.\n• The build number now follows the name: 0.3.4 is build 304.\n\nBefore you install.\n\n• It installs over the version you have and uses the same app ID.\n• Game logs are sent to the Madeira team after each run. To stop that: Settings \u003e Logs \u003e Send crash reports.\n\nSource: the source zip below is the full source this build was made from. GitHub's own \"Source code\" links leave out Wine, FEX, DXMT and Madeira Dock.\n\nSource of the MIDI sound bank (TimGM6mb, GPL-2.0) with its notices: Madeira-0.3.4-soundfont-source.zip.\n\nMadeira is by Will Faust and its contributors. All credits and licences are in the app and in the source zip.\n\nWill Faust created Madeira, and none of this would be possible without him. Support him on Cash App: $willfaustcubergang.\n\nCoffees help pay for Get Help and Claude, the tools behind every build. https://buymeacoffee.com/camhawk",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.4/Madeira-0.3.4.ipa",
-          "size": 426374210,
+          "version": "0.3.6",
+          "date": "2026-12-24T23:35:44Z",
+          "localizedDescription": "New since 0.3.4 (there is no public 0.3.5: everything made for it is in here).\n\n• Christmas look on December 24 and 25: snow and lights in the Library and on the starting screen, with soft fireworks while a game starts. The snowflake button at the top of the Library changes it or turns it off.\n• On January 1 the app's spinners are small fireworks.\n• Pause in the in-game menu holds a game that has no pause of its own (not on Wine Linux).\n• With touch controls, the iPhone vibrates where a controller would.\n• Touch controls can hide when nobody uses them: \"Hide when not used\" in the in-game menu, set to Never at first.\n• When nothing can control the game, one line says where the touch controls are.\n• \"Fix this game automatically\" reads a game's log many times faster.\n• Counter-Strike 2: \"Steam's online service\" on the game's Fixes page, off until you turn it on. Read the warning there first: nobody has tried it on a device yet, and a VAC ban is permanent.\n• Batch files find the small Windows tools they call, windows that opened off the screen come back, and a folder or drive can be added on copies signed with another App ID.\n\n• Copies of a game from another store get that game's settings too.\n• Repairs for video, memory, DirectX 9, 11 and 12, and games that quit at start.\n• New or updated settings and fixes for Counter-Strike 2, Resident Evil Requiem, Escape the Backrooms, Rocket League from Epic, Heroes of Might and Magic 3 from GOG, Hades, Hades II, Dark Souls: Remastered, Dying Light, Need for Speed: The Run, Hi-Fi RUSH and more.\n\nBefore you install.\n\n• It installs over the version you have and uses the same app ID. The build number is 306.\n• Game logs are sent to the Madeira team after each run. To stop that: Settings \u003e Logs \u003e Send crash reports.\n\nSource: the source zip below is the full source this build was made from. GitHub's own \"Source code\" links leave out Wine, FEX, DXMT and Madeira Dock.\n\nSource of the MIDI sound bank (TimGM6mb, GPL-2.0) with its notices: Madeira-0.3.6-soundfont-source.zip.\n\nMadeira is by Will Faust and its contributors. All credits and licences are in the app and in the source zip.\n\nWill Faust created Madeira, and none of this would be possible without him. Support him on Cash App: $willfaustcubergang.\n\nCoffees help pay for Get Help and Claude, the tools behind every build. https://buymeacoffee.com/camhawk",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.6/Madeira-0.3.6.ipa",
+          "size": 426678915,
           "minOSVersion": "18.0"
         }
       ],
@@ -7571,17 +7576,17 @@
       "bundleIdentifier": "com.baconmania.jessi",
       "developerName": "Baconium",
       "subtitle": "JESSI (Java Edition Servers Suck on Ios) is a jailed app for ios 14+ that runs minecraft servers directly on device!",
-      "localizedDescription": "Basic Information:\n\nJESSI is an iOS app that runs Minecraft: Java Edition servers natively on iOS, targeting iOS 14+. JESSI runs on both jailed and jailbroken iOS, only requiring JIT to do so.\n\nJESSI is designed specifically to be as easy to use as possible, even if you have never hosted a Minecraft server before. The UI is simple to understand and use, making JESSI the best beginner friendly option to host a minecraft server.\n\nJESSI is still being actively developed, and plenty of more features will come. Here's a list of some of JESSI's most important features:\n\n• Ability to run minecraft servers (duh).\n\n• Automatic JIT enabler (iOS 17.4+).\n• Server memory allocation slider.\n• Easy to use server creator, with support for several server softwares.",
+      "localizedDescription": "Basic Information:\n\nJESSI is an iOS app that runs Minecraft: Java Edition servers natively on iOS, targeting iOS 14+. JESSI runs on both jailed and jailbroken iOS, only requiring JIT to do so.\n\nJESSI is designed specifically to be as easy to use as possible, even if you have never hosted a Minecraft server before. The UI is simple to understand and use, making JESSI the best beginner friendly option to host a minecraft server.\n\nJESSI is still being actively developed, and plenty of more features will come. Here's a list of some of JESSI's most important features:\n\n• Ability to run minecraft servers (duh).\n\n• Automatic JIT enabler (iOS 17.4+).\n• Automatic server backups.\n• Server memory allocation slider.\n• Easy to use server creator, with support for several server softwares.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.baconmania.jessi.png",
       "tintColor": "#806f43",
       "category": "games",
       "versions": [
         {
-          "version": "1.1.2",
-          "date": "2026-10-06T07:24:52Z",
-          "localizedDescription": "changelog:\n\n• proper jailbreak support! jailbroken users can now install JESSI via a package manager instead of having to install TrollStore/TrollStore Lite.\n• PumpkinMC support (still requires JIT).\n\n• PumpkinMC plugin permission manager.\n• JIT enabler now probes for a loopback VPN connection rather than relying on LocalDevVPN.",
-          "downloadURL": "https://github.com/Baconium/JESSI/releases/download/1.1.2/JESSI.ipa",
-          "size": 12168815,
+          "version": "1.2",
+          "date": "2026-12-24T19:53:41Z",
+          "localizedDescription": "Changelogs:\n\n• JVM's can now run in a separate process on jailed devices, so the app doesn't close after stopping a server or installing forge/neoforge.\n• Significantly improved performance by switching from Serial GC to G1GC.\n• Support for PumpkinMC and Eaglercraft.\n• Automatic server backups.\n• JESSI Pro beta (Tunneling and Cloud Backups).\n• Several bugfixes and minor improvements.",
+          "downloadURL": "https://github.com/Baconium/JESSI/releases/download/1.2/JESSI.ipa",
+          "size": 25403222,
           "minOSVersion": "14.0"
         }
       ],
@@ -8266,11 +8271,11 @@
       ],
       "versions": [
         {
-          "version": "2.13.0",
-          "date": "2026-12-24T03:11:53Z",
-          "localizedDescription": "• Recrawl a public link without opening every file.\n• Match every title before fetching episode guides.\n• build(deps): proton-sdk 0.18 and the shared crates built on it.\n• feat: pictures and details from the videos themselves.\n\n• build(deps): quinn-proto 0.11.19, quinn-udp 0.5.16 and rustix 1.1.6.",
-          "downloadURL": "https://github.com/narrrl/proton-stream/releases/download/v2.13.0/proton-stream-2.13.0-ios.ipa",
-          "size": 29198280,
+          "version": "2.14.0",
+          "date": "2026-12-24T20:42:23Z",
+          "localizedDescription": "• ci: publish to the AUR through the shared workflow.\n• build: take rPGP from one fork instead of a vendored copy.\n\n• Styled subtitles on a TV: use the file's fonts, stop the flicker.\n• fix: save a renewed session until the key store takes it.",
+          "downloadURL": "https://github.com/narrrl/proton-stream/releases/download/v2.14.0/proton-stream-2.14.0-ios.ipa",
+          "size": 29260141,
           "minOSVersion": "17.0"
         }
       ],
@@ -10449,10 +10454,10 @@
       "versions": [
         {
           "version": "1.1.0",
-          "date": "2026-12-24T11:54:34Z",
-          "localizedDescription": "Built from e789895 on main. Windows: HandTracker--portable.exe (no install). Mac: HandTracker--mac-arm64.dmg (Apple silicon) or HandTracker--mac-x64.dmg (Intel); the first time, open it from System Settings → Privacy \u0026 Security → Open Anyway. Linux: hand-tracker_amd64.deb (sudo apt install ./hand-trackeramd64.deb). Raspberry Pi 4/5 and other 64-bit ARM Linux: hand-trackerarm64.deb. Android: HandTracker-.apk (HandTracker32-.apk for phones and tablets that run only 32-bit apps). iPhone and iPad: HandTracker--ios-unsigned.ipa, installed with Sideloadly or AltStore and your Apple ID (re-install every 7 days with a free Apple ID). Chrome (the hand mouse for web pages): HandTracker--chrome-extension.zip, unzipped and loaded in chrome://extensions with Developer mode on (Load unpacked). Apps of their own, for each of these the same way: Hand Mouse (the hand mouse alone): HandMouse-; Remote Recording (controlling camera rigs, or being one): RemoteRecording-; Recording Converter (opening and converting recordings and videos): RecordingConverter-; 3D Models (building 3D models of small objects from pictures, looking around them, saving them in other formats): 3DModels-; Plant \u0026 Fungus Namer (a beta: naming plants and fungi of North America with the camera, or in a photo or video): PlantFungusNamer-; Cluster (your Raspberry Pis in one place: health, camera rigs, updates; each Pi joins with cluster/setup.sh): Cluster- (Windows, Mac, Linux, Android, iPhone; PiCluster-.apk and .ipa are the same, for phones whose Cluster app is from before its rename; Cluster32-.apk for Android phones and tablets that run only 32-bit apps); on Linux hand-mouse.deb, remote-recording_.deb, recording-converter_.deb, 3d-models_.deb, plant-fungus-namer_.deb and hand-tracker-cluster_.deb.",
+          "date": "2026-12-24T23:12:24Z",
+          "localizedDescription": "Built from 6d10d9d on main. Windows: HandTracker--portable.exe (no install). Mac: HandTracker--mac-arm64.dmg (Apple silicon) or HandTracker--mac-x64.dmg (Intel); the first time, open it from System Settings → Privacy \u0026 Security → Open Anyway. Linux: hand-tracker_amd64.deb (sudo apt install ./hand-trackeramd64.deb). Raspberry Pi 4/5 and other 64-bit ARM Linux: hand-trackerarm64.deb. Android: HandTracker-.apk (HandTracker32-.apk for phones and tablets that run only 32-bit apps). iPhone and iPad: HandTracker--ios-unsigned.ipa, installed with Sideloadly or AltStore and your Apple ID (re-install every 7 days with a free Apple ID). Chrome (the hand mouse for web pages): HandTracker--chrome-extension.zip, unzipped and loaded in chrome://extensions with Developer mode on (Load unpacked). Apps of their own, for each of these the same way: Hand Mouse (the hand mouse alone): HandMouse-; Remote Recording (controlling camera rigs, or being one): RemoteRecording-; Recording Converter (opening and converting recordings and videos): RecordingConverter-; 3D Models (building 3D models of small objects from pictures, looking around them, saving them in other formats): 3DModels-; Plant \u0026 Fungus Namer (a beta: naming plants and fungi of North America with the camera, or in a photo or video): PlantFungusNamer-; Cluster (your Raspberry Pis in one place: health, camera rigs, updates; each Pi joins with cluster/setup.sh): Cluster- (Windows, Mac, Linux, Android, iPhone; PiCluster-.apk and .ipa are the same, for phones whose Cluster app is from before its rename; Cluster32-.apk for Android phones and tablets that run only 32-bit apps); on Linux hand-mouse.deb, remote-recording_.deb, recording-converter_.deb, 3d-models_.deb, plant-fungus-namer_.deb and hand-tracker-cluster_.deb.",
           "downloadURL": "https://github.com/alexandermulholland92/hand-tracker/releases/download/latest-build/HandTracker-1.1.0-ios-unsigned.ipa",
-          "size": 50782166,
+          "size": 50809140,
           "minOSVersion": "15.0"
         }
       ],
@@ -10808,11 +10813,11 @@
       ],
       "versions": [
         {
-          "version": "1.0.9",
-          "date": "2026-12-21T23:24:47Z",
-          "localizedDescription": "Perfect Dark 1.0.9 for iPhone and Apple Vision Pro moves to Dab's Mod v3.15.2.\n\nChanged (from Dab's Mod v3.15.2):\n\n• The online servers have moved to dabdavis.com: the lobbies, Ghost Trials and problem reports. The game switches over by itself, and your account and PIN stay the same. Everyone in an online room needs the same version, so update to see rooms made on v3.15.2.\n• An 8-digit PIN survives a restart in Dab's Mod itself now. This app already carried that fix, so nothing changes here if you were signed in.\n\nEverything in 1.0.8 is included.\n\nGame data:\n\nThis app ships with no game content. You supply your own Perfect Dark (USA) (Rev 1) ROM (pd.ntsc-final.z64, md5 e03b088b6ac9e0080440efed07c1e40f) by dropping it into the app's Documents folder in the Files app. PAL, JPN and US 1.0 ROMs are not supported. The XBLA art, GoldenEye 007, Goldfinger 64 and Tomorrow Never Dies 64 are optional and likewise yours to supply: drop your own files into added-content/. We cannot help you obtain any of them.\n\niPhone / iPad: https://raw.githubusercontent.com/rebelancap/all-ports/main/apps-ios.json Apple Vision Pro: https://raw.githubusercontent.com/rebelancap/all-ports/main/apps-visionos.json\n\nOn Apple Vision Pro, first install SideStore onto the headset with.\n\nthen add the source in SideStore.\n\nCredits:\n\nDab's Mod by DabDavis (this release is built on its v3.15.2), the Perfect Dark PC port, and the Perfect Dark decompilation. MIT.",
-          "downloadURL": "https://github.com/rebelancap/perfect-dark-ios/releases/download/v1.0.9/perfectdark-1.0.9-iOS.ipa",
-          "size": 9418454,
+          "version": "1.0.10",
+          "date": "2026-12-24T17:59:30Z",
+          "localizedDescription": "Perfect Dark 1.0.10 for iPhone and Apple Vision Pro moves to Dab's Mod v3.15.3.\n\nChanged (from Dab's Mod v3.15.3):\n\n• Online matches v3.15.3. Everyone in an online room needs the same version, so update to play with people on v3.15.3.\n• Upstream's one change is that the desktop game now updates itself. That does not apply on iPhone and Apple Vision Pro: updates still come through SideStore, and the game plays the same as in 1.0.9.\n\nEverything in 1.0.9 is included.\n\nGame data:\n\nThis app ships with no game content. You supply your own Perfect Dark (USA) (Rev 1) ROM (pd.ntsc-final.z64, md5 e03b088b6ac9e0080440efed07c1e40f) by dropping it into the app's Documents folder in the Files app. PAL, JPN and US 1.0 ROMs are not supported. The XBLA art, GoldenEye 007, Goldfinger 64 and Tomorrow Never Dies 64 are optional and likewise yours to supply: drop your own files into added-content/. We cannot help you obtain any of them.\n\niPhone / iPad: https://raw.githubusercontent.com/rebelancap/all-ports/main/apps-ios.json Apple Vision Pro: https://raw.githubusercontent.com/rebelancap/all-ports/main/apps-visionos.json\n\nOn Apple Vision Pro, first install SideStore onto the headset with.\n\nthen add the source in SideStore.\n\nCredits:\n\nDab's Mod by DabDavis (this release is built on its v3.15.3), the Perfect Dark PC port, and the Perfect Dark decompilation. MIT.",
+          "downloadURL": "https://github.com/rebelancap/perfect-dark-ios/releases/download/v1.0.10/perfectdark-1.0.10-iOS.ipa",
+          "size": 9418904,
           "minOSVersion": "15.0"
         }
       ],
@@ -13228,10 +13233,10 @@
       "versions": [
         {
           "version": "1.0.0",
-          "date": "2026-12-24T12:02:53Z",
+          "date": "2026-12-24T20:18:10Z",
           "localizedDescription": "",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1654/Non-Jailbroken.ipa",
-          "size": 146765987,
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1656/Non-Jailbroken.ipa",
+          "size": 146765568,
           "minOSVersion": "17.0"
         }
       ],
@@ -13746,27 +13751,30 @@
       }
     },
     {
-      "name": "TwitchUnblock",
-      "bundleIdentifier": "com.mxfia19.TwitchUnblockTV",
+      "name": "TU Test",
+      "bundleIdentifier": "com.mxfia19.TwitchUnblock.test",
       "developerName": "TwitchUnblock",
       "subtitle": "Watch Twitch without a subscription, at full quality, with the real chat",
       "localizedDescription": "TwitchUnblock:\n\nWatch Twitch without a subscription, at full quality, with the real chat. An open-source app for iPhone, iPad and Apple TV.\n\nNothing to set up: install it, sign in with Twitch if you want, and watch. Vibe-coded project: built with AI coding assistants, prompted, reviewed and tested by a human. Expect rough edges: bug reports on Discord help a lot.\n\n📺 Watching:\n\n• No subscription needed: every live and every VOD, at full quality.\n• Fewer ads: the ad segments it recognizes are cut before playback, and during an ad break the live keeps going on your other source, or in 360p through Twitch’s preview stream. Subscribed or on Turbo? No ads at all, through your account.",
-      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.mxfia19.TwitchUnblockTV.png",
-      "tintColor": "#6156e2",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.mxfia19.TwitchUnblock.test.png",
+      "tintColor": "#9b5ab8",
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.1.95",
-          "date": "2026-12-23T20:40:55Z",
-          "localizedDescription": "• Other improvements and fixes.\n\nApple TV test build (unsigned), built from the test-17d298 branch.\n\nAutomatic updates: add this source in ATVLoadly (or another tool that reads AltStore sources): https://raw.githubusercontent.com/TwitchUnblock/TwitchUnblock/test-17d298/apps-tv.json\n\nWith Xcode: pair the Apple TV with a Mac (Xcode → Window → Devices and Simulators), run brew install xcodegen then xcodegen generate in the repository, open TwitchUnblock.xcodeproj, pick the TwitchUnblockTV target and your team in Signing \u0026 Capabilities, then Run on the Apple TV. With a free Apple account, the app expires after 7 days.",
-          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/tv-test-95/TwitchUnblockTV-Test-0.1.95.ipa",
-          "size": 3172203,
+          "version": "1.7.151",
+          "date": "2026-12-24T20:01:57Z",
+          "localizedDescription": "Automatic build of the test-17d298 branch on 2026-12-24.\n\n• Apple TV: you should no longer get signed out when the network drops while your session is being renewed.\n• Arabic: corrected wording and terms across the app and the Apple TV app.\n\n• Background playback set to Pause now really pauses: leaving the app no longer starts Picture-in-Picture on its own, and the video stops on the lock screen too (the PiP button still works).",
+          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-523/TwitchUnblock-Test-1.7.151.ipa",
+          "size": 5672390,
           "minOSVersion": "16.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
-        "privacy": {}
+        "privacy": {
+          "NSCameraUsageDescription": "Used only to scan the QR code shown by the TwitchUnblock TV app, to connect your TV. Nothing is recorded.",
+          "NSMicrophoneUsageDescription": "This app doesn't use the microphone."
+        }
       }
     }
   ]
