@@ -9,9 +9,9 @@
   "patreonURL": "https://ripestore.github.io/",
   "tintColor": "#6156e2",
   "featuredApps": [
-    "com.willfaust.madeora",
-    "com.felix.rustradar",
-    "com.handtracker.app"
+    "wiki.qaq.GhostRemote",
+    "com.handtracker.app",
+    "com.handtracker.mouse"
   ],
   "apps": [
     {
@@ -1146,11 +1146,11 @@
       "category": "other",
       "versions": [
         {
-          "version": "2.58.2",
-          "date": "2026-12-24T02:03:13Z",
-          "localizedDescription": "Big days: check the selected distance first:\n\nSwitching from 40 to 10 miles could show no results because Big days checked the same eight visits before applying your distance. It now selects nearby public hotspots first, skipping restricted sites and your own checklists before spending detail requests.\n\nBig days compares species counts across counties. It checks one leading visit per hotspot before using spare slots for repeat visits. Only confirmed complete checklists appear, ranked by their verified species totals.\n\nCoverage: Local searches check up to eight visits per pass. The selected distance, Chase radius and 50 km discovery limit all apply. The help panel no longer promises 25 local results or treats the dates of a few checked visits as proof of how far back eBird returned data.\n\nUnverified on device: Live results and map pins when switching distances on iPhone. The unsigned IPA is for sideloading. TestFlight delivery is separate.\n\nThe .ipa below is UNSIGNED and was built by CI from bdfff4e, the commit this Release points at. Sideload with AltStore.",
-          "downloadURL": "https://github.com/WyattHoutz/birding-app/releases/download/v2.58.2/BirdChaser-unsigned.ipa",
-          "size": 143748835,
+          "version": "2.59.0",
+          "date": "2026-12-25T04:12:56Z",
+          "localizedDescription": "Find unseen birds in Stakeout Patches (F1860):\n\nOpen a hotspot and tap Find unseen birds under Recent checklists. The app looks for any bird in the patch’s Unseen list across all loaded checklists, including ones beyond the first page. Matches appear newest first as the search runs. Tap Show all to stop the search and return to your previous list.\n\nPreviously, an older checklist could omit a bird’s code even when that checklist reported it. The app now uses each checklist’s own details to show repeat sightings and counts, even with Comments off. Tap a bird code to open Stakeout Birds or the date to open the original eBird checklist.\n\nCoverage: The last 30 days determine the birds to look for. The search includes older visits in the loaded list, not the hotspot’s entire history. It reuses saved details, shows progress and reports unavailable checklists separately. A first search at a busy hotspot can take several minutes.\n\nChecks: Tested repeat sightings, older matches, stopping a search, and restoring the list. Checked the layout at phone width and with enlarged text. Live eBird checks confirmed that the latest report alone can miss repeat sightings.\n\nUnverified on device: Search timing and navigation on iPhone. The unsigned IPA is for sideloading. TestFlight delivery is separate.\n\nThe .ipa below is UNSIGNED and was built by CI from d6ef70a, the commit this Release points at. Sideload with AltStore.",
+          "downloadURL": "https://github.com/WyattHoutz/birding-app/releases/download/v2.59.0/BirdChaser-unsigned.ipa",
+          "size": 143750609,
           "minOSVersion": "15.0"
         }
       ],
@@ -1647,10 +1647,10 @@
       "versions": [
         {
           "version": "1.1.0",
-          "date": "2026-12-24T23:12:24Z",
-          "localizedDescription": "Built from 6d10d9d on main. Windows: HandTracker--portable.exe (no install). Mac: HandTracker--mac-arm64.dmg (Apple silicon) or HandTracker--mac-x64.dmg (Intel); the first time, open it from System Settings → Privacy \u0026 Security → Open Anyway. Linux: hand-tracker_amd64.deb (sudo apt install ./hand-trackeramd64.deb). Raspberry Pi 4/5 and other 64-bit ARM Linux: hand-trackerarm64.deb. Android: HandTracker-.apk (HandTracker32-.apk for phones and tablets that run only 32-bit apps). iPhone and iPad: HandTracker--ios-unsigned.ipa, installed with Sideloadly or AltStore and your Apple ID (re-install every 7 days with a free Apple ID). Chrome (the hand mouse for web pages): HandTracker--chrome-extension.zip, unzipped and loaded in chrome://extensions with Developer mode on (Load unpacked). Apps of their own, for each of these the same way: Hand Mouse (the hand mouse alone): HandMouse-; Remote Recording (controlling camera rigs, or being one): RemoteRecording-; Recording Converter (opening and converting recordings and videos): RecordingConverter-; 3D Models (building 3D models of small objects from pictures, looking around them, saving them in other formats): 3DModels-; Plant \u0026 Fungus Namer (a beta: naming plants and fungi of North America with the camera, or in a photo or video): PlantFungusNamer-; Cluster (your Raspberry Pis in one place: health, camera rigs, updates; each Pi joins with cluster/setup.sh): Cluster- (Windows, Mac, Linux, Android, iPhone; PiCluster-.apk and .ipa are the same, for phones whose Cluster app is from before its rename; Cluster32-.apk for Android phones and tablets that run only 32-bit apps); on Linux hand-mouse.deb, remote-recording_.deb, recording-converter_.deb, 3d-models_.deb, plant-fungus-namer_.deb and hand-tracker-cluster_.deb.",
+          "date": "2026-12-25T05:22:00Z",
+          "localizedDescription": "Built from b863e27 on main. The Mac files are from an earlier build, aa25e6411ac03fff74fcbc6091d480d87374a6de (2026-12-25): GitHub had no Mac free to build them this time. The iPhone files are from an earlier build, aa25e6411ac03fff74fcbc6091d480d87374a6de (2026-12-25): GitHub had no Mac free to build them this time. Windows: HandTracker--portable.exe (no install). Mac: HandTracker--mac-arm64.dmg (Apple silicon) or HandTracker--mac-x64.dmg (Intel); the first time, open it from System Settings → Privacy \u0026 Security → Open Anyway. Linux: hand-tracker_amd64.deb (sudo apt install ./hand-trackeramd64.deb). Raspberry Pi 4/5 and other 64-bit ARM Linux: hand-trackerarm64.deb. Android: HandTracker-.apk (HandTracker32-.apk for phones and tablets that run only 32-bit apps). iPhone and iPad: HandTracker--ios-unsigned.ipa, installed with Sideloadly or AltStore and your Apple ID (re-install every 7 days with a free Apple ID). Chrome (the hand mouse for web pages): HandTracker--chrome-extension.zip, unzipped and loaded in chrome://extensions with Developer mode on (Load unpacked). Apps of their own, for each of these the same way: Hand Mouse (the hand mouse alone): HandMouse-; Remote Recording (controlling camera rigs, or being one): RemoteRecording-; Recording Converter (opening and converting recordings and videos): RecordingConverter-; 3D Models (building 3D models of small objects from pictures, looking around them, saving them in other formats): 3DModels-; Plant \u0026 Fungus Namer (a beta: naming plants and fungi of North America with the camera, or in a photo or video): PlantFungusNamer-; Cluster (your Raspberry Pis in one place: health, camera rigs, updates; each Pi joins with cluster/setup.sh): Cluster- (Windows, Mac, Linux, Android, iPhone; PiCluster-.apk and .ipa are the same, for phones whose Cluster app is from before its rename; Cluster32-.apk for Android phones and tablets that run only 32-bit apps); on Linux hand-mouse.deb, remote-recording_.deb, recording-converter_.deb, 3d-models_.deb, plant-fungus-namer_.deb and hand-tracker-cluster_.deb.",
           "downloadURL": "https://github.com/alexandermulholland92/hand-tracker/releases/download/latest-build/HandMouse-1.1.0-ios-unsigned.ipa",
-          "size": 18638232,
+          "size": 18641227,
           "minOSVersion": "15.0"
         }
       ],
@@ -2198,10 +2198,10 @@
       "versions": [
         {
           "version": "0.1.7",
-          "date": "2026-12-24T22:37:20Z",
-          "localizedDescription": "ios 0.1.7-nightly.20261224.100:\n\n• feat(mobile): give dialogs and forms conduit's own look (#517) (05547ce41).\n\nChanges since ios/v0.1.7-nightly.20261224.98.",
-          "downloadURL": "https://github.com/conduit-media/conduit/releases/download/ios/v0.1.7-nightly.20261224.100/conduit-0.1.7-nightly.20261224.100-ios-unsigned.ipa",
-          "size": 47555289,
+          "date": "2026-12-25T01:24:57Z",
+          "localizedDescription": "ios 0.1.7-nightly.20261225.101:\n\nPackaging release with no component source changes.\n\nChanges since ios/v0.1.7-nightly.20261224.100.",
+          "downloadURL": "https://github.com/conduit-media/conduit/releases/download/ios/v0.1.7-nightly.20261225.101/conduit-0.1.7-nightly.20261225.101-ios-unsigned.ipa",
+          "size": 47555271,
           "minOSVersion": "15.0"
         }
       ],
@@ -4088,11 +4088,11 @@
       ],
       "versions": [
         {
-          "version": "1.7.1",
-          "date": "2026-12-06T05:02:49Z",
-          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing. https://github.com/ResistanceTo/MiniWatts#install\n\nFixes:\n\n• The battery energy can be typed. Settings → Battery energy is a number field now, to two decimals (for example 36.59 Wh), applied when you tap Done above the keyboard; the +/− buttons are still there for small adjustments. The range is 1–100 Wh, so an iPad's battery fits too. It used to move 0.1 Wh a tap — 216 taps from 15 Wh to 36.6 Wh. (#34).",
-          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
-          "size": 3381818,
+          "version": "1.8.0",
+          "date": "2026-12-25T03:29:55Z",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing. https://github.com/ResistanceTo/MiniWatts#install\n\nNew:\n\n• Battery archive. History → Battery archive imports the analytics logs iOS writes itself (Analytics-…) and shows cycle count, full charge capacity, maximum capacity, cell resistance and the daily level range, with trends and CSV export. Only dates, times and battery readings are stored, on the device; the log itself is not kept. The logs only exist once Share iPhone Analytics is on and at least a day has passed — the page has the steps — and some devices may have none. A log can be opened straight from the share sheet, or several picked at once on the page. Shortcuts gains an Import Battery Logs action.\n• AVS profiles are recognised. The Adapter page tells an SPR AVS profile from a fixed one, shows it as a range (such as 9–20 V × 3.00 A) marked as inferred, and, while it is in use, shows the voltage and current actually agreed on. Profiles iOS lists without a voltage, most likely PPS, are now listed too instead of hidden. Thanks to @JieHou3 for the iPhone 18 Pro data and the implementation. (#35, #36, #38).\n• iPhone Duo support. Two columns on the inner screen, a foldable outline in the heat map, and a Dynamic Island reading that is no longer cut off. Thanks to @rogercheng3, who built it and tested it on a Duo. (#39).\n\nImprovements:\n\n• Settings → Battery energy can take an estimate from the full charge capacity in the latest log. It is never applied by itself.\n\nNotes:\n\n• The battery archive has been checked against real logs from one iPhone Air on iOS 27 only. If an import fails on another model, or a value or date looks wrong, please report it.\n• Days are dated by what the log covers, usually the day before the one in its filename. The share sheet passes on one log at a time; for several, use Import logs on the page.\n• The AVS display was reworked while merging, and since then has only been seen in the simulator. If you have a phone and charger that support AVS, please tell me whether it looks right.\n\nNew Contributors:\n\n• @rogercheng3 made their first contribution.\n• @JieHou3 made their first contribution.",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
+          "size": 3533319,
           "minOSVersion": "17.0"
         }
       ],
@@ -5077,11 +5077,11 @@
       "category": "other",
       "versions": [
         {
-          "version": "0.3.0",
-          "date": "2026-12-13T23:11:33Z",
-          "localizedDescription": "• Added widgets! Must install with widget extension, takes another app id.\n• Reduced size of context menus, long press on timeline row.\n• Added heart/kudos to swipe buttons in timeline.\n• Improved database.\n• Added full reading and action history.\n• Many UI improvements.",
-          "downloadURL": "https://github.com/kyrielie/nectar/releases/download/v0.3.0/Nectar-unsigned.ipa",
-          "size": 8945662,
+          "version": "0.3.1",
+          "date": "2026-12-25T02:00:11Z",
+          "localizedDescription": "• reduced size of database by making fts optional.\n• work versioning and history.\n• series export.\n• updated library health.\n• better tag suggestions when searching.\n• widget bug fixes.\n• many UI fixes.",
+          "downloadURL": "https://github.com/kyrielie/nectar/releases/download/v0.3.1/Nectar-unsigned.ipa",
+          "size": 9005301,
           "minOSVersion": "16.0"
         }
       ],
@@ -6446,11 +6446,11 @@
       ],
       "versions": [
         {
-          "version": "1.7.4",
-          "date": "2026-12-24T10:43:09Z",
-          "localizedDescription": "iGhostVT 1.7.4-467 keeps the bottom bar in reach on an iPhone with a hardware keyboard, and repairs the lock beside a tab's title and the way Find opens; it connects to devices on any 1.7 release.\n\n• With a hardware keyboard on an iPhone running iOS 27, the key bar covered the bottom bar, with the title, the ⋯ menu and the tab overview button behind it. The bottom bar now stands above the key bar.\n• Lock Tab in the ⋯ menu could lock the tab without showing the lock beside its title. The lock now appears at once.\n• With a hardware keyboard on an iPhone, opening Find pushed the terminal up slightly before it settled lower. It now goes straight to its place.\n• On iPad, a keyboard dismissed while it was still coming up was treated as if it were still on screen, and the terminal kept the wrong height. It now gets its height back.\n\nChoose iphoneos-arm64e for roothide, iphoneos-arm64 for a rootless bootstrap, iGhostVT-1.7.4-467-macos-notarized.zip for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or GhostRemote-1.7.4-467.ipa for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached compose.yml; the image is ghcr.io/owngoal-dev/ighostvt-relay, and the digest is in relay-image.txt. SHA-256 sums are in SHA256SUMS, and the Mac app's in SHA256SUMS.macos.",
-          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.4-467/GhostRemote-1.7.4-467.ipa",
-          "size": 7554963,
+          "version": "1.7.5",
+          "date": "2026-12-25T05:24:09Z",
+          "localizedDescription": "iGhostVT 1.7.5-470 puts iPhone Duo's status bar and tabs back on top and asks its questions in the system's own alerts; it connects to devices on any 1.7 release.\n\n• Unfolded, iPhone Duo stood the status bar on end at the right, and the buttons below it ended up under the battery and the signal, where they could not be pressed. The status bar is at the top now, the tabs and buttons share its row as in Safari, and the terminal has the full width and about three more lines.\n• Closing a tab, a program asking for the clipboard, forgetting a device and updating were asked on a card the app drew itself. They are system alerts now: Return presses the default button, Escape cancels, and a button that ends a session is red.\n• The question about closing a tab stayed up after the tab had ended on its own. It now leaves with the tab, and a clipboard request that was still waiting is denied.\n• After an update on a Mac the window came up empty, though its terminals were still running, and it did so at every launch until they had ended. They come back into the window now. On an earlier build, File ▸ New Window (⇧⌘N) brings them back until the next launch.\n• A paired device that had just been found could take half a minute to list its terminals. It is asked at once now.\n• Before iOS 27, dismissing the keyboard resized the terminal twice. It now changes size once.\n• Ghost Remote now carries only what it needs to connect to other devices. Its messages about updating a Mac, about a device or a relay on another version, and about a relay file no longer name iGhostVT, in every language; a shared log is called GhostRemote-….log. It pairs with the same devices as before.\n\nChoose iphoneos-arm64e for roothide, iphoneos-arm64 for a rootless bootstrap, iGhostVT-1.7.5-470-macos-notarized.zip for a Mac — it is signed and notarized, so it opens without clearing quarantine, and updates itself — or GhostRemote-1.7.5-470.ipa for an iPhone or iPad without custom firmware, which your sideloading app signs as it installs it. To run the relay, use the attached compose.yml; the image is ghcr.io/owngoal-dev/ighostvt-relay, and the digest is in relay-image.txt. SHA-256 sums are in SHA256SUMS, and the Mac app's in SHA256SUMS.macos.",
+          "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-470/GhostRemote-1.7.5-470.ipa",
+          "size": 7080436,
           "minOSVersion": "15.0"
         }
       ],
@@ -6605,11 +6605,11 @@
       "category": "games",
       "versions": [
         {
-          "version": "0.8.81",
-          "date": "2026-12-23T16:19:47Z",
+          "version": "0.8.82",
+          "date": "2026-12-25T00:38:37Z",
           "localizedDescription": "Download the correct version for your computer below.",
-          "downloadURL": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.81/Gen2Recomped-0.8.81-ios.ipa",
-          "size": 51619564,
+          "downloadURL": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.8.82/Gen2Recomped-0.8.82-ios.ipa",
+          "size": 53208612,
           "minOSVersion": "14.0"
         }
       ],
@@ -10454,10 +10454,10 @@
       "versions": [
         {
           "version": "1.1.0",
-          "date": "2026-12-24T23:12:24Z",
-          "localizedDescription": "Built from 6d10d9d on main. Windows: HandTracker--portable.exe (no install). Mac: HandTracker--mac-arm64.dmg (Apple silicon) or HandTracker--mac-x64.dmg (Intel); the first time, open it from System Settings → Privacy \u0026 Security → Open Anyway. Linux: hand-tracker_amd64.deb (sudo apt install ./hand-trackeramd64.deb). Raspberry Pi 4/5 and other 64-bit ARM Linux: hand-trackerarm64.deb. Android: HandTracker-.apk (HandTracker32-.apk for phones and tablets that run only 32-bit apps). iPhone and iPad: HandTracker--ios-unsigned.ipa, installed with Sideloadly or AltStore and your Apple ID (re-install every 7 days with a free Apple ID). Chrome (the hand mouse for web pages): HandTracker--chrome-extension.zip, unzipped and loaded in chrome://extensions with Developer mode on (Load unpacked). Apps of their own, for each of these the same way: Hand Mouse (the hand mouse alone): HandMouse-; Remote Recording (controlling camera rigs, or being one): RemoteRecording-; Recording Converter (opening and converting recordings and videos): RecordingConverter-; 3D Models (building 3D models of small objects from pictures, looking around them, saving them in other formats): 3DModels-; Plant \u0026 Fungus Namer (a beta: naming plants and fungi of North America with the camera, or in a photo or video): PlantFungusNamer-; Cluster (your Raspberry Pis in one place: health, camera rigs, updates; each Pi joins with cluster/setup.sh): Cluster- (Windows, Mac, Linux, Android, iPhone; PiCluster-.apk and .ipa are the same, for phones whose Cluster app is from before its rename; Cluster32-.apk for Android phones and tablets that run only 32-bit apps); on Linux hand-mouse.deb, remote-recording_.deb, recording-converter_.deb, 3d-models_.deb, plant-fungus-namer_.deb and hand-tracker-cluster_.deb.",
+          "date": "2026-12-25T05:22:00Z",
+          "localizedDescription": "Built from b863e27 on main. The Mac files are from an earlier build, aa25e6411ac03fff74fcbc6091d480d87374a6de (2026-12-25): GitHub had no Mac free to build them this time. The iPhone files are from an earlier build, aa25e6411ac03fff74fcbc6091d480d87374a6de (2026-12-25): GitHub had no Mac free to build them this time. Windows: HandTracker--portable.exe (no install). Mac: HandTracker--mac-arm64.dmg (Apple silicon) or HandTracker--mac-x64.dmg (Intel); the first time, open it from System Settings → Privacy \u0026 Security → Open Anyway. Linux: hand-tracker_amd64.deb (sudo apt install ./hand-trackeramd64.deb). Raspberry Pi 4/5 and other 64-bit ARM Linux: hand-trackerarm64.deb. Android: HandTracker-.apk (HandTracker32-.apk for phones and tablets that run only 32-bit apps). iPhone and iPad: HandTracker--ios-unsigned.ipa, installed with Sideloadly or AltStore and your Apple ID (re-install every 7 days with a free Apple ID). Chrome (the hand mouse for web pages): HandTracker--chrome-extension.zip, unzipped and loaded in chrome://extensions with Developer mode on (Load unpacked). Apps of their own, for each of these the same way: Hand Mouse (the hand mouse alone): HandMouse-; Remote Recording (controlling camera rigs, or being one): RemoteRecording-; Recording Converter (opening and converting recordings and videos): RecordingConverter-; 3D Models (building 3D models of small objects from pictures, looking around them, saving them in other formats): 3DModels-; Plant \u0026 Fungus Namer (a beta: naming plants and fungi of North America with the camera, or in a photo or video): PlantFungusNamer-; Cluster (your Raspberry Pis in one place: health, camera rigs, updates; each Pi joins with cluster/setup.sh): Cluster- (Windows, Mac, Linux, Android, iPhone; PiCluster-.apk and .ipa are the same, for phones whose Cluster app is from before its rename; Cluster32-.apk for Android phones and tablets that run only 32-bit apps); on Linux hand-mouse.deb, remote-recording_.deb, recording-converter_.deb, 3d-models_.deb, plant-fungus-namer_.deb and hand-tracker-cluster_.deb.",
           "downloadURL": "https://github.com/alexandermulholland92/hand-tracker/releases/download/latest-build/HandTracker-1.1.0-ios-unsigned.ipa",
-          "size": 50809140,
+          "size": 50812721,
           "minOSVersion": "15.0"
         }
       ],
@@ -10667,11 +10667,11 @@
       ],
       "versions": [
         {
-          "version": "1.2.0",
-          "date": "2026-12-23T23:52:10Z",
-          "localizedDescription": "Please update: files that could be lost:\n\nThese faults are in versions up to 1.1.0 and are fixed here.\n\n• Deleting a link to a folder on your computer could empty the real folder. This means symbolic links, and junctions on Windows. Now only the link goes. (In every version from 0.13.2.).\n• Deleting from a search with subfolders, or from Find duplicates, could remove a file of the same name one folder deeper instead of the one you picked. (In every version from 0.23.0.).\n• Moving a file over another one with the same name, size and date, and answering Replace, could delete the file you moved and keep the old one. Now the old one is really replaced.\n• Find duplicates could take a Google Drive shortcut, or a link on an SFTP server, for a second copy and delete the only real file. Now they are left out. (On SFTP: for a server you open directly, not through an alias or union.).\n• Replacing, moving, renaming and unpacking keep the old file until the new one has arrived. If something is cut off, Airclone offers to put it back the next time it starts.\n\nAlso fixed:\n\n• On a Mac, Airclone could crash right after it was opened. Whether it did depended on how fast the Mac was at that moment.\n\nWhat's new:\n\n• Choose how Airclone looks. Windows Style works like Windows Explorer, macOS Style like Finder, and Linux Style like Nautilus. Each works on computers, phones, tablets and TV, whatever system they run. Only the versions from Apple's stores and the iOS file are without macOS Style. Airclone asks once when it starts, with Windows Style selected, and you can change it any time in Settings → Appearance.\n• The design from before is still there for you if you use it now. It is not offered to new users, and once you switch to a style it is gone from the list.\n• Deleted files go to the Recycle Bin or Trash when they are on your computer. Shift+Delete deletes them for good, after a question. Files in a cloud are deleted as before.\n• Transfers show themselves. The list opens when you start one. A check box in it turns that off.\n• New folders on S3 and similar storage stay. That storage cannot keep an empty folder, so Airclone puts a small .airclone file in it, and says so. When a folder cannot be made, you are told why.\n• The newest rclone, 1.76.1, is included. In Settings → Engine you can also try a beta of rclone. It says which one runs and from what day it is, and Back to stable always works.\n• Everything is there from the start. Advanced mode is always on, so nothing is hidden any more.\n• The full name of every cloud is shown, however narrow the window is.\n• The web version shows every language. Chinese, Arabic, emoji and other names no longer turn into boxes. The fonts come with Airclone, not from Google.\n\nGoogle Drive and Google Photos: from April 1, 2027:\n\nGoogle will limit the sign-in that every app with rclone shares. It will be slow and often fail. This is Google's decision, and it is the same in every app that uses rclone. With a sign-in of your own you do not notice it: Airclone shows the steps when you add Google Drive, and in a line below the files of one you already.\n\nNotes:\n\n• The styles are modelled on file managers people know. Airclone is not made by, or connected with, Microsoft, Apple or the GNOME project.\n• Tested as v1.2.0-rc1, with a few small repairs since.\n\n• Signing is unchanged: Windows, macOS and Android builds are signed as in v1.1.0. The iOS file here is unsigned; on an iPhone or iPad, use the App Store.\n• The stores publish after their own review, so a store can be a few days behind this page.and attach a problem report (Settings → Diagnostics → Problem report).",
-          "downloadURL": "https://github.com/GigaionLLC/Airclone/releases/download/v1.2.0/airclone-ios-unsigned.ipa",
-          "size": 45955485,
+          "version": "1.3.0",
+          "date": "2026-12-25T04:00:34Z",
+          "localizedDescription": "Please update: files that could be lost:\n\n• On an SFTP server, deleting a link to a folder, or a folder with such a link in it, now removes only the link and never the files it leads to. Renaming, moving and syncing stop and name the link when they would empty that other folder. Airclone looks for links first, so a sync or a delete on a slow server can take longer than before.\n\nWhat's new:\n\n• Split shows two folders at once. The button is beside + for a new tab in Windows Style, in the toolbar in macOS Style, in the header in Linux Style, and on phones, tablets and televisions too. The new side asks what to show, and Ctrl+Shift+S (Cmd+Shift+S on a Mac) does the same. Every side has an x that closes it and keeps the other one, and a closed side can be opened again.\n• Open on the other side is in the menu of every folder and place, and splits the window if needed.\n• Console opens right below your files, so you see both. It knows the folder you have open, so typing ls or size is enough. A command that changes or deletes something never uses that folder unless you put it in yourself.\n• Open in Terminal opens your computer's own terminal in a folder, on Windows, Mac and Linux: right-click the folder, or the empty space in it. It also works in a cloud folder while Airclone has that cloud mounted as a drive. The Mac App Store version does not have it, and the Flatpak needs a permission first.\n• Put the side bar in your own order. Drag a pinned folder, a cloud or a whole group to another spot, or use Move up and Move down in its menu. Drop a folder between your pins to pin it there, in every style.\n• Quick Connect opens a server without saving it. Paste an address or type the server, the user name and the password: SFTP, FTP, WebDAV, a Windows share, or S3. It is gone when you close Airclone, and Save this connection keeps it. Airclone asks first if a server is new, or if the connection is not encrypted.\n• Bring your servers from FileZilla, WinSCP or Cyberduck. Import remotes… in the New menu finds them on your computer, or takes the file you choose. You see every server before anything is saved. Passwords come along where the program has them in its file.\n• Sort your clouds into folders and subfolders, such as Work with Clients in it. Drag a cloud onto a folder, or use Move to folder in its menu. The folders are kept in your rclone config, so they come along when you export it to another device.\n• The folders you know from your file manager are in Airclone too, in a group of their own. On Windows, From Explorer has your Quick access and the folders of OneDrive, Proton Drive, iCloud Drive and similar programs. On a Mac, From Finder has the folders of such cloud programs. On Linux you see the bookmarks of Files or Dolphin. You change them there, and Airclone follows. Fold or hide the group if you do not want it.\n• Each cloud has the logo of its service, such as Google Drive, OneDrive, Dropbox or Amazon S3, in the side bar, on the start page and in Add a remote. Clouds without a usable logo, your own servers and iCloud Drive keep our plain icon. The logos belong to their owners, who have nothing to do with Airclone.\n• Your own copy of rclone is used at once. If you use one, Airclone switches to it as soon as you press Apply path, for everything it does, and keeps the old one if the new one does not work.\n\n• macOS Style is now in the Mac App Store version too, and in its web version. Choose it in Settings → Appearance. Add a folder… is in its side bar and on its start page, because macOS lets this version open only the folders you add. Only the iPhone and iPad version is still without the style.\n\nAlso fixed:\n\n• Importing a Google Drive remote no longer says it failed when it worked.\n• Restore from this backup… opened the backup on a side that was not on the screen. It now splits the window for it.\n• Next and Previous in the media gallery go through your photos in the order you see them. In macOS Style the arrow keys work there too.\n• If a file cannot be opened with its default app, or its folder cannot be shown, Airclone tells you instead of doing nothing.\n\n• Linux: Show in file manager finds files whose name or folder contains a comma.\n• In the earlier Airclone look, the details panel shows the full date and time a file was changed.\n• Windows Style: the first click on Date modified or Size shows the newest or largest files first.\n• On Windows and Linux, Airclone keeps a safe copy of your settings, scheduled tasks and favorites. If a power cut damages the settings file, Airclone goes on with the copy and tells you from when it is. Your scheduled tasks then wait until you have looked through them and pressed Resume.\n• When you copy a folder, Airclone tells you if links inside it were left out, and which ones. If links stay behind when you move a folder, it says that too, instead of guessing at files with the same name.\n• If you press Stop at the very end of a move, Airclone still tells you when something was left in the old folder.\n\n• The size of a big folder is worked out however long it takes, and you can stop it. Storage breakdown and Sync … into this folder no longer fail because a folder is big.\n• Keep both puts the number in the right place: Project v1.2 (2) for a folder, and backup (2).tar.gz for an archive.\n• On Windows, a USB stick or disk you plug in while Airclone is running shows up by itself, and one you pull out disappears. A tab that was open on it tells you so, and comes back when the disk does.\n• When you change the memory card in a card reader, an open tab shows the new card, with nothing selected.\n• The free space of disks and clouds stays up to date after you copy, move, delete or empty the trash, and when you refresh.\n• You can paste a path copied in Windows, quotes included, into the address bar, and ~ takes you to your own folder in every style.\n• Text files in the preview could look scrambled on phones, tablets and in the Mac App Store version. They are readable now.\n• Folder pickers and the preview from a search put Season 2 before Season 10.\n• The start page has the name of your device: This Mac, This phone, This tablet, This TV, This iPhone or This iPad. It was This PC everywhere. The folder of Airclone on an iPhone is On My iPhone, as in the Files app, with the picture of a phone.\n• Menus stay open on an iPad. They closed by themselves right after a tap.\n• On a tablet, Details stand beside the files and no longer cover the last ones. The x that closes them is not on the picture any more, and it also works in a narrow window of macOS Style.\n• Before something is deleted or replaced, you can read every sentence to the end, also on a small phone with large text.\n• The text under a schedule says what the box above it is set to: whether it also runs while Airclone is closed.\n• Every cloud is shown by its proper name, such as pCloud.\n• Windows: if you remove the Microsoft Store or portable version, its scheduled tasks no longer stay behind forever; Windows deletes them within six months.\n• Scheduled tasks of the Microsoft Store version also keep working after an update. Open Airclone once after installing this one.\n• On a computer, Import with a QR code in a narrow window says when there is no camera it can use, as Settings already did.\n• Web UI: stricter checks. The computer that runs Airclone looks more closely at what a signed-in browser asks for, also at remotes that lead to other remotes. If you use the Web UI, please update.\n• Mac App Store version:.\n\n• A folder that macOS no longer lets Airclone read says so and offers to add it again. Before, it looked empty.\n\n• Copy to… and Move to… can add a folder of your Mac.\n• Tabs from last time wait until macOS lets Airclone read your folders.\n• Go to Folder says so when a folder has to be added first.\n• This device is no longer offered as a place to copy to: it was a hidden.\n\nNotes:\n\n• Microsoft Store version: export your remotes before you uninstall it. Windows deletes the list of remotes that this version made together with the app.\n• Signing is unchanged: Windows, macOS and Android builds are signed as in v1.2.0. The iOS file here is unsigned; on an iPhone or iPad, use the App Store.\n• The stores publish after their own review, so a store can be a few days behind this page.and attach a problem report (Settings → Diagnostics → Problem report).",
+          "downloadURL": "https://github.com/GigaionLLC/Airclone/releases/download/v1.3.0/airclone-ios-unsigned.ipa",
+          "size": 46965761,
           "minOSVersion": "15.0"
         }
       ],
@@ -10679,7 +10679,8 @@
         "entitlements": [],
         "privacy": {
           "NSCameraUsageDescription": "Airclone uses the camera only to scan a configuration QR code you generate yourself. Nothing is recorded or sent anywhere.",
-          "NSFaceIDUsageDescription": "Airclone uses Face ID to unlock your encrypted rclone configuration on this device."
+          "NSFaceIDUsageDescription": "Airclone uses Face ID to unlock your encrypted rclone configuration on this device.",
+          "NSLocalNetworkUsageDescription": "Airclone uses your network to open servers at home, such as a NAS, when you ask it to."
         }
       }
     },
@@ -12820,11 +12821,11 @@
       ],
       "versions": [
         {
-          "version": "2026.1224.0442",
-          "date": "2026-12-24T04:57:05Z",
-          "localizedDescription": "• Fix self-hosted TestFlight cloud signing and restrict self-hosted CI ….",
-          "downloadURL": "https://github.com/j-roskopf/Phoebe/releases/download/release/2026.1224.0442/Phoebe-2026.1224.0442.ipa",
-          "size": 36092067,
+          "version": "2026.1225.0308",
+          "date": "2026-12-25T03:25:56Z",
+          "localizedDescription": "• Add undo for playlist deletion.",
+          "downloadURL": "https://github.com/j-roskopf/Phoebe/releases/download/release/2026.1225.0308/Phoebe-2026.1225.0308.ipa",
+          "size": 36119402,
           "minOSVersion": "26.0"
         }
       ],
@@ -13125,11 +13126,11 @@
       ],
       "versions": [
         {
-          "version": "1.9.11",
-          "date": "2026-12-22T06:51:29Z",
-          "localizedDescription": "English:\n\n• Organize PCB schematics into sheets and subsheets. Connect signals using local, global or hierarchical labels. Jump between paired ports, rename both ends together and export one drawing per sheet.\n• Ask the project assistant to inspect the sheet hierarchy, find unpaired ports and connect a parent sheet to a child. Review the changes or undo them in the editor.\n\nGitHub IPA 未签名，不能直接安装，也不是 App Store 上传包。 The GitHub IPA is unsigned, cannot be installed directly, and is not the App Store upload package.",
-          "downloadURL": "https://github.com/JiangNanGenius/floe-agent/releases/download/v1.9.11/Floe-Agent-1.9.11-build439-unsigned.ipa",
-          "size": 760022164,
+          "version": "1.9.15",
+          "date": "2026-12-25T03:01:06Z",
+          "localizedDescription": "English:\n\n• In Space → Toolbox, use a calculation in a conversion, format JSON, convert encodings, verify file checksums, or create and export a QR code. Generating a code dismisses the keyboard so you can see the preview.\n• Cross-device sync, remote tasks and computer follow-ups are marked Beta. Each computer still controls its own access permissions.\n\nGitHub IPA 未签名，不能直接安装，也不是 App Store 上传包。 The GitHub IPA is unsigned, cannot be installed directly, and is not the App Store upload package.",
+          "downloadURL": "https://github.com/JiangNanGenius/floe-agent/releases/download/v1.9.15/Floe-Agent-1.9.15-build443-unsigned.ipa",
+          "size": 761131271,
           "minOSVersion": "26.0"
         }
       ],
@@ -13233,10 +13234,10 @@
       "versions": [
         {
           "version": "1.0.0",
-          "date": "2026-12-24T20:18:10Z",
+          "date": "2026-12-25T05:11:55Z",
           "localizedDescription": "",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1656/Non-Jailbroken.ipa",
-          "size": 146765568,
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1663/Non-Jailbroken.ipa",
+          "size": 146265123,
           "minOSVersion": "17.0"
         }
       ],
