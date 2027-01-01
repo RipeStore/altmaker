@@ -112,7 +112,6 @@
     "https://github.com/luqmanfadlli/NuvioMobile-Enhanced",
     "https://github.com/andrewnakas/skate3-ios-setup",
     "https://github.com/RipeStore/hydrabuilder",
-    "https://github.com/Leviidev/AetherPS4",
     "https://github.com/Leviidev/Husk",
     "https://github.com/hernan0078/voxeltrail-ios",
     "https://github.com/chachillie/Flycast-iOS",
@@ -542,7 +541,32 @@
     "https://github.com/creazy231/tools-for-autodarts",
     "https://github.com/benwbooth/Kog",
     "https://github.com/JustLookAtNow/pt_mate",
-    "https://github.com/RipeStore/jellyfin"
+    "https://github.com/RipeStore/jellyfin",
+    "https://github.com/Leviidev/Henge",
+    "https://github.com/Leviidev/Utsuro",
+    "https://github.com/DevZer0D4Y/BeatSaber-iOS",
+    "https://github.com/DevZer0D4Y/Berserk-iOS",
+    "https://github.com/DevZer0D4Y/Halo3-iOS",
+    "https://github.com/DevZer0D4Y/JoJoASBR-iOS",
+    "https://github.com/DevZer0D4Y/JoJoEoH-iOS",
+    "https://github.com/DevZer0D4Y/MCXONE-iOS",
+    "https://github.com/DevZer0D4Y/MinecraftStoryMode-iOS",
+    "https://github.com/DevZer0D4Y/P4G-iOS",
+    "https://github.com/DevZer0D4Y/Skate2-iOS",
+    "https://github.com/DevZer0D4Y/SonicFreeRiders-iOS",
+    "https://github.com/DevZer0D4Y/SonicGenerations-iOS",
+    "https://github.com/DevZer0D4Y/TheChoicerVoicer-iOS",
+    "https://github.com/DevZer0D4Y/UT2004-iOS",
+    "https://github.com/DevZer0D4Y/UT3-iOS",
+    "https://github.com/DevZer0D4Y/inFAMOUS2-iOS",
+    "https://github.com/DevZer0D4Y/klk-ios",
+    {
+      "url": "https://github.com/DevZer0D4Y/phonebox-iOS",
+      "prerelease": true
+    },
+    "https://github.com/rebelancap/Project-Midas-ios",
+    "https://github.com/rebelancap/VisionDrop",
+    "https://github.com/rebelancap/nightfire-recomp-ios"
   ],
   "index": [
     "https://download.videolan.org/pub/videolan/vlc-iOS/"
