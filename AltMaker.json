@@ -9,9 +9,9 @@
   "patreonURL": "https://ripestore.github.io/",
   "tintColor": "#6156e2",
   "featuredApps": [
-    "com.underdecodedhd.gen2recomped",
-    "com.aoshuang.manicemu",
-    "com.aigch.OpenParsec"
+    "org.jellyfin.expo",
+    "com.christianselig.Apollo",
+    "com.underdecodedhd.gen2recomped"
   ],
   "apps": [
     {
@@ -2241,7 +2241,7 @@
           "date": "2026-08-19T03:07:25Z",
           "localizedDescription": "App Store 1.4 Ver.",
           "downloadURL": "https://github.com/RipeStore/spark/releases/download/v1.4.0/Spark_1.4.ipa",
-          "size": 366002091,
+          "size": 373472927,
           "minOSVersion": "18.0"
         }
       ],
@@ -2287,7 +2287,7 @@
           "date": "2026-08-19T03:25:09Z",
           "localizedDescription": "RC1 Duo Support Optimizations PE Widescreen Support for Portrait iPhone Misc.",
           "downloadURL": "https://github.com/RipeStore/aurora/releases/download/1.0.0/Aurora_1.0.ipa",
-          "size": 79313762,
+          "size": 80909284,
           "minOSVersion": "18.0"
         }
       ],
@@ -11050,19 +11050,26 @@
     {
       "name": "Apollo",
       "bundleIdentifier": "com.christianselig.Apollo",
-      "developerName": "Balackburn",
-      "subtitle": "Altstore source and website for Apollo for Reddit (with ImprovedCustomApi)",
-      "localizedDescription": "Apollo for Reddit with Apollo-Reborn:\n\nThis AltStore source distributes Apollo for Reddit (Christian Selig) powered by the Apollo-Reborn tweak.\n\nAvailable Sources:\n\nStandard and No Extensions keep Apollo's classic UIKit appearance, including the bottom-tab swipe-back gesture. The GLASS variants opt into the iOS 26 Liquid Glass redesign and bundle the Liquid Glass alternate-icon catalog - pick these only on iOS 26+.\n\nWebsite:\n\nThis project is not affiliated with Apollo or Christian Selig.",
+      "developerName": "Apollo-Reborn",
+      "subtitle": "iOS tweak for Apollo Reddit app - use your own API keys, unlocked Ultra features, and other enhancements",
+      "localizedDescription": "Apollo-Reborn:\n\nApollo-ImprovedCustomApi is now Apollo-Reborn.\n\nApollo Reborn team: @JeffreyCA, @icpryde, @jordanearle, @nickclyde, @DeltAndy123 ❤️.\n\nThe download page offers Apollo Reborn (with Apollo's app extensions plus the Apollo-Reborn widgets) and Apollo Reborn No Extensions. They are the same app and install on the same iOS versions. Liquid Glass only turns on with iOS 26 or later; on iOS 26 and 27 you can switch back to the classic look in Settings → Apollo Reborn → Interface → Appearance. The difference is how much it costs to sideload:\n\n• Apollo Reborn No Extensions strips all app extensions (including widgets), so it only needs 1 App ID - the reliable choice on a free Apple ID that's running low.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.christianselig.Apollo.png",
-      "tintColor": "#7b63d9",
+      "tintColor": "#cca87a",
       "category": "social",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/Apollo-Reborn/Apollo-Reborn@main/img/settings.jpg",
+        "https://cdn.jsdelivr.net/gh/Apollo-Reborn/Apollo-Reborn@main/img/custom.jpg",
+        "https://cdn.jsdelivr.net/gh/Apollo-Reborn/Apollo-Reborn@main/img/recents.jpg",
+        "https://cdn.jsdelivr.net/gh/Apollo-Reborn/Apollo-Reborn@main/img/translation.jpg",
+        "https://i.redd.it/snoovatar/avatars/ef90ed21-4a24-4a78-b535-848d4efc6378.png?s=100"
+      ],
       "versions": [
         {
           "version": "1.15.11",
-          "date": "2026-12-24T22:27:03Z",
-          "localizedDescription": "These IPAs are the official Apollo-Reborn builds, re-hosted here so this long-standing AltStore source keeps working for existing users. Apollo-Reborn also runs its own website and sources at https://apolloreborn.app\n\nFeatures:\n\n• Put the Holiday extras on one page under Settings → Appearance → Theme Manager → Reborn Themes → Holiday, with a Holiday Theme switch for all of them and a Snowfall slider for how much snow falls (#1936: @icpryde).\n\n• The slider's middle is today's amount and the right end is four times that; dragging it all the way left turns Snowfall off.\n\n• Show Apollo in your iPhone's language, or in another one you pick under Settings → Apollo Reborn → Language: its own screens, the Apollo Reborn settings, menus, alerts and what VoiceOver reads (#1961: @icpryde).\n\n• Simplified and Traditional Chinese, Japanese, Korean, German, Spanish, French, Italian, Dutch, Polish, Portuguese (Brazil) and Russian are included, and Google translates 34 more when you pick one.\n• Posts, comments and names stay as they are; translating posts is still under Settings → General → Translation.\n\n• Play YouTube videos right in the post: Settings → General → Open in App → YouTube is now a choice of Off, YouTube App, Classic Player or Play in Post, and yours stays as it was until you change it (#1965: @icpryde).\n\n• The video moves to the top of the page when you open the comments, and to the Picture in Picture card when you scroll past it there with In-App PiP on.\n• Open in YouTube, on the post, the card and in the fullscreen player's menu, carries on from the same second.\n\n• Open the Picture in Picture card from any feed video with In-App PiP on: hold the video and pick Picture in Picture, or tap the PiP button in the fullscreen player, which now also shows with autoplay on and in compact feeds (#1927: @cachrisman, @icpryde).\n\n• The card keeps playing while you scroll and open other posts, and goes back into its own post when you scroll to it.\n• Settings → General → Picture-in-Picture gets Return Video to Post, When Another Video Gets Sound and Unmute When Opened.\n• With Enable PiP When Leaving App on, YouTube videos can play in the system's PiP window too.\n\n• Add Anime Lookup under Settings → Apollo Reborn → Anime Lookup, off by default: Look Up Anime in a post's ••• menu finds the series the post is about, so you can add it to your AniList, MyAnimeList or Kitsu list or open it there (#1939: @icpryde).\n\n• Links to a series on AniList, MyAnimeList, Kitsu or AniDB open the same sheet, whichever of the trackers your list is on. Looking a series up needs no account.\n\n• Show Outside Apollo, off by default, lists your tabs in the Dynamic Island and on the Lock Screen while you're in another app (iOS 17 and a build with extensions).\n\n• Press and hold •••, Sort and the other menu buttons in the navigation bar, or the feed title, and slide to an option before letting go, the way iOS menus work, instead of the menu opening only once you lift your finger (#1921: @icpryde).\n\n• Add a Search Bars setting under Settings → Apollo Reborn → Interface → Display \u0026 Navigation on Liquid Glass: keep the search field under feed titles and Find in Comments in threads (On), hide them until you pull down (Hidden), or turn them Off (#1899: @IllIIllIllIllII, @Dragooon).\n\n• With Off, ••• → Find in Comments still opens a search bar for that one search, and Settings' own search field hides like Hidden instead.\n\n• Add Customize Editor Toolbar under Settings → Apollo Reborn → Interface: put the buttons above the keyboard in any order and hide the ones you never use (#1952: @icpryde).\n\n• With Liquid Glass off, choose which buttons sit in the row and which go in the ••• menu.\n\n• Translate your own comment or post title before posting, with a Translate button above the keyboard and Translate To. in the title's edit menu (iOS 16 and later); turn it off or pick the engine under Settings → General → Translation → Composer (#1949: @icpryde).\n• Cap the iPhone Duo side rail's Back button and its trophy and ••• pill with Snow on Tab Bar too; the caps follow the buttons through presses, menus and folds (#1905: @IllIIllIllIllII).\n\nFixes:\n\n• Fix a crash when tapping a comment to collapse it, which could happen with the same post open twice (#1964: @icpryde).\n\n• Show the GIF in a comment you just posted right away, instead of only its caption until a pull to refresh (#1938: @icpryde).\n• Look up deleted comments only in the posts you ask for: the setting is now Off or On, and On adds Show Deleted Comments to a post's ••• menu. Always Show is gone, and anyone using it moves to On (#1955: @icpryde).\n\n• When the archive behind it is down, Apollo says so. With Tap to Show on, one tap opens a hidden comment instead of two, and reopening a post no longer leaves blank rows.\n\n• Keep a spoiler you've revealed showing in Share as Image, the hold preview and Select Text, instead of it coming back as a SPOILER pill there (#1890: @Thetromboneman1).\n• Stop the feed freezing for a moment each time more posts load, a freeze that grew the further you scrolled and could make a tap to stop the feed land late (#1926: @icpryde).\n• Smooth out jerky scrolling with Profile Picture Tab Icon on: the tab's picture was redrawn for every new author that scrolled by (#1957: @icpryde).\n• Stop the picture freezing for a second or two at the start of a video on very fast connections (#1963: @icpryde).\n• Keep a video playing after you scrub it when the controls appear mid-slide, instead of it staying paused (#1954: @icpryde).\n\n• Play streamain goal clips from r/soccer in the feed again, and add streamff.top (#1968: @icpryde).\n• Stop the feed showing through for a moment while a YouTube video opens in the classic player, and mark a post read when its X link opens through Nitter or in another app (#1965: @icpryde).\n• Unmute the video in Gallery View's viewer and in the iPhone Duo's post column with a volume button, as the feed and the fullscreen viewer already do (#1932: @icpryde).\n\n• Show the lock from the first frame when you come back to Apollo the first time after turning on Lock with Face ID \u0026 Passcode, instead of the feed showing for a moment (#1931: @icpryde).\n• Spread NSFW posts through r/all with All+ on, instead of an occasional run of dozens in a row when one post on a page ranked far below the rest (#1933: @icpryde).\n\n• Dim read post titles in every Theme Gallery theme, so you can tell read posts from unread ones; in 65 of the 100 theme modes they looked almost the same (#1900: @icpryde).\n• Clear the blue dots on new app icons once you've opened their pack, and stop iOS's \"You have changed the icon\" message after every update on some sideloaded installs (#1948: @icpryde).\n• Wrap long limit titles in Settings clear of their value on narrow screens or with larger text, and close the keyboard on a tap outside the field (#1940: @icpryde, @AcornElf).\n• Forget a post's comment count when you remove it from Recently Read or clear the list, instead of the post still showing a \"+N\" new comments bubble in feeds and \"N New\" in its thread (#1945: @IllIIllIllIllII).\n• Pause Snowfall while the photo picker, the Files picker or the share sheet is open, so taps work in them again on a device, such as picking a photo, saving a backup or sending from Messages (#1902, #1915, #1944: @IllIIllIllIllII, @EricKirschenmann).\n\n• It pauses over Gallery View too, and over a photo opened full screen from the iPhone Duo's Post \u0026 Comments.\n\n• A \"more replies\" row that fails to load tries once more instead of staying put until a pull to refresh.\n\n• Hide the tab bar on the first scroll down from the top with Hide Bars on Scroll set to Left or Right, instead of it staying up after you go Back (#1920: @IllIIllIllIllII).\n• Stop comments and post text flashing on the Mac when Apollo's window gains or loses focus (#1956: @icpryde).\n• Stop blocked analytics from keeping Apollo running after you leave it, and from slowly using more memory while it's open (#1962: @icpryde).\n• Keep your place in a thread's comments when you fold or unfold the iPhone Duo, instead of the first fold jumping to the top of the thread and later unfolds moving it a few lines (#1925: @icpryde).\n• Keep your place in the feed on the folded iPhone Duo when you leave Apollo and come back, instead of it landing a few posts higher or lower each time (#1942: @Tokahiro).\n• Bring the tab names back when Icon-Only Tab Bar is turned off on the iPhone Duo after the side rail has shown, even while the bar is minimized (#1919: @IllIIllIllIllII).\n• Keep Back's glass bubble in the iPhone Duo's side rail after a menu or a scroll with Collapse Navigation Actions on (#1918: @IllIIllIllIllII).\n\n• Fix Icon-Only Tab Bar on the iPad with Liquid Glass off or on iPadOS 18: the icons are whole and evenly spaced, and turning it off brings the tab names back (#1922: @icpryde).",
-          "downloadURL": "https://github.com/Balackburn/Apollo/releases/download/v1.15.11_4.3.0/Apollo-Reborn-4.3.0-NOEXTENSIONS.ipa",
-          "size": 128107798,
+          "date": "2027-01-01T05:39:28Z",
+          "localizedDescription": "Features:\n\n• Give each saved category a color and a symbol under Settings → Apollo Reborn → Saved Categories, and see them on the saved triangle of posts and comments (#1978, #1982: @DeltAndy123, @icpryde).\n\n• A saved item's ••• and hold menus have Categories to change where it's filed; before, you could only pick one right after saving. In the comments, hold the save button for the same list.\n• With All Items showing, the Saved page names each item's category.\n\n• Add three app icons: Glitch.exe and Blueprint in Helios, and Duo in Concepts (#2000: @IllIIllIllIllII).\n\nFixes:\n\n• Fix Pixel Pals crashing Apollo, or losing the ball, when you fed your pet or started a game while another game was still going (#2001: @icpryde).\n• Fix a crash while a picture was loading and there wasn't enough memory to draw its blurry preview (#2001: @icpryde).\n• Open links written as app:// on their web page, instead of a tap doing nothing and Open in Safari crashing Apollo (#1981: @EricKirschenmann).\n• Go straight to YouTube when it won't play a video in the post, such as an age-restricted one, with YouTube set to Play in Post, instead of stopping at an error in the classic player first (#1980: @icpryde).\n• Keep a message thread open on the same message when you fold, unfold or turn the iPhone Duo, along with what you're typing, instead of closing the phone taking you back to Boxes (#2003: @icpryde).\n\n• On any iPhone with Liquid Glass off, tapping the message box no longer leaves the conversation blank until you scroll.\n\n• Stop the picture covering a post's NSFW or Spoiler tag when its flair is longer than its title, and stop cutting those flairs short (#1986: @icpryde).",
+          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.1/Apollo-Reborn-4.3.1.ipa",
+          "size": 142642683,
           "minOSVersion": "15.0"
         }
       ],
@@ -12944,9 +12951,9 @@
         {
           "version": "1.6.8",
           "date": "2026-10-22T06:08:16Z",
-          "localizedDescription": "• Fully compatible with Duo.\n• This version needs iOS 18 or newer.\n• Fixed verification file access (Thanks to Alrosa-lucas).\n• Refined all Keka icons.\n• Using new mono icons for Clear and Tinted theme modes.\n• Czech translation updated (Thanks to @ferben) #1773.\n\n• File Picker Fix.",
-          "downloadURL": "https://github.com/RipeStore/Keka/releases/download/v1.6.8/com.aone.Keka-iOS_1.6.8.ipa",
-          "size": 21276636,
+          "localizedDescription": "Please report with a screenshot and some feedback if possible. Include an email so further feedback can be provided.\n\n• Fully compatible with Duo.\n• This version needs iOS 18 or newer.\n• Fixed verification file access (Thanks to Alrosa-lucas).\n• Refined all Keka icons.\n• Using new mono icons for Clear and Tinted theme modes.\n• Czech translation updated (Thanks to @ferben) #1773.",
+          "downloadURL": "https://github.com/RipeStore/Keka/releases/download/v1.6.8/Keka_1.6.8.ipa",
+          "size": 21540193,
           "minOSVersion": "18.5"
         }
       ],
@@ -13240,6 +13247,40 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
+      }
+    },
+    {
+      "name": "Jellyfin",
+      "bundleIdentifier": "org.jellyfin.expo",
+      "developerName": "RipeStore",
+      "subtitle": "Your media, on your terms",
+      "localizedDescription": "The Jellyfin project is an open source, free software media server. No fees, no tracking, no hidden agenda. Get our free server to collect all your audio, video, photos, and more in one place.\n\nTo use the app, you must have a Jellyfin server set up and running. Find out more at https://jellyfin.org\n\nWith a Jellyfin server, you can:\n\n• Watch Live TV and recorded shows from your Jellyfin server (additional hardware/services required).\n• Stream your media to your iOS/iPadOS device.\n• View your collection in an easy to use interface.\n\nThis is the official Jellyfin companion app. Thank you for using Jellyfin!",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/org.jellyfin.expo.png",
+      "tintColor": "#5670c8",
+      "category": "entertainment",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/RipeStore/jellyfin@main/screenshots/screenshot_01.webp",
+        "https://cdn.jsdelivr.net/gh/RipeStore/jellyfin@main/screenshots/screenshot_02.webp",
+        "https://cdn.jsdelivr.net/gh/RipeStore/jellyfin@main/screenshots/screenshot_03.webp",
+        "https://cdn.jsdelivr.net/gh/RipeStore/jellyfin@main/screenshots/screenshot_06.webp",
+        "https://cdn.jsdelivr.net/gh/RipeStore/jellyfin@main/screenshots/screenshot_07.webp"
+      ],
+      "versions": [
+        {
+          "version": "1.8.0",
+          "date": "2027-01-01T05:44:34Z",
+          "localizedDescription": "• Fixes background audio playback (finally).\n\n• Updates supported locales.",
+          "downloadURL": "https://github.com/RipeStore/jellyfin/releases/download/v1.8.0/Jellyfin_1.8.0.ipa",
+          "size": 4496841,
+          "minOSVersion": "12.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Allow Jellyfin to access your camera.",
+          "NSMicrophoneUsageDescription": "Allow Jellyfin to access your microphone"
+        }
       }
     }
   ]
