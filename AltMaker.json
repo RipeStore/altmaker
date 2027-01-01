@@ -9,8 +9,8 @@
   "patreonURL": "https://ripestore.github.io/",
   "tintColor": "#6156e2",
   "featuredApps": [
-    "com.aoshuang.manicemu",
     "com.underdecodedhd.gen2recomped",
+    "com.aoshuang.manicemu",
     "com.aigch.OpenParsec"
   ],
   "apps": [
@@ -594,47 +594,6 @@
       }
     },
     {
-      "name": "Winston",
-      "bundleIdentifier": "lo.cafe.winston",
-      "developerName": "lo-cafe",
-      "subtitle": "A beautiful and native Reddit client for iOS",
-      "localizedDescription": "Step into Winston's embracing world! Winston is an elegant, open-source, native crafted Reddit client for iOS that pushes user experience to the next level.\n\n⚠️ We're hard at work! Both Winston and this README are works in progress. Watch this space for updates!\n\n🛠️ How to Install:\n\nAt the moment, Winston hasn't made its grand appearance on the App Store. But worry not! Here's how you can get your hands on Winston: Please note, Winston's minimum version is now iOS 17.\n\n• TestFlight: Take part in Winston's journey by joining our TestFlight here. Be aware that this could be full or unavailable due to TestFlight's occasional downtimes.",
-      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/lo.cafe.winston.png",
-      "tintColor": "#c6973d",
-      "category": "social",
-      "versions": [
-        {
-          "version": "1.1.5",
-          "date": "2024-06-24T08:53:08Z",
-          "localizedDescription": "• Fixed placeholder message alignment.\n\n• Added localization support.\n• Cleaned unused code and replaced glitchy book Lottie.\n• Removed old, unused TipJar component.\n• Added back GlobalLoaderProvider.\n• Fixed broken build.\n\n• Fixed many UI bugs and stutters; added new NukeUI Opt components.\n• Removed redundant code calling setAudioToMixWithOthers three times.\n\n• Fixed blur flash on app open.\n• Fixed cache clear button not working.\n• Added support for inline image within comments.\n• Improved spoiler handling in selftext.\n• Corrected tab bar hit detection in Split View on iPad.",
-          "downloadURL": "https://github.com/lo-cafe/winston/releases/download/v1.1.5/winston.ipa",
-          "size": 50003343,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "application-identifier",
-          "aps-environment",
-          "com.apple.developer.associated-domains",
-          "com.apple.developer.icloud-container-development-container-identifiers",
-          "com.apple.developer.icloud-container-environment",
-          "com.apple.developer.icloud-container-identifiers",
-          "com.apple.developer.icloud-services",
-          "com.apple.developer.team-identifier",
-          "com.apple.developer.ubiquity-container-identifiers",
-          "com.apple.developer.ubiquity-kvstore-identifier",
-          "get-task-allow",
-          "keychain-access-groups"
-        ],
-        "privacy": {
-          "NSDocumentsFolderUsageDescription": "Winston needs access to your documents to save/import themes.",
-          "NSFaceIDUsageDescription": "Uses FaceID to lock and unlock Winston",
-          "NSPhotoLibraryUsageDescription": "Winston needs access to your library to be able to download images."
-        }
-      }
-    },
-    {
       "name": "Locus",
       "bundleIdentifier": "com.chrismack.locus",
       "developerName": "ChrisMack32",
@@ -1084,27 +1043,34 @@
       }
     },
     {
-      "name": "Sorayomi",
+      "name": "Tsumiru",
       "bundleIdentifier": "com.suwayomi.tachideskSorayomi",
       "developerName": "Suwayomi",
-      "subtitle": "A free and open source manga reader app to read manga from a Tachidesk-Server instance",
-      "localizedDescription": "Here is a list of current features for interaction with Sorayomi:\n\n• Managing installed Extensions.\n• Interaction with your library.\n• Browsing installed sources.\n• Viewing manga and chapters.\n\n• Viewing chapter updates.\n\nNote: Keep in mind that Sorayomi and Suwayomi-Server are alpha software, so it can have issues. See Support and help if it happens.\n\nSupported Suwayomi versions:\n\nThese are the versions of [Suwayomi-Server that Sorayomi supports.\n\n[Release build:\n\n• [Suwayomi-Server v0.6.6+.\n\nAndroid:\n\nDownload *-android-all.apk file from latest release [the releases section.\n\niOS:\n\n• use AltStore to install Sorayomi in ios.\n\nWindows:\n\nDownload the latest .msi file from [the releases section.\n\nif you use WINGET, you can run.\n\nMacOS:\n\n• Extract the file.\n• Drag and drop the extracted app file to applications folder in finder.",
+      "subtitle": "A manga and webtoon reader for your Suwayomi server",
+      "localizedDescription": "Tsumiru (積みる) takes the 積, \"pile up\", from tsundoku (積ん読), the Japanese habit of buying books faster than you can read them. It swaps the \"read\" for miru, \"to look\".\n\nFeatures:\n\n• Webtoon reader. Chapters scroll into each other, and pinch-to-zoom keeps working mid-scroll.\n• Guided setup. The first launch looks for your server on the local network and connects to it.\n• Incognito mode. Read without adding to your history. Library categories can be hidden too.\n• Themes. 13 built-in themes, a custom accent colour and a pure black mode for OLED screens.\n• Server login. Supports the server's simple_login and ui_login modes and keeps credentials in the device's secure storage.\n\nWindows, macOS and web:\n\nDownload the build for your platform from Releases.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.suwayomi.tachideskSorayomi.png",
-      "tintColor": "#017dc7",
+      "tintColor": "#4d7dca",
       "category": "entertainment",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/Suwayomi/Suwayomi-Tsumiru@main/.github/readme-images/phone-series-framed.png"
+      ],
       "versions": [
         {
-          "version": "0.6.3",
-          "date": "2025-02-22T14:18:27Z",
-          "localizedDescription": "• fixed port number picker.",
-          "downloadURL": "https://github.com/Suwayomi/Tachidesk-Sorayomi/releases/download/0.6.3/tachidesk-sorayomi-0.6.3-ios.ipa",
-          "size": 27963820,
-          "minOSVersion": "12.0"
+          "version": "1.8.1",
+          "date": "2026-12-29T10:57:11Z",
+          "localizedDescription": "A manga and webtoon reader for your Suwayomi server.\n\n✨ New Features:\n\n• Added chapter filters saved per series and shared with WebUI, with Set as default and Reset (@aaronbamblett).\n• Added automatic sign-in on Android, iOS and desktop when a Simple Login session ends, after you sign in once more to save your password (@aaronbamblett).\n\n🚀 Improvements:\n\n• Opened the Sort options when tapping the chapter count on a series page (@aaronbamblett).\n• Sped up loading History (@yohanim).\n\n🧩 Fixes:\n\n• Fixed long strip jumping a screen when you tap to stop a moving page (@aaronbamblett).\n• Fixed long strip pages turning black when you scroll back to them on desktop and on Android devices with at least 6 GB of memory (@aaronbamblett).\n• Fixed migrations failing after the keyboard opened or the phone rotated (@aaronbamblett).\n• Fixed the Filter button disappearing on wide screens when a filter hides every chapter (@aaronbamblett).\n• Fixed the last page not saving in paged modes when you close the app right after turning a page (@aaronbamblett).\n• Fixed History showing one page behind where you stopped (@aaronbamblett).\n• Fixed Can't reach your server staying on screen after the server comes back (@aaronbamblett).\n• Fixed a grey bar behind the navigation buttons on Android (@aaronbamblett).\n• Fixed a crash at launch on Linux without a password keyring (@aaronbamblett).\n• Fixed the window opening too large for small screens on Windows (@aaronbamblett).\n• Fixed the app showing too small on Linux when reopened maximised or after the display scale changes (@aaronbamblett).\n• Fixed keyboard shortcuts not working on web after opening a series or chapter (@aaronbamblett).\n\nThanks to our Weblate translators: Ariq Pradipa Santoso for Indonesian and Kisnov for Catalan.\n\nMobile:\n\nAndroid: download the universal APK below and open it to install. Smaller APKs for specific chip types are also attached.\n\n• SideStore signs and refreshes the app on the device itself, with no computer needed after setup. Best for most people.\n• AltStore expires every 7 days and only refreshes while a computer running AltServer is switched on and on the same Wi-Fi as your phone.\n• TrollStore installs permanently with no expiry, but only works on older iPhones and iOS versions with the required vulnerability.\n\nWith SideStore or AltStore the app is re-signed periodically, which those tools automate. There is no App Store build.\n\nDesktop:\n\nWindows: download .-windows-x64.zip, extract it anywhere, and run tsumiru.exe.\n\nmacOS: download .-macos-universal.zip, extract it, and move the app to Applications. If macOS blocks the first launch, approve it under System Settings → Privacy \u0026 Security.\n\nLinux: the Flatpak is recommended and auto-updates.\n\nExisting Flatpak installs keep receiving updates under io.github.aaronbamblett.tsumiru; no data, settings or logins move. AppImage/deb also keep that ID.\n\nFor a portable option, download .-linux-x86_64.AppImage, mark it executable with chmod +x, and run it.\n\nWeb:\n\nDownload .-web.zip and serve its contents with any static web server.\n\nFull documentation.",
+          "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.8.1/tsumiru-v1.8.1-ios.ipa",
+          "size": 17655346,
+          "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
-        "privacy": {}
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Find and connect to your Suwayomi server on your local network.",
+          "NSPhotoLibraryAddUsageDescription": "Save manga pages to your photo library.",
+          "NSPhotoLibraryUsageDescription": "Save manga pages to your photo library."
+        }
       }
     },
     {
@@ -1316,33 +1282,6 @@
       }
     },
     {
-      "name": "iTransmission",
-      "bundleIdentifier": "com.plusmediapps.itransmission",
-      "developerName": "alexsvitlov",
-      "subtitle": "Fast and Lightweight Torrent App for iOS",
-      "localizedDescription": "Info:\n\niTransmission is a new and revamped version of the original app. iTransmission is a fast, easy and Free Bittorrent Client for iOS. This app is powered by the latest Trasnmission library and it will be updated when the awesome Transmission team updates the Transmission lib.\n\nFeatures of the app:\n\n• Open external torrent files via the app.\n\n• Suppots File app and file sharing.\n\n• Dark Mode.\n\nSupports iOS 13 and up.\n\nBuild:\n\nSimply download or clone the project, open XCode and run the app.\n\nRequirements:\n\n• A computer running macOS or Windows.\n• Internet connection.\n• Apple ID (email \u0026 password).",
-      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.plusmediapps.itransmission.png",
-      "tintColor": "#d263ac",
-      "category": "utilities",
-      "screenshotURLs": [
-        "https://itransmissiondev.web.app/images/MainAssets/Altstore.png"
-      ],
-      "versions": [
-        {
-          "version": "1.0.0",
-          "date": "2024-01-12T20:05:56Z",
-          "localizedDescription": "The very first release of iTransmission app for iOS.",
-          "downloadURL": "https://github.com/alexsvitlov/iTransmission/releases/download/1.0.0/iTransmission.ipa",
-          "size": 3718662,
-          "minOSVersion": "13.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
-    },
-    {
       "name": "Jellify",
       "bundleIdentifier": "com.cosmonautical.jellify",
       "developerName": "Jellify-Music",
@@ -1528,38 +1467,6 @@
       }
     },
     {
-      "name": "Ready",
-      "bundleIdentifier": "at.spiderlab.c64",
-      "developerName": "T-Pau",
-      "subtitle": "A Home Computer Emulator for iPad",
-      "localizedDescription": "With preliminary support for these computers:\n\n• Commander X16.\n\nIt is based on atari800, fuse, Vice, and x16-emulator, which provide accurate emulation of many hardware variants and peripherals.\n\nIt requires at least iPadOS 13.5.\n\nIt aims to approximate the feeling of using actual hardware:\n\n• Rather than configuring abstract settings, you select hardware components.\n• The software keyboard is a facsimile of the original, reflecting the different existing styles.\n• Even the noise of the disk drive is emulated.\n\nThe Library section offers a way to organize a large collection of games, demos and programs. The emulated hardware can be customized for each entry.\n\nThe Inbox provides a place to quickly try new programs. You can easily move the ones you want to keep to the library.",
-      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/at.spiderlab.c64.png",
-      "tintColor": "#6765d2",
-      "category": "games",
-      "screenshotURLs": [
-        "https://cdn.jsdelivr.net/gh/T-Pau/Ready@main/screenshot.png"
-      ],
-      "versions": [
-        {
-          "version": "1.6.1",
-          "date": "2024-05-09T23:33:36Z",
-          "localizedDescription": "• Add Commodore 128.\n• Add Atari 8-Bit Computers.\n• Add Commander X16.\n• Add Polyplay Trap Them Controller.\n• Add VIC-20 32K RAM expansion.\n• Update Vice to 3.5.",
-          "downloadURL": "https://github.com/T-Pau/Ready/releases/download/release-1.6.1/Ready-1.6.1.ipa",
-          "size": 73079686,
-          "minOSVersion": "13.4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "application-identifier",
-          "com.apple.developer.team-identifier",
-          "get-task-allow",
-          "keychain-access-groups"
-        ],
-        "privacy": {}
-      }
-    },
-    {
       "name": "VNDS",
       "bundleIdentifier": "me.octonezd.vnds",
       "developerName": "OctoNezd",
@@ -1662,36 +1569,6 @@
           "NSLocalNetworkUsageDescription": "Synkplay hosts a watch-party server on your local network so nearby devices can join it.",
           "NSMicrophoneUsageDescription": "Synkplay sends your voice to the people in your room while you speak."
         }
-      }
-    },
-    {
-      "name": "Syncara",
-      "bundleIdentifier": "app.syncara",
-      "developerName": "khaled-0",
-      "subtitle": "Carry your playlists everywhere, even when offline",
-      "localizedDescription": "Syncara:\n\nSync YouTube playlists offline. Because YT Music \\\u003cinsert reason here\\\u003e.\n\nFeatures:\n\n• Background playback.\n• Fluid gesture navigations.\n• Lyrics support.\n• Cross Platform (Android, IOS, MacOS, Linux and Windows).\n• Keyboard Shortcuts.\n\nLook \u0026 Feel:\n\n• Follows modern material-3 interface design guidelines.\n• Adaptive and responsive layout.\n• Dark and Night mode support.\n• Matches your system color scheme automatically.\n\nDownload:\n\nSyncara for all platform are primarily released on Github. Tap on your device icon to directly download.\n\nWindows:\n\nUnsigned msix / zipped executable is available. To install msix you need to run the following command in powershell as administrator.\n\niOS and MacOS:\n\nIOS: Unsigned (.ipa) builds are.\n\nNote: Use Sideloadly to install it. Here's a Video tutorial.\n\nMacOS: Available directly as app (.",
-      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/app.syncara.png",
-      "tintColor": "#c6494a",
-      "category": "entertainment",
-      "screenshotURLs": [
-        "https://cdn.jsdelivr.net/gh/khaled-0/Syncara@main/docs/screenshots/android_1.png",
-        "https://cdn.jsdelivr.net/gh/khaled-0/Syncara@main/docs/screenshots/android_2.png",
-        "https://cdn.jsdelivr.net/gh/khaled-0/Syncara@main/docs/screenshots/android_3.png",
-        "https://cdn.jsdelivr.net/gh/khaled-0/Syncara@main/docs/screenshots/android_4.png"
-      ],
-      "versions": [
-        {
-          "version": "0.1.9",
-          "date": "2025-12-31T06:15:21Z",
-          "localizedDescription": "NOTE: Please use Reset Library from preference screen if you have duplicate library entries.\n\nIt's been a long time since last release. Development has been slow, I've been busy as well.\n\nThis release introduces Local Library import feature. Now you can listen to your locally downloaded media as well in Syncara. I expect many bug reports as it's not polished as much.\n\nIn the meantime, I'm working on the following.\n\n• Revamping the Ui to more good looking one.\n• Adding LRCLib for lyrics.\n• Adding Localizations.\n\n• Rename playlist.\n\n• initial fastlane structures from IzzyOnDroid.\n\nNew Contributors:\n\n• @IzzySoft made their first contribution.",
-          "downloadURL": "https://github.com/khaled-0/Syncara/releases/download/0.1.9/syncara_ios_unsigned.ipa",
-          "size": 17724700,
-          "minOSVersion": "13.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
       }
     },
     {
@@ -2677,37 +2554,6 @@
       }
     },
     {
-      "name": "Tsumiru",
-      "bundleIdentifier": "com.suwayomi.tachideskSorayomi.tsumiru",
-      "developerName": "Suwayomi",
-      "subtitle": "A manga and webtoon reader for your Suwayomi server",
-      "localizedDescription": "Tsumiru (積みる) takes the 積, \"pile up\", from tsundoku (積ん読), the Japanese habit of buying books faster than you can read them. It swaps the \"read\" for miru, \"to look\".\n\nFeatures:\n\n• Webtoon reader. Chapters scroll into each other, and pinch-to-zoom keeps working mid-scroll.\n• Guided setup. The first launch looks for your server on the local network and connects to it.\n• Incognito mode. Read without adding to your history. Library categories can be hidden too.\n• Themes. 13 built-in themes, a custom accent colour and a pure black mode for OLED screens.\n• Server login. Supports the server's simple_login and ui_login modes and keeps credentials in the device's secure storage.\n\nWindows, macOS and web:\n\nDownload the build for your platform from Releases.",
-      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.suwayomi.tachideskSorayomi.tsumiru.png",
-      "tintColor": "#4d7dca",
-      "category": "entertainment",
-      "screenshotURLs": [
-        "https://cdn.jsdelivr.net/gh/Suwayomi/Suwayomi-Tsumiru@main/.github/readme-images/phone-series-framed.png"
-      ],
-      "versions": [
-        {
-          "version": "1.8.1",
-          "date": "2026-12-29T10:57:11Z",
-          "localizedDescription": "A manga and webtoon reader for your Suwayomi server.\n\n✨ New Features:\n\n• Added chapter filters saved per series and shared with WebUI, with Set as default and Reset (@aaronbamblett).\n• Added automatic sign-in on Android, iOS and desktop when a Simple Login session ends, after you sign in once more to save your password (@aaronbamblett).\n\n🚀 Improvements:\n\n• Opened the Sort options when tapping the chapter count on a series page (@aaronbamblett).\n• Sped up loading History (@yohanim).\n\n🧩 Fixes:\n\n• Fixed long strip jumping a screen when you tap to stop a moving page (@aaronbamblett).\n• Fixed long strip pages turning black when you scroll back to them on desktop and on Android devices with at least 6 GB of memory (@aaronbamblett).\n• Fixed migrations failing after the keyboard opened or the phone rotated (@aaronbamblett).\n• Fixed the Filter button disappearing on wide screens when a filter hides every chapter (@aaronbamblett).\n• Fixed the last page not saving in paged modes when you close the app right after turning a page (@aaronbamblett).\n• Fixed History showing one page behind where you stopped (@aaronbamblett).\n• Fixed Can't reach your server staying on screen after the server comes back (@aaronbamblett).\n• Fixed a grey bar behind the navigation buttons on Android (@aaronbamblett).\n• Fixed a crash at launch on Linux without a password keyring (@aaronbamblett).\n• Fixed the window opening too large for small screens on Windows (@aaronbamblett).\n• Fixed the app showing too small on Linux when reopened maximised or after the display scale changes (@aaronbamblett).\n• Fixed keyboard shortcuts not working on web after opening a series or chapter (@aaronbamblett).\n\nThanks to our Weblate translators: Ariq Pradipa Santoso for Indonesian and Kisnov for Catalan.\n\nMobile:\n\nAndroid: download the universal APK below and open it to install. Smaller APKs for specific chip types are also attached.\n\n• SideStore signs and refreshes the app on the device itself, with no computer needed after setup. Best for most people.\n• AltStore expires every 7 days and only refreshes while a computer running AltServer is switched on and on the same Wi-Fi as your phone.\n• TrollStore installs permanently with no expiry, but only works on older iPhones and iOS versions with the required vulnerability.\n\nWith SideStore or AltStore the app is re-signed periodically, which those tools automate. There is no App Store build.\n\nDesktop:\n\nWindows: download .-windows-x64.zip, extract it anywhere, and run tsumiru.exe.\n\nmacOS: download .-macos-universal.zip, extract it, and move the app to Applications. If macOS blocks the first launch, approve it under System Settings → Privacy \u0026 Security.\n\nLinux: the Flatpak is recommended and auto-updates.\n\nExisting Flatpak installs keep receiving updates under io.github.aaronbamblett.tsumiru; no data, settings or logins move. AppImage/deb also keep that ID.\n\nFor a portable option, download .-linux-x86_64.AppImage, mark it executable with chmod +x, and run it.\n\nWeb:\n\nDownload .-web.zip and serve its contents with any static web server.\n\nFull documentation.",
-          "downloadURL": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.8.1/tsumiru-v1.8.1-ios.ipa",
-          "size": 17655346,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "Find and connect to your Suwayomi server on your local network.",
-          "NSPhotoLibraryAddUsageDescription": "Save manga pages to your photo library.",
-          "NSPhotoLibraryUsageDescription": "Save manga pages to your photo library."
-        }
-      }
-    },
-    {
       "name": "DreamPlayer",
       "bundleIdentifier": "com.dreamplayer.app",
       "developerName": "RipeStore",
@@ -3264,34 +3110,6 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
-      }
-    },
-    {
-      "name": "StikPair",
-      "bundleIdentifier": "com.stik.StikPair",
-      "developerName": "StikDebug",
-      "subtitle": "A simple SwiftUI iOS app that creates a pairing file on-device",
-      "localizedDescription": "StikPair:\n\nA simple SwiftUI iOS app that creates a pairing file on-device, using iOS 27+ or tvOS 11+ wireless pairing. Powered by idevice. Replaced by StikDebug.\n\nRequirements:\n\n• iOS 27+.\n• To build: Xcode 27, Rust (aarch64-apple-ios + aarch64-apple-ios-sim), xcodegen.\n\nBuild:\n\nSet your signing team and run on a device.\n\niPhone or iPad:\n\n• Tap Pair iPhone or iPad and grant the Local Network prompt.\n• On the device: Settings › Privacy \u0026 Security › Developer Mode, scroll down, tap Pair with StikPair, and enter the PIN shown in the Live Activity.\n• When the \"Pairing complete\" notification arrives, return to the app and tap Export Pairing File.\n\nApple TV:\n\n• On Apple TV, open Settings › Remotes and Devices › Remote App and Devices.",
-      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.stik.StikPair.png",
-      "tintColor": "#31a5fa",
-      "category": "developer",
-      "versions": [
-        {
-          "version": "1.2.0",
-          "date": "2026-08-25T22:16:01Z",
-          "localizedDescription": "• Fix build action.\n• Apple TV wireless pairing.\n\nNew Contributors:\n\n• @CelloSerenity made their first contribution.",
-          "downloadURL": "https://github.com/StikDebug/StikPair/releases/download/v1.2.0/StikPair.ipa",
-          "size": 7735750,
-          "minOSVersion": "27.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "StikPair uses your local network to discover devices and complete pairing.",
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "StikPair can use location to keep running in the background while you complete pairing in Settings.",
-          "NSLocationWhenInUseUsageDescription": "StikPair can use location to keep running in the background while you complete pairing in Settings."
-        }
       }
     },
     {
@@ -4593,29 +4411,29 @@
       }
     },
     {
-      "name": "Twitter",
+      "name": "X",
       "bundleIdentifier": "com.atebits.Tweetie2",
-      "developerName": "orionblur",
-      "subtitle": "A tweak for Twitter that reverts branding to pre-2023, blocks ads, unlocks Twitter Blue features, and more!",
-      "localizedDescription": "NeoFreeBird-BHTwitter (tweak):\n\nThe ultimate way to tweak your Twitter/X experience.\n\nThis repository has been archived. All further development has been moved to the NeoFreeBird/app repository.\n\nSupporting the Project:\n\nI welcome all help on NeoFreeBird! Translations, bug fixes, and new features are all welcome. If you do see any issues with the app, feel free to open an issue and follow the templates provided. I also have a Ko-Fi linked in the repo if you wish to support me directly, but by no means is it required! NeoFreeBird will always be open-source and free to use.\n\nUsing your computer:\n\n• Install Theos.\n• Install cyan if you want sideload or TrollStore builds.\n• Clone the NeoFreeBird-BHTwitter repository:.\n\n• Make the build script executable:.",
+      "developerName": "NeoFreeBird",
+      "subtitle": "A modified Twitter app, with branding reverts, BHTwitter and other QoL modifications",
+      "localizedDescription": "NeoFreeBird:\n\nThe ultimate way to tweak your Twitter/X experience. Open the NeoFreeBird settings by holding the Twitter/X icon at the top of the main feed. See Opening the settings.\n\nOpening the settings:\n\nHold down the Twitter/X icon at the top of the main feed (the home timeline). The NeoFreeBird settings page opens.\n\nThere is no NeoFreeBird entry in Twitter's own Settings and privacy menu, in Privacy and safety, or in the iOS Settings app. If you cannot find the settings, you are most likely looking in the wrong place.\n\nWhich build do I need?:\n\nDEB packages contain only the tweak, not the app, so they cannot change the app icon or name. This is intended behaviour for now. Use an IPA or TIPA build if you want the full NeoFreeBird branding.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.atebits.Tweetie2.png",
-      "tintColor": "#209cf0",
+      "tintColor": "#3b82f6",
       "category": "social",
       "screenshotURLs": [
-        "https://cdn.jsdelivr.net/gh/orionblur/NeoFreeBird@v7/resources/main/1.png",
-        "https://cdn.jsdelivr.net/gh/orionblur/NeoFreeBird@v7/resources/main/2.png",
-        "https://cdn.jsdelivr.net/gh/orionblur/NeoFreeBird@v7/resources/main/3.png",
-        "https://cdn.jsdelivr.net/gh/orionblur/NeoFreeBird@v7/resources/main/4.png",
-        "https://cdn.jsdelivr.net/gh/orionblur/NeoFreeBird@v7/resources/timeline/timeline1.png"
+        "https://cdn.jsdelivr.net/gh/NeoFreeBird/app@v7/resources/main/1.png",
+        "https://cdn.jsdelivr.net/gh/NeoFreeBird/app@v7/resources/main/2.png",
+        "https://cdn.jsdelivr.net/gh/NeoFreeBird/app@v7/resources/main/3.png",
+        "https://cdn.jsdelivr.net/gh/NeoFreeBird/app@v7/resources/main/4.png",
+        "https://cdn.jsdelivr.net/gh/NeoFreeBird/app@v7/resources/timeline/timeline1.png"
       ],
       "versions": [
         {
-          "version": "7.1.0",
-          "date": "2026-10-05T04:33:00Z",
-          "localizedDescription": "New Features:\n\n• Added option to see quote and retweet numbers (with an option for unrounded counts).\n• Added an option to play a custom sound (under 7 seconds and with the AAC format) when a tweet is posted.\n\n• NeoFreeBird now has (preliminary!) support for MacOS!\n• Updated X to 12.31.1.\n\nFixes:\n\n• Fixed Spaces not loading.\n• Fixed all web views not loading (including Community Notes, reports, and web replying).\n• Fixed the header switching back to black from dim on iPad.\n• Fixed mute settings not loading.\n• Fixed ads showing up in the Tiktok-like video feed.\n• Fixed verified tweets not showing up in searches and edit histories when the \"Hide verified tweets\" option was on.\n• dev: Fixed formatting on MacOS.\n• Removed the \"Edit Tweet\" prompt showing up, this has been server-side for a while.\n• Removed tweet source labels from the codebase, as X has removed it from all API calls.\n• Fixed manual Grok Translate calls.\n• Complete Spanish translation, added localized terminology file.\n• Update Turkish localization and terminology.\n• Updated Croatian ( HR ) translations.\n• Revise Japanese localization strings for clarity.\n• Improve Arabic localization.\n• Update Korean localization.\n\nKnown Issues:\n\n• The option to see quote and retweet numbers is not localized. Most likely will be fixed in the next version.\n\nNew Contributors:\n\n• @polygonMicrosystems made their first contribution.\n• @MarioBarisa made their first contribution.\n• @ipapplus made their first contribution.\n• @hooray804 made their first contribution.",
-          "downloadURL": "https://github.com/orionblur/NeoFreeBird/releases/download/v7.1.0/orionblur-NFB-BHTwitter-sideloaded-Twitter_7.1.0_12.31.1.ipa",
-          "size": 257060615,
-          "minOSVersion": "15.0"
+          "version": "6.12.0",
+          "date": "2026-12-17T18:54:31Z",
+          "localizedDescription": "New Features:\n\n• Updated X to 12.53.\n• Updated the \"Copy Profile Details\" menu to use the newer menu design.\n\n• Added an option to change the format of the date and time a user joined.\n• Added an option to open the app to the \"Following\" tab by default.\n\nFixes:\n\n• Fixed an Apple Account sign-in prompt showing up during some launches.\n• Fixed share sheets showing up in the wrong places on iPads.\n• Fixed the Tenor module not replacing GIPHY results.\n• Fixed tracking params not being stripped from share sheet shares to other apps.\n• Fixed the Twitter logo changing size when the startup zoom animation plays.\n• Fixed Liquid Glass tab labels not hiding when the bar minimizes.\n\n• Update French translations [2026-12-12].\n• i18n(ar): translate custom refresh sound strings.\n• Update login title and add retry message in Japanese.\n• l10n(de): add missing German translations.\n• Update Brazilian and European Portuguese localizations.\n• L10n/ja cda435b v2.\n\nNew Contributors:\n\n• @imkrin made their first contribution.\n• @nonenoobgamer-lab made their first contribution.\n• @ph1leas-f0gg made their first contribution.",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.12.0/NeoFreeBird-sideloaded-X_6.12.0_12.53.ipa",
+          "size": 280242192,
+          "minOSVersion": "15.4"
         }
       ],
       "appPermissions": {
@@ -4626,6 +4444,8 @@
           "com.apple.developer.associated-appclip-app-identifiers",
           "com.apple.developer.associated-domains",
           "com.apple.developer.devicecheck.appattest-environment",
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
           "com.apple.developer.networking.carrier-constrained.app-optimized",
           "com.apple.developer.networking.carrier-constrained.appcategory",
           "com.apple.developer.pass-type-identifiers",
@@ -4638,6 +4458,8 @@
           "keychain-access-groups"
         ],
         "privacy": {
+          "NSAlarmKitUsageDescription": "Grok Bot can set alarms and timers when you ask it to.",
+          "NSCalendarsFullAccessUsageDescription": "Grok Bot can read your calendar when you ask about your schedule, and add, change, or delete events when you ask it to.",
           "NSCalendarsUsageDescription": "Add events to your calendar from X.",
           "NSCameraUsageDescription": "Capture and post photos and videos from X.",
           "NSContactsUsageDescription": "We will securely upload your contacts to our servers to help you connect with friends and suggest users to follow on X.",
@@ -4647,6 +4469,7 @@
           "NSMicrophoneUsageDescription": "Capture and post videos with sound from X.",
           "NSPhotoLibraryAddUsageDescription": "This lets you download photos and videos to your Photos.",
           "NSPhotoLibraryUsageDescription": "Allow access to share photos from your camera roll.",
+          "NSRemindersFullAccessUsageDescription": "Grok Bot can read your reminders when you ask about them, and add, change, or delete reminders when you ask it to.",
           "NSSpeechRecognitionUsageDescription": "Going forward, whenever you choose to share captions on this device, Apple will provide the service. Doing so helps make sure people of all hearing abilities can access your content.",
           "NSUserTrackingUsageDescription": "This helps X show you more relevant ads."
         }
@@ -5390,11 +5213,11 @@
       "category": "games",
       "versions": [
         {
-          "version": "0.9.5",
-          "date": "2027-01-01T04:38:10Z",
-          "localizedDescription": "Download the correct version for your computer below.\n\nAll games:\n\n• The app is now called RetroRecomped under its icon and in its window on every platform. Your saves, settings and updates carry on as before.\n\nColosseum and Heart of Orre:\n\n• Heart of Orre: big buildings on the roads are solid all round now, among them the Coilstone Tower, the fossil lab with its garage, the buried inn, the wind temple, the sand ship, truck wrecks and big rocks.\n• Heart of Orre: the rib skeletons, fossils, shell boulders and broken columns in the Coilstone Tower and the fossil lab are now solid along their whole shape.\n• Fixed: Heart of Orre could stop with an error while you walk, for example in Phenac after the fight outside the stadium.",
-          "downloadURL": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.9.5/Gen2Recomped-0.9.5-ios.ipa",
-          "size": 128090552,
+          "version": "0.9.6",
+          "date": "2027-01-01T05:06:04Z",
+          "localizedDescription": "Download the correct version for your computer below.\n\nColosseum and Heart of Orre:\n\n• Fixed in Heart of Orre: the egg in the thieves' camp by the Outskirt Stand could not be picked up later if your party was full when you dug it out. If that happened to you, it is still there: make room and press A at the pit.",
+          "downloadURL": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.9.6/Gen2Recomped-0.9.6-ios.ipa",
+          "size": 128093155,
           "minOSVersion": "14.0"
         }
       ],
@@ -6643,38 +6466,6 @@
       }
     },
     {
-      "name": "Anker",
-      "bundleIdentifier": "com.emirgn.anker",
-      "developerName": "emiregg",
-      "subtitle": "Spaced-repetition flashcards built for learning German - on your Mac, iPad and Android phone",
-      "localizedDescription": "Anker is German for anchor - it anchors words in your memory. (And yes, it sounds like Anki.).\n\nWhat's inside:\n\nA proper SRS engine.\n\n• FSRS scheduling (via ts-fsrs) with learning/relearning steps, desired retention, daily new/review limits that cascade through sub-decks, sibling burying, suspend/bury/flag, undo, and leech detection.\n• Note types: Wort (German vocabulary), Basic, Basic + reversed, Type the answer (letter-by-letter diff, umlaut-aware) and Cloze ({{c1::.}}).\n• Search with Anki-style syntax: deck:\"Deutsch::A1\" gender:die is:due -tag:done added:7 rated:1 german:haus.\n• Anki import (.apkg / .colpkg, old and new formats): decks, tags, images - and your review history replayed through FSRS, so your progress comes with you. CSV/TSV word lists and JSON backups too.\n\nMade for German.",
-      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.emirgn.anker.png",
-      "tintColor": "#af95eb",
-      "category": "utilities",
-      "screenshotURLs": [
-        "https://cdn.jsdelivr.net/gh/emiregg/anker@main/docs/screenshots/android-today-v3.png",
-        "https://cdn.jsdelivr.net/gh/emiregg/anker@main/docs/screenshots/android-study-v2.png",
-        "https://cdn.jsdelivr.net/gh/emiregg/anker@main/docs/screenshots/android-otto-v3.png"
-      ],
-      "versions": [
-        {
-          "version": "0.7.0",
-          "date": "2026-10-18T07:30:15Z",
-          "localizedDescription": "• v0.7.0: tap a word to see what it means.",
-          "downloadURL": "https://github.com/emiregg/anker/releases/download/v0.7.0/Anker-0.7.0.ipa",
-          "size": 1678860,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "Anker syncs your cards with the Anker app on your Mac over your local network.",
-          "NSMicrophoneUsageDescription": "Anker uses the microphone for voice chats with Otto, your German tutor."
-        }
-      }
-    },
-    {
       "name": "Ito",
       "bundleIdentifier": "moe.itoapp.ito",
       "developerName": "AtiinLabs",
@@ -6962,30 +6753,6 @@
           "NSCameraUsageDescription": "offdesk reads the sign-in code your hub shows, so you never type an address or a token on the phone.",
           "NSLocalNetworkUsageDescription": "Your hub is usually a Mac or a NAS on this Wi-Fi; offdesk connects to it directly."
         }
-      }
-    },
-    {
-      "name": "ProCraft",
-      "bundleIdentifier": "com.surfrpt1.procraft",
-      "developerName": "surfrpt1",
-      "subtitle": "This repository is retired",
-      "localizedDescription": "ProCraft (retired):\n\nThis repository is retired. v0.11.0 (2026-11-02) is the final release: no further features, fixes or support will be published here.\n\nThat project has its own maintainers and codebase; this repository is not part of it and is not affiliated with it. The v0.11.0 builds below stay online for anyone still using them.\n\nBy surfrpt1.\n\nAn open-source, clean-room raster painting studio in pure Rust: layered painting, a soft-round brush engine, and PNG import/export. Inspired by professional painting workflows; every line of code and every asset here is original.\n\nTrademark note: \"Procreate\" is a registered trademark of Savage Interactive. ProCraft is an independent project with its own name, branding and code, and is not affiliated with or endorsed by any other vendor.",
-      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.surfrpt1.procraft.png",
-      "tintColor": "#257d47",
-      "category": "other",
-      "versions": [
-        {
-          "version": "0.11.0",
-          "date": "2026-11-02T18:19:01Z",
-          "localizedDescription": "This repository is retired. v0.11.0 is the final release: no fixes or builds will be added here.\n\nv0.11.0 is the 8K canvas release: painting stays responsive on very large documents, projects save and reopen tile by tile, and tools that used to abort on a big canvas now report out-of-memory and roll back cleanly.\n\n8K canvas + lazy compositing:\n\n• Layer pixels live in 256 px copy-on-write tiles: painting, undo, layer moves, fills, text, liquify and masks all work tile by tile, with no separate path for large canvases.\n• Canvases grow to 8192 px (1080p / 4K / 8K presets) with a live layer + cache memory readout.\n\n• Project format v12 saves per-tile payloads and omits all-zero tiles; v1-v11 projects still open.\n\nFaster, steadier tools:\n\n• Shape fills rasterise by scanline spans instead of a per-pixel ray cast.\n• Box blur runs row-major, so filter previews stop stalling.\n• Animation playback reuses one texture and blends frames as integers.\n• Brush, fill and liquify paths stay dense across tile seams, with seam regression tests.\n\nCrash safety:\n\n• Out-of-memory is reported instead of aborting: liquify strokes roll back, transforms and filters fail cleanly, exports and saves return errors, and big-canvas texture guards degrade to the viewport renderer.\n• Corrupt project and brush files are rejected instead of panicking.\n\nLayers and masks:\n\n• Group actions menu: reorder, move a layer out of a group, multi-select and group the selection, group the active layer.\n• Layer and group renames are undoable.\n• Maskless layers fall back to the correct mask view instead of dropping it.\n\nMobile:\n\n• Android falls back to the GLES renderer when wgpu is unavailable.\n• Slide-over drawers stay above their dim layer, dialogs remain interactive, and the reference card opens in its own window.\n• Clearer top-bar pills, a faded File-menu row, centred mobile sheets, and the tablet file/view islands stay apart.\n\nBrushes:\n\n• Chalk and Airbrush are back to their dense reference look; Round keeps a round cap at both ends of a stroke; Marker lays a richer chisel band; Pencil paints in full colour.\n• Per-tool brush settings persist across relaunches.\n• Small Chalk grain fix and restored liquify pull.\n\nPages are capped at 8192 px per side, and layer tiles are allocated only where you paint. A never-painted page costs nothing; a fully painted layer roughly costs:\n\n• Pages above 2048 px, and any page larger than the GPU's texture limit, draw through the viewport renderer: only the visible rectangle is composited and uploaded, so 4K/8K do not need a 64/256 MB canvas texture in VRAM. At fit zoom below 75% the same path draws a box-filtered view.\n• Composite tiles keep a 96 MB cache on phones/tablets and 320 MB on desktop; the Layers panel shows live layer memory.\n• Undo keeps up to 32 steps and at most 256 MB per stack. Big pages are byte-limited rather than step-limited (a full 8K layer edit is the one-step worst case); a normal stroke only stores the tiles it touched.\n\n• Saving is tile-based (format v12) and skips empty tiles, but a fully painted multi-layer 8K project is still a large file.\n• GIF import is capped at 4096 px per side. On Android the app falls back to the GLES renderer when wgpu cannot start.\n\nWindows: unzip, run procraft.exe. iOS 17+: sideload the IPA. Android 10+: install the APK (allow unknown apps once).",
-          "downloadURL": "https://github.com/surfrpt1/procraft-old/releases/download/v0.11.0/ProCraft-ios-v0.11.0.ipa",
-          "size": 23893976,
-          "minOSVersion": "17.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
       }
     },
     {
@@ -9232,38 +8999,6 @@
       }
     },
     {
-      "name": "AeroStore",
-      "bundleIdentifier": "com.aero.aerostore.S32Z3HMYVQ",
-      "developerName": "Leviidev",
-      "subtitle": "AeroStore is a fork of SideStore - but with JIT on local device",
-      "localizedDescription": "AeroStore:\n\nA community-driven alternative app store for iOS. Sideload, manage, and refresh apps on your device - no jailbreak required.\n\nPairing File:\n\nOn first launch, AeroStore needs a pairing file to communicate with your device for installing and refreshing apps.\n\nGetting a pairing file:\n\n• AltServer - Connect your device to a computer running AltServer; the pairing file is generated automatically.\n• MobileDevicePairing - Use tools like idevicepair to generate one.\n• iLoader - Can fetch and import a pairing file directly on-device.\n• SideStore - If you already have SideStore set up, it can export its pairing file.\n\nYou can also tap Browse without pairing to explore available sources - add the pairing file later in Settings when you're ready to install or refresh.",
-      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.aero.aerostore.S32Z3HMYVQ.png",
-      "tintColor": "#2478fc",
-      "category": "other",
-      "versions": [
-        {
-          "version": "1.1.5",
-          "date": "2026-07-25T21:34:46Z",
-          "localizedDescription": "App Refresh \u0026 Install (AFC):\n\n• Fixed: AFC directory creation failure - A path parsing bug caused the staging folder on-device to never be created correctly, causing all IPA transfers to fail.\n• Improved: AFC error message - The \"AFC was unable to manage files\" error now includes a clear explanation and actionable steps instead of a cryptic one-liner.\n\n• Fixed: RPPairing support - Apps can now be fully installed and refreshed using the new RPPairing format required by iOS 26 and later.\n\nDevice Discovery \u0026 VPN:\n\n• Fixed: VPN peer IP discovery - AeroStore now reads the device IP directly from the kernel (ifa_dstaddr on the utun interface) instead of guessing via subnet math. This fixes device discovery for LocalDevVPN, IKEv2, and WireGuard on all iOS versions.\n• Fixed: TunnelConfig binding - VPN configuration settings (override IP, fake IP) were being ignored and replaced with hardcoded values. Now your actual settings are used.\n• Fixed: Pre-existing VPN tunnels not recognized - If LocalDevVPN was already active before AeroStore launched, it would not be detected. AeroStore now retargets the muxer address at startup to pick up already-active tunnels.\n• Fixed: Default VPN IP - The default override IP is now correctly set to 10.7.0.1 for all iOS versions (was incorrectly set to 192.168.1.50 on iOS 17.4+).\n\nUDID \u0026 Signing:\n\n• Fixed: \"Could not determine device UUID\" - fetchUDID() now falls back to reading the UDID from Info.plist if the minimuxer engine returns nil, preventing spurious \"unknown UDID\" errors during refresh.\n\nJIT (Just-In-Time Compilation):\n\n• New: JIT tab - JIT is now a first-class tab in the main tab bar (⚡️), no longer hidden as a button inside My Apps.\n• Fixed: JIT crash on launch - Pressing the JIT button would crash the app with \"Device mount check (Rust isMounted / isPairing)\". This was caused by StikJIT looking for its pairing file in a different location than where AeroStore stores it. AeroStore now syncs the pairing file to StikJIT's expected path at startup.\n\n🔧 Other Improvements:\n\n• Fixed: Crash recovery loop on IPA install - Fixed an infinite crash loop triggered by database corruption during app installation.\n• Fixed: UI rendering artifacts - Removed broken custom tab bar background code that caused black/white boxes to appear in the tab bar on certain devices.\n• Version: 1.1.5.",
-          "downloadURL": "https://github.com/Leviidev/AeroStore/releases/download/v1.1.5/AeroStore.ipa",
-          "size": 36086078,
-          "minOSVersion": "15.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.security.application-groups",
-          "com.apple.security.network.client",
-          "com.apple.security.network.server"
-        ],
-        "privacy": {
-          "NSLocalNetworkUsageDescription": "aerostore uses the local network to find and communicate with your device.",
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "aerostore uses location sparingly in the background to help keep the on-device JIT tunnel alive while you debug apps.",
-          "NSLocationWhenInUseUsageDescription": "aerostore uses location to keep the JIT debugging session active when the app is in use."
-        }
-      }
-    },
-    {
       "name": "AetherX",
       "bundleIdentifier": "com.leviidev.aetherx",
       "developerName": "Leviidev",
@@ -9346,32 +9081,6 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
-      }
-    },
-    {
-      "name": "AnimeGen",
-      "bundleIdentifier": "me.cranci.AnimeGen",
-      "developerName": "cranci1",
-      "subtitle": "A simple way to enjoy anime art",
-      "localizedDescription": "Index:\n\n• Third Party Software.\n\nScreenshot:\n\nYeah i need to add them.\n\nDownload:\n\nYou can download the IPA file for installation via TrollStore, AltStore, or Sideloadly. Alternatively, you can install the app via TestFlight. Please note that the nightly-IPA may be unstable. The Testflight beta build is recommended.\n\n• Testflight beta.\n\nAPIs:\n\nThanks to all the Developer that are providing this apis for public use! By cliccking the name of each API, you will be able to see the API website. Without them this project wouldn't exist, so thanks very much to all of them!\n\nIf you want to build the app yourself, follow these steps:\n\n• Ensure you have Xcode installed on your machine.\n• Clone the repo:.\n\n• Navigate to the directory:.",
-      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/me.cranci.AnimeGen.png",
-      "tintColor": "#3b82f6",
-      "category": "entertainment",
-      "versions": [
-        {
-          "version": "3.0.0",
-          "date": "2025-03-04T19:52:04Z",
-          "localizedDescription": "Finally AnimeGen v3.0.0. is here!:\n\nTook me a bit but i finally recoded the app completely. No new sources but they were all improved a lot. Some sources got removed since they were not working at lot for a lot of time.\n\nThe UI now is more simple and made to work all on the bottom of the screen. The app size is now 3 times smaller. The only real issue anyone could find is that it cant save .gif images yet.\n\nYou can either sideload the ipa or install AnimeGen via TestFlight.\n\nThe NSFW option has been removed and it will never return back.",
-          "downloadURL": "https://github.com/cranci1/AnimeGen/releases/download/v3.0.0/AnimeGen.ipa",
-          "size": 3026218,
-          "minOSVersion": "14.0"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSPhotoLibraryUsageDescription": "AnimeGen needs this to save images on the Photo Library."
-        }
       }
     },
     {
@@ -11045,71 +10754,6 @@
         "privacy": {
           "NSMicrophoneUsageDescription": "KittenTTS uses the microphone only when you record a short reference clip for voice cloning. Audio is processed on this device and is never uploaded.",
           "NSSpeechRecognitionUsageDescription": "KittenTTS can draft a transcript of your reference clip when you tap Transcribe. Recognition runs on this device only and the recording is never uploaded."
-        }
-      }
-    },
-    {
-      "name": "X",
-      "bundleIdentifier": "com.atebits.Tweetie2.x",
-      "developerName": "NeoFreeBird",
-      "subtitle": "A modified Twitter app, with branding reverts, BHTwitter and other QoL modifications",
-      "localizedDescription": "NeoFreeBird:\n\nThe ultimate way to tweak your Twitter/X experience. Open the NeoFreeBird settings by holding the Twitter/X icon at the top of the main feed. See Opening the settings.\n\nOpening the settings:\n\nHold down the Twitter/X icon at the top of the main feed (the home timeline). The NeoFreeBird settings page opens.\n\nThere is no NeoFreeBird entry in Twitter's own Settings and privacy menu, in Privacy and safety, or in the iOS Settings app. If you cannot find the settings, you are most likely looking in the wrong place.\n\nWhich build do I need?:\n\nDEB packages contain only the tweak, not the app, so they cannot change the app icon or name. This is intended behaviour for now. Use an IPA or TIPA build if you want the full NeoFreeBird branding.",
-      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.atebits.Tweetie2.x.png",
-      "tintColor": "#3b82f6",
-      "category": "social",
-      "screenshotURLs": [
-        "https://cdn.jsdelivr.net/gh/NeoFreeBird/app@v7/resources/main/1.png",
-        "https://cdn.jsdelivr.net/gh/NeoFreeBird/app@v7/resources/main/2.png",
-        "https://cdn.jsdelivr.net/gh/NeoFreeBird/app@v7/resources/main/3.png",
-        "https://cdn.jsdelivr.net/gh/NeoFreeBird/app@v7/resources/main/4.png",
-        "https://cdn.jsdelivr.net/gh/NeoFreeBird/app@v7/resources/timeline/timeline1.png"
-      ],
-      "versions": [
-        {
-          "version": "6.12.0",
-          "date": "2026-12-17T18:54:31Z",
-          "localizedDescription": "New Features:\n\n• Updated X to 12.53.\n• Updated the \"Copy Profile Details\" menu to use the newer menu design.\n\n• Added an option to change the format of the date and time a user joined.\n• Added an option to open the app to the \"Following\" tab by default.\n\nFixes:\n\n• Fixed an Apple Account sign-in prompt showing up during some launches.\n• Fixed share sheets showing up in the wrong places on iPads.\n• Fixed the Tenor module not replacing GIPHY results.\n• Fixed tracking params not being stripped from share sheet shares to other apps.\n• Fixed the Twitter logo changing size when the startup zoom animation plays.\n• Fixed Liquid Glass tab labels not hiding when the bar minimizes.\n\n• Update French translations [2026-12-12].\n• i18n(ar): translate custom refresh sound strings.\n• Update login title and add retry message in Japanese.\n• l10n(de): add missing German translations.\n• Update Brazilian and European Portuguese localizations.\n• L10n/ja cda435b v2.\n\nNew Contributors:\n\n• @imkrin made their first contribution.\n• @nonenoobgamer-lab made their first contribution.\n• @ph1leas-f0gg made their first contribution.",
-          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.12.0/NeoFreeBird-sideloaded-X_6.12.0_12.53.ipa",
-          "size": 280242192,
-          "minOSVersion": "15.4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "application-identifier",
-          "aps-environment",
-          "com.apple.developer.applesignin",
-          "com.apple.developer.associated-appclip-app-identifiers",
-          "com.apple.developer.associated-domains",
-          "com.apple.developer.devicecheck.appattest-environment",
-          "com.apple.developer.kernel.extended-virtual-addressing",
-          "com.apple.developer.kernel.increased-memory-limit",
-          "com.apple.developer.networking.carrier-constrained.app-optimized",
-          "com.apple.developer.networking.carrier-constrained.appcategory",
-          "com.apple.developer.pass-type-identifiers",
-          "com.apple.developer.payment-pass-provisioning",
-          "com.apple.developer.siri",
-          "com.apple.developer.team-identifier",
-          "com.apple.developer.usernotifications.communication",
-          "com.apple.developer.usernotifications.time-sensitive",
-          "com.apple.security.application-groups",
-          "keychain-access-groups"
-        ],
-        "privacy": {
-          "NSAlarmKitUsageDescription": "Grok Bot can set alarms and timers when you ask it to.",
-          "NSCalendarsFullAccessUsageDescription": "Grok Bot can read your calendar when you ask about your schedule, and add, change, or delete events when you ask it to.",
-          "NSCalendarsUsageDescription": "Add events to your calendar from X.",
-          "NSCameraUsageDescription": "Capture and post photos and videos from X.",
-          "NSContactsUsageDescription": "We will securely upload your contacts to our servers to help you connect with friends and suggest users to follow on X.",
-          "NSFaceIDUsageDescription": "Use FaceID to authenticate on X.",
-          "NSLocationUsageDescription": "Enjoy the X experience tailored to your location.",
-          "NSLocationWhenInUseUsageDescription": "Enjoy the X experience tailored to your location.",
-          "NSMicrophoneUsageDescription": "Capture and post videos with sound from X.",
-          "NSPhotoLibraryAddUsageDescription": "This lets you download photos and videos to your Photos.",
-          "NSPhotoLibraryUsageDescription": "Allow access to share photos from your camera roll.",
-          "NSRemindersFullAccessUsageDescription": "Grok Bot can read your reminders when you ask about them, and add, change, or delete reminders when you ask it to.",
-          "NSSpeechRecognitionUsageDescription": "Going forward, whenever you choose to share captions on this device, Apple will provide the service. Doing so helps make sure people of all hearing abilities can access your content.",
-          "NSUserTrackingUsageDescription": "This helps X show you more relevant ads."
         }
       }
     },
@@ -13356,6 +13000,246 @@
           "NSPhotoLibraryAddUsageDescription": "In order to save the video we will need access to your camera roll",
           "NSPhotoLibraryUsageDescription": "In order to save the video we will need access to your camera roll"
         }
+      }
+    },
+    {
+      "name": "LiquidAPK",
+      "bundleIdentifier": "com.heyobi.apkoniphone",
+      "developerName": "heyobi",
+      "subtitle": "Run Android apps on a non-jailbroken iPhone. No JIT: an AArch64 interpreter running real Android 14 (ART + framework)",
+      "localizedDescription": "LiquidAPK (apk-on-iphone):\n\nAndroid apps on a non-jailbroken iPhone, running on the phone itself. Not streaming, not a VM image: the APK's code runs on the iPhone in a no-JIT AArch64 interpreter, with Android's own runtime (ART), framework and libraries from AOSP 14 bundled in the app, and the Linux kernel, binder and Android's system services provided in-process, as Wine does for Windows programs.\n\nIt is a normal sideloaded app (SideStore / AltStore / Sideloadly): no JIT, no debugger, no jailbreak. \"No JIT\" means the iPhone's CPU never runs code generated at run time: there is no writable-executable memory. Android's own ART may still JIT-compile hot Java methods inside the guest, but what it produces is AArch64 guest code that the interpreter runs like any other.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.heyobi.apkoniphone.png",
+      "tintColor": "#3db9ca",
+      "category": "developer",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/heyobi/apk-on-iphone@main/docs/screenshots/iphone-home.jpg",
+        "https://cdn.jsdelivr.net/gh/heyobi/apk-on-iphone@main/docs/screenshots/host-cromite-page.jpg",
+        "https://cdn.jsdelivr.net/gh/heyobi/apk-on-iphone@main/docs/screenshots/host-qalculate.jpg"
+      ],
+      "versions": [
+        {
+          "version": "0.74.131",
+          "date": "2026-10-05T18:17:29Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/heyobi/apk-on-iphone/releases/download/v0.74.131/ApkOnIphone.ipa",
+          "size": 250344009,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "Saves the app's icon to Photos, for its Home Screen shortcut."
+        }
+      }
+    },
+    {
+      "name": "Yora",
+      "bundleIdentifier": "com.yora.app",
+      "developerName": "Challenge-4",
+      "subtitle": "🎶 A free open source, cross-platform music player for your local library and online music. No account, no ads, can be played offline",
+      "localizedDescription": "Yora:\n\nA free cross-platform music player that brings your local library and online music together in one place. Search, stream, download and organize your music. No account, no ads, no server: everything stays on your device.\n\nScreenshots shown with the Astral theme.\n\n🌃 Features:\n\n• 🎵 One library for everything: your local files and online tracks side by side, in the same playlists.\n• 🔎 Online search with instant preview: listen before you add a track to your library.\n\n• 📥 Playlist import from a link, in a few seconds.\n\n• 🔀 Full playback control: drag-and-drop queue, shuffle, repeat, crossfade, resume where you left off.\n• ↩️ Playlist editing with undo/redo, drag-and-drop, copy/paste and multi-selection.\n• 🎨 Themes: Light, Ash, Dark, Onyx, animated Aurora and Astral, or your own color and background image.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.yora.app.png",
+      "tintColor": "#8742ed",
+      "category": "entertainment",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/Challenge-4/Yora@main/assets/branding/buttons/android-apk.png"
+      ],
+      "versions": [
+        {
+          "version": "1.5.6",
+          "date": "2026-10-20T20:32:52Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/Challenge-4/Yora/releases/download/v1.5.6/yora-ios.ipa",
+          "size": 18951916,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryUsageDescription": "Choisir une image pour ton profil, une playlist ou un thème."
+        }
+      }
+    },
+    {
+      "name": "Aura",
+      "bundleIdentifier": "com.aura.goldian",
+      "developerName": "adrbn",
+      "subtitle": "iPhone, iPad, Apple Watch, Mac and Apple TV player for Navidrome and Subsonic. Free and open source",
+      "localizedDescription": "Aura:\n\nYour music server, on your iPhone, iPad, Apple Watch, Mac and Apple TV. A native player for Navidrome and Subsonic: lossless streaming, lyrics that light up word by word, mixes built from your own listening, and your whole library offline.\n\nOn the App Store as Aura: Navidrome Music Player · Free and open source · With your own server, or without one.\n\nOn iOS 15 to 17? rcky844 keeps an unofficial build for older devices: ancient-ios-support.\n\nStreaming your library needs a Navidrome server, or any server speaking Subsonic API 1.16.1 (OpenSubsonic extensions are used when offered). No server yet? Try Navidrome's public demo: https://demo.navidrome.org, user demo, password demo.\n\n• Install a sideloading tool on your iPhone: AltStore, SideStore or Feather.\n• Open the IPA in your sideloading tool and install it.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.aura.goldian.png",
+      "tintColor": "#ff4c6e",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-29T10:32:07Z",
+          "localizedDescription": "Aura v2.0.0 (build 679)  -  iPhone IPA and Mac app:\n\nAura has a new design, on every screen. This is the same version as the App Store's 2.0, now waiting for Apple's review. Native SwiftUI music player for Navidrome and Subsonic-compatible servers. This release carries both the sideload IPA for iPhone and iPad and the notarized Mac app.\n\nNew in build 679:\n\n• Apple Watch plays a song right away, while the rest of it is still coming from your iPhone, and fetches the next two ahead. It keeps the last 50 songs it played.\n• Your iPhone shows what your watch plays, and works as its remote.\n• Apple Watch gets its missing covers back, and its buttons stay readable with a white or pale accent color.\n• The questions iOS asks for photos, Siri and speech are full sentences in English too.\n\nNew in build 676:\n\n• Apple Watch plays on its own speaker, on the models that allow it. It tells you when a song is on its way and notifies you once it is there, and the cover and lyrics come along with it.\n• Lyrics: pick their text size in Settings.\n• Artist pages: choose the order of the sections, and hide the ones you don't want.\n• Share: a listening link made by your own server, when it allows it.\n• Sync with iCloud, off until you turn it on: your looks, page order, lyrics and mix settings follow you to your other devices. It works in the App Store version; iCloud is not available to the files below.\n\nNew in 2.0.0:\n\n• A new design on iPhone, iPad and Mac: albums, artists, playlists and mixes open on their cover, edge to edge, in its colors.\n• Your own files: import songs or whole folders from the Files app, even without a server (thanks to @kingchamakh91-ctrl, #67).\n• Landscape: the cover, the song and big controls. Swipe to change song, tap the time to enlarge it, or read the lyrics (thanks to @radenman87, #75).\n• Lyrics: shift a line, its verse or everything after it. On iOS 26, \"Sync Automatically\" puts the parts that drift back in place. Words light up more smoothly, and lines sung together light up together (thanks to @typowastaken, #81). Lyrics changed on your server show up the next time the song plays (thanks to @knitz10, #76).\n• Animated album covers on the Lock Screen, on iOS 26 (thanks to @sx273, #82).\n• Podcasts, AutoEq profiles in the equalizer, now with ten bands, and new icons for the app (#57).\n• Mixes can blend several genres into one, and a genre you left out can come back for the months you pick (thanks to @radenman87, #83).\n\n• Mac: artists and albums are links in song lists (thanks to @giacolees, #71, #72), a single click changes section again (#68, #69), and albums past the first 500 all show up (thanks to @bluesimusi, #56).\n• Apple TV (TestFlight): no more screen saver while music plays (thanks to @geraud03, #74), and a remote that answers better (thanks to @maximevaillancourt, #61, #62).\n• Lists: an A-Z rail on artists, albums and folders (thanks to @Anotuas, #93), sorting in Folders, a switch to hide the heart in song lists (thanks to @xndr78, #88), and faster scrolling with 20,000 songs and more.\n• Playback: the Lock Screen and the car show the song you hear (thanks to @Anotuas, #92), a switch for Autoplay (thanks to @starman-jp, #80), shuffle plays the whole album before the suggested songs, and skipping a song stops its stream right away (thanks to @loverlf, #84).\n• Servers with their own certificate (thanks to @fddsmash, #63).\n• New languages: Arabic, Hebrew, Indonesian and Vietnamese.\n\niPhone and iPad (sideload):\n\nStill com.aura.goldian: installing over an earlier sideload keeps your server, passwords, downloads and pins. Full-featured build, including the optional Soulseek (slskd) integration, which stays off until you turn on Settings → Beta Features. Siri is not available in the sideloaded IPA.\n\nYou need a sideload loader: AltStore, SideStore or Feather.\n\n• Open the file in the loader → Install.\n• First launch: trust your Apple ID in Settings → General → VPN \u0026 Device Management.\n• Open Aura, then add your server or import your files.\n\nFree Apple ID certificates expire every 7 days; paid developer certificates last a year. That is an iOS limit, not an Aura one.\n\nRequires iOS 18.0 or later.\n\nMac:\n\nSigned with a Developer ID and notarized by Apple, so it opens like any other app. Apple silicon and Intel, macOS 15 or later.\n\n• Drag Aura onto Applications.\n• Open Aura and sign in to your server.\n\nRequirements:\n\n• Your own music files, or a Navidrome, Airsonic, Gonic, or other Subsonic-API v1.16.1-compatible server.\n\nSupport \u0026 feedback:\n\n• Support the project: Ko-fi.\n\nThank you to everyone who buys a coffee on Ko-fi: you keep Aura going ❤️.",
+          "downloadURL": "https://github.com/adrbn/aura/releases/download/v2.0.0-build.679/Aura-v2.0.0-build.679.ipa",
+          "size": 67535658,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Aura connects to the music server on your local network that you configure, and to Aura on your Mac so this iPhone can control it.",
+          "NSPhotoLibraryAddUsageDescription": "Aura saves the covers you choose to keep to your photo library.",
+          "NSSiriUsageDescription": "Aura uses Siri so you can ask for an artist, an album, a song or a playlist out loud.",
+          "NSSpeechRecognitionUsageDescription": "Aura listens to a song on this iPhone, never to you, to place its lyrics where they are sung."
+        }
+      }
+    },
+    {
+      "name": "Piano Trainer",
+      "bundleIdentifier": "io.github.alexeychikk.pianotrainer",
+      "developerName": "alexeychikk",
+      "subtitle": "Shows played chords on your midi keyboard (and more)",
+      "localizedDescription": "piano-trainer:\n\nEar training for jazz piano, played at your MIDI keyboard.\n\nA local-first web app: no accounts, no backend, no installs. Practice data stays in the browser and is exportable. Desktop browser first - Web MIDI needs Chrome, Edge or Opera; everything is also playable with the on-screen keyboard.\n\nLive at, deployed from master by the Pages deploy workflow.\n\nRun it locally:\n\nRequires Node 22 (see .nvmrc) and pnpm 9 (corepack enable pnpm).\n\nOther scripts, all from the repository root:\n\nWeb MIDI needs a secure context: localhost and the deployed HTTPS site both qualify.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/io.github.alexeychikk.pianotrainer.png",
+      "tintColor": "#44b2ff",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-10-05T12:56:11Z",
+          "localizedDescription": "Unsigned iPad app. Install it with a free Apple ID - see docs/ios-install.md. Real-device behaviour is verified by the owner.",
+          "downloadURL": "https://github.com/alexeychikk/piano-trainer/releases/download/ios-v1.0.0/piano-trainer.ipa",
+          "size": 865565,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Muesli",
+      "bundleIdentifier": "com.phequals7.muesli.ios",
+      "developerName": "Muesli-HQ",
+      "subtitle": "Muesli for iOS: custom keyboard and on-device dictation app",
+      "localizedDescription": "if you want early access - email me at pranav@muesli.works.\n\nWhat is Muesli for iOS?:\n\nMuesli for iOS is the mobile companion to Muesli for macOS. It brings the same local-first product philosophy to iPhone: record speech, transcribe it on device with CoreML/ANE models, and keep audio and transcripts local unless you explicitly choose a cloud-backed summary provider.\n\nThe iOS app is not a one-to-one port of the macOS app. It is built around iPhone-native workflows:\n\n• Dictation app for recording, transcribing, copying, and sharing speech.\n• Custom keyboard extension for handing dictation from any text field to the main app and inserting the transcript back into the keyboard.\n• Meeting recorder for offline conversations, local transcription, saved transcripts, optional speaker transcript formatting, and structured notes.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.phequals7.muesli.ios.png",
+      "tintColor": "#5d8cd2",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.1.13",
+          "date": "2026-12-11T09:43:44Z",
+          "localizedDescription": "New models:\n\n• Cohere Transcribe 2 (~2.2 GB) and Cohere Transcribe 2 Nano (~480 MB). Both run on your iPhone and need iOS 18. The full model needs an iPhone with 8 GB of RAM. Long recordings are split at natural pauses, so words at the joins aren't dropped or repeated.\n• Bark 3.0 Clean (~447 MB): English, with fewer fillers and false starts.\n• Nemotron Unified (~626 MB): 25 European languages. It's a variant on the Nemotron card.\n• Canary 1B v2 (~570 MB): 25 languages. It transcribes in your phone's language if Canary supports it, otherwise in English.\n• Fluid Speech Pro (Clean) (~806 MB): 25 languages, with fewer fillers.\n• Cohere and Parakeet Unified are now at the top of the models list.\n• These models run in the Muesli app. The keyboard keeps using its own models.\n\nNew and improved:\n\n• Transcript cleanup: an optional on-device cleanup step using Muesli's Qwen 0.8B model (821 MB). It removes filler words, follows spoken corrections (\"Tuesday, no wait, Thursday\"), formats spoken lists and fixes obvious errors. Turn it on in Settings \u003e Models \u003e Cleanup.\n• Whisper speaks your language: Whisper now detects the language you speak. Transcripts and meeting summaries stay in that language instead of switching to English.\n• Liquid Glass: the floating tab bar, main buttons and controls in Home, Meetings, Settings and onboarding use Liquid Glass and smoother motion. Cards stay solid so text is easy to read. This respects Reduce Motion.\n• iPad: on an iPad, the app now says \"iPad\" instead of \"iPhone\" and shows an iPad icon.\n\nFixes:\n\n• Fixed a crash when starting a meeting with the Action Button. Meetings started in the background now start more reliably.\n\n• Keyboard dictations now sync to iCloud as soon as you open Muesli, instead of waiting for another upload.\n• The sync diagnostics backlog count is now accurate.\n\nPlease test:\n\n• Turn on Cleanup and dictate with filler words or a correction.\n• Start a meeting with the Action Button while Muesli is closed.\n• Speak a language other than English with Whisper. Check the transcript and summary.\n• On an iPad, check the app says iPad.\n\nDistributed through TestFlight. The attached IPA is App Store signed and kept as a record of the release. You can't install it directly.\n\nSource: 06ac864 (PRs #56, #57, #58, #63, #64, #65, #66, #67 and #68 since 0.1.12). Thanks to @STRML for Cohere Transcribe 2 (#68).",
+          "downloadURL": "https://github.com/Muesli-HQ/muesli-ios/releases/download/v0.1.13-build.1/Muesli.ipa",
+          "size": 61110118,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "aps-environment",
+          "beta-reports-active",
+          "com.apple.developer.applesignin",
+          "com.apple.developer.icloud-container-development-container-identifiers",
+          "com.apple.developer.icloud-container-environment",
+          "com.apple.developer.icloud-container-identifiers",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.team-identifier",
+          "com.apple.developer.ubiquity-container-identifiers",
+          "com.apple.developer.ubiquity-kvstore-identifier",
+          "com.apple.security.application-groups",
+          "get-task-allow",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Muesli uses the camera to scan a Mac setup QR code for private iCloud sync.",
+          "NSMicrophoneUsageDescription": "Muesli records your voice so it can transcribe speech into text on device.",
+          "NSSpeechRecognitionUsageDescription": "Muesli Keyboard uses on-device speech recognition to type what you say without leaving the app you are in."
+        }
+      }
+    },
+    {
+      "name": "Tools",
+      "bundleIdentifier": "com.boltapi.autodarts-tools",
+      "developerName": "creazy231",
+      "subtitle": "Tools for Autodarts enhances the gaming experience on autodarts.io",
+      "localizedDescription": "Tools for Autodarts is developed by the community and is not an integral part of the official Autodarts platform.\n\n🌐 Browser Extensions:\n\n• Chrome Web Store.\n• Firefox Add-ons.\n• MacOS \u0026 iOS App Store.\n\n🌐 AltStore Source:\n\n• View in Browser.\n\n🌐 Languages:\n\nTools for Autodarts speaks English, German and Dutch, in whichever language autodarts is set to. It has no language setting of its own, so the extension and the site never disagree on one screen.\n\n• Pick the language on autodarts, in Settings → General → Language or in the user menu, and Tools follows it.\n• System follows your browser's first language, if that is English, German or Dutch.\n• Any language Tools has no text for shows English, so a browser set to French under System gets English.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.boltapi.autodarts-tools.png",
+      "tintColor": "#5c82bd",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "3.7.0",
+          "date": "2026-12-24T11:19:22Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/creazy231/tools-for-autodarts/releases/download/3.7.0/autodarts-tools-ios.ipa",
+          "size": 14274782,
+          "minOSVersion": "15.6"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Kog",
+      "bundleIdentifier": "org.kog.player",
+      "developerName": "benwbooth",
+      "subtitle": "Cross-platform, format-comprehensive local music player",
+      "localizedDescription": "Install · User guide ·.\n\nKog is a free, open-source music player inspired by Cog. Play your albums, audiobooks, MIDI, tracker modules, and game soundtracks from one library - even when the music lives inside an archive.\n\n• Browse your files. Search folders and archives, build playlists, and save favorites.\n• Rediscover your collection. Random Radio keeps music coming from the folder you choose.\n• Listen around the house. Run a Kog server and stream your library to a browser or phone, with an independent queue on each device.\n\nPick your player:\n\nThe players share Rust audio and library code; each keeps its own playback queue. Native mobile apps are still in development; their guides describe installation and remaining limitations.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/org.kog.player.png",
+      "tintColor": "#3c80bd",
+      "category": "entertainment",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/benwbooth/Kog@main/docs/screenshots/web-mobile.jpg",
+        "https://cdn.jsdelivr.net/gh/benwbooth/Kog@main/docs/screenshots/android.png"
+      ],
+      "versions": [
+        {
+          "version": "0.11.4",
+          "date": "2026-11-12T05:50:06Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/benwbooth/Kog/releases/download/v0.11.4/Kog-0.11.4-ios-arm64-unsigned.ipa",
+          "size": 23672349,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Kog connects to your music server on the local network."
+        }
+      }
+    },
+    {
+      "name": "PT Mate",
+      "bundleIdentifier": "com.github.justlookatnow.ptmate",
+      "developerName": "JustLookAtNow",
+      "subtitle": "Team和NexusPHP类型的站点。",
+      "localizedDescription": "PT Mate:\n\nA Flutter-based private tracker client built with Material Design 3. PT Mate supports torrent browsing, search, and download management across multiple PT site types.\n\n📣 Official Telegram group: Join the PT Mate community.\n\nFeatures:\n\n• Browse torrents, search, view details, favorite items, and perform bulk actions.\n• Aggregated search across multiple sites.\n\n• Backup and restore, including WebDAV.\n• Cookie Cloud synchronization and batch configuration.\n\nThe following list is based on assets/sites/*.json (40 total):\n\n• Gazelle (1): DIC Music.\n• M-Team (1): M-Team.\n• RousiPro (1): 肉丝Pro(beta).\n• Unit3D (1): MonikaDesign.\n• Web (1): JPopSuki.\n\nScreenshots:\n\nScreenshots use demo data and sample covers.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.github.justlookatnow.ptmate.png",
+      "tintColor": "#d19719",
+      "category": "utilities",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/JustLookAtNow/pt_mate@master/screenshots/3.png",
+        "https://cdn.jsdelivr.net/gh/JustLookAtNow/pt_mate@master/screenshots/tasks.png",
+        "https://cdn.jsdelivr.net/gh/JustLookAtNow/pt_mate@master/screenshots/sites.png",
+        "https://cdn.jsdelivr.net/gh/JustLookAtNow/pt_mate@master/screenshots/edit.png"
+      ],
+      "versions": [
+        {
+          "version": "3.1.0",
+          "date": "2026-12-28T11:43:31Z",
+          "localizedDescription": "Secure-storage rollout:\n\n• Phase: phase1.\n• ENABLE_SECURE_STORAGE_TRANSACTIONS: false.\n• Android versionCode: 201.\n• Source commit: aa82fe65dbe11e3226c911a75e2951d5742b5bcb.\n\n📱 Android APK Downloads:\n\n• ARM64 APK (arm64-v8a): For modern 64-bit devices.\n\n💻 Desktop Downloads:\n\n• Windows x64: Windows installer for 64-bit systems.\n• Linux x64: Linux AppImage for 64-bit systems (portable, no installation required).\n• macOS x64: macOS DMG image for 64-bit systems.\n• macOS x64 (app): Zipped .app file for manual installation or use on systems where DMG is not preferred.\n\n🍎 iOS Downloads:\n\n• Unsigned IPA: For sideloading with tools like AltStore, Sideloadly, etc.\n• Xcode Archive: For developers to re-sign and distribute.",
+          "downloadURL": "https://github.com/JustLookAtNow/pt_mate/releases/download/v3.1.0/pt_mate-3.1.0-unsigned.ipa",
+          "size": 15738859,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
       }
     }
   ]
