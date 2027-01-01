@@ -9,9 +9,9 @@
   "patreonURL": "https://ripestore.github.io/",
   "tintColor": "#6156e2",
   "featuredApps": [
-    "org.jellyfin.expo",
-    "com.christianselig.Apollo",
-    "com.underdecodedhd.gen2recomped"
+    "dev.voxline.ios",
+    "io.narl.protonstream",
+    "org.jellyfin.expo"
   ],
   "apps": [
     {
@@ -3033,30 +3033,6 @@
       }
     },
     {
-      "name": "AetherPS4",
-      "bundleIdentifier": "com.aether.ps4ios",
-      "developerName": "Leviidev",
-      "subtitle": "PS4 Emulator for iOS \u0026 iPadOS (core with standalone app)",
-      "localizedDescription": "AetherPS4:\n\nExperimental PlayStation 4 emulation for iOS, built on shadPS4 with an ARM64-ported FEXCore x86-64 → ARM64 JIT and a native SwiftUI front end.",
-      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.aether.ps4ios.png",
-      "tintColor": "#306fcf",
-      "category": "games",
-      "versions": [
-        {
-          "version": "1.2",
-          "date": "2026-09-12T02:48:11Z",
-          "localizedDescription": "• Prevent iOS crash on first launch in a fresh sandbox.\n• Add 'Continue Anyway' button to SetupCheckView.\n\n• Replace Minecraft with Rocket League in README.\n\nNew Contributors:\n\n• @hernan0078 made their first contribution.\n• @itsjaylmao made their first contribution.",
-          "downloadURL": "https://github.com/Leviidev/AetherPS4/releases/download/v1.2/AetherPS4-iOS.ipa",
-          "size": 34208394,
-          "minOSVersion": "17.4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {}
-      }
-    },
-    {
       "name": "Husk",
       "bundleIdentifier": "com.husk.app",
       "developerName": "Leviidev",
@@ -5931,11 +5907,11 @@
       ],
       "versions": [
         {
-          "version": "2.15.2",
-          "date": "2026-12-28T01:33:08Z",
-          "localizedDescription": "• build(deps): bump the actions group with 4 updates[bot].\n• build: proton-sdk 0.19.2.\n• ci(deny): accept RUSTSEC-2026-0724 until zbus 6 can be used.\n• build: proton-sdk 0.20.\n\nNew Contributors:\n\n• @dependabot[bot] made their first contribution.",
-          "downloadURL": "https://github.com/narrrl/proton-stream/releases/download/v2.15.2/proton-stream-2.15.2-ios.ipa",
-          "size": 29792892,
+          "version": "2.16.0",
+          "date": "2027-01-01T06:02:39Z",
+          "localizedDescription": "• fix(player): wait for a lost connection, sort films after the episodes.",
+          "downloadURL": "https://github.com/narrrl/proton-stream/releases/download/v2.16.0/proton-stream-2.16.0-ios.ipa",
+          "size": 29816226,
           "minOSVersion": "17.0"
         }
       ],
@@ -7849,11 +7825,11 @@
       ],
       "versions": [
         {
-          "version": "1.9.3",
-          "date": "2026-12-31T07:48:44Z",
-          "localizedDescription": "TinyASR on-device transcription:\n\n• Add TinyASR as a fourth transcription engine on Mac, iPhone and iPad, with fast offline recognition and compact language packs (~30-40 MB each).\n\n• Select an explicit source language when using TinyASR; existing interruption checkpoints and subtitle segmentation apply automatically.\n\nSettings and model management:\n\n• Unify language pack, model, resolver and iCloud sync status controls across Task Configuration and Settings.\n\nDownloads:\n\n• macOS 26+: Voxline-1.9.3.zip (x86_64 arm64; ad-hoc signed; not notarized).\n• iOS / iPadOS 18+: Voxline-iOS-1.9.3.ipa (unsigned; sign with AltStore, SideStore or Xcode).\n\nKeep the same signing account and Bundle ID when reinstalling the IPA to preserve app data.",
-          "downloadURL": "https://github.com/yamakze/Voxline/releases/download/v1.9.3/Voxline-iOS-1.9.3.ipa",
-          "size": 9793824,
+          "version": "1.10.0",
+          "date": "2027-01-01T06:03:22Z",
+          "localizedDescription": "Proofreading and export:\n\n• Preview a new transcript for consecutive subtitles or a time range before replacing text. Other cues keep their edits.\n• Find and replace across a media item or selected subtitles, review timing and repeated lines, and correct drift using two sync points.\n• Resume playback and proofreading separately on each device. Undo and redo up to 20 edits in a session.\n• Export SRT, WebVTT, plain text or timestamped Markdown for selected lines, a full transcript or multiple media items.\n• Retranslate or polish selected subtitles even when other translation batches remain unfinished; unaffected batches stay ready to resume.\n\nDownloads:\n\n• macOS 26+: Voxline-1.10.0.zip (x86_64 arm64; ad-hoc signed; not notarized).\n• iOS / iPadOS 18+: Voxline-iOS-1.10.0.ipa (unsigned; sign with AltStore, SideStore or Xcode).\n\nKeep the same signing account and Bundle ID when reinstalling the IPA to preserve app data.",
+          "downloadURL": "https://github.com/yamakze/Voxline/releases/download/v1.10.0/Voxline-iOS-1.10.0.ipa",
+          "size": 9937559,
           "minOSVersion": "18.0"
         }
       ],
@@ -13280,6 +13256,613 @@
         "privacy": {
           "NSCameraUsageDescription": "Allow Jellyfin to access your camera.",
           "NSMicrophoneUsageDescription": "Allow Jellyfin to access your microphone"
+        }
+      }
+    },
+    {
+      "name": "Henge",
+      "bundleIdentifier": "com.henge.app",
+      "developerName": "Leviidev",
+      "subtitle": "Emulate macOS on iOS and iPadOS",
+      "localizedDescription": "·.\n\nDownload macOS, install it on the device, and use it.\n\n• Own emulator - iOS gives apps no hypervisor, so Henge runs the Mac's arm64 code through its own JIT, with its own MMU and devices. It doesn't use QEMU or Virtualization.framework.\n\n• Touch - The screen is a Magic Trackpad 2: two fingers to scroll, and the Mac's own gestures work on it - three-finger swipes for Spaces and Mission Control and more. The volume buttons are its buttons: up clicks, down right-clicks, hold to drag. Esc, Tab, Control, Option and Command sit above the keyboard.\n• Keyboard and mouse - On iPad, a Magic Keyboard or a Bluetooth keyboard and mouse drive the Mac directly.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.henge.app.png",
+      "tintColor": "#5365dd",
+      "category": "developer",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/Leviidev/Henge@main/Screenshots/macs.png",
+        "https://cdn.jsdelivr.net/gh/Leviidev/Henge@main/Screenshots/trackpad.png",
+        "https://cdn.jsdelivr.net/gh/Leviidev/Henge@main/Screenshots/install.png"
+      ],
+      "versions": [
+        {
+          "version": "0.3",
+          "date": "2026-11-10T23:53:38Z",
+          "localizedDescription": "What's new?:\n\n• Sonoma's and Ventura's graphics drivers work with Henge, including Sonoma's moving wallpaper and video, without green bands.\n• A light theme: Settings › Appearance picks System, Light or Dark (the session stays dark while a Mac runs).\n• The screen is a Magic Trackpad 2 to the Mac: macOS's own gestures, tap and hold clicks, and optional volume-button clicks (#54).\n\n• macOS shuts down and restarts properly, and a Mac can start again without reopening Henge (#50).\n• Installs: a 10 GB Mac no longer runs the phone out of memory two thirds of the way through, the restore streams its ramdisk instead of holding two copies (#39), a second tap can't start a duplicate install (#61), and a Mac finished while the phone locked is still listed.\n• JIT: tapping Turn On JIT while it's already turning on no longer leaves a second helper attached (that made the Mac 1.5-2x slower), JIT is prepared when StikDebug attaches a moment after opening Henge (#46), and the helper finds the pairing port itself when iOS reports none (#52).\n• Speed work on how the emulator handles macOS's TLB flushes and code changes, and a 1.5 GB code cache by default where the memory limit allows.\n\n• macOS starts with its clock at zero, as on a real Mac, instead of thinking it has been running (and idle) for days.\n• Web lookups go through the device's own DNS (#34).\n• Right-click works (a Control-click, #33), and a physical mouse's right and middle buttons can be swapped (#63).\n• The firmware disk reports its real size and takes large transfers (#31).\n• Henge has its own AltStore/SideStore source: https://raw.githubusercontent.com/Leviidev/Henge/main/repo.json\n\nConfirmed Working:\n\nmacOS Sonoma 14.6.1 - installs and runs on an iPhone 17 Pro macOS Ventura 13.6 - installs, logs in and browses on an iPhone 17 Pro macOS Tahoe 26.6.2 - installs and sets up on an iPhone 17 Pro macOS 27.2 and Sequoia 15.6.1, as in 0.2.\n\nKnown issues:\n\n• Monterey isn't offered: it installs, but its desktop never appears.\n• Sonoma: choosing the dynamic \"Sonoma\" wallpaper can stop the screen updating; opening any app brings it back.\n\n• Emulation is still slow, mostly at login and on macOS 27.\n• iOS and iPadOS 17: the screen stays black after the Apple logo (#44). A fix is proposed in #94.\n• Safari's pages may stay blank on macOS 27 (not re-checked since 0.2).\n\nSideload Henge.ipa with SideStore or AltStore, or install Henge.tipa with TrollStore or TrollStore Lite. You can also add Henge's source (above) in SideStore or AltStore. Enable JIT, open the Install tab and install macOS. Needs iOS 17 or later, an A14 or M1 chip or newer, and about 43 GB free (less for Sonoma and Ventura).\n\nThanks:\n\nThanks to everyone who sent fixes for this release: @not-nullptr, @liukaixiang817, @giladfr, @FlorencioJP, @hikaruright, @hazerbvisor, @kesku, @Jelly-RayTian, @akshaypainjane and @Symplicityy.\n\nLinks:\n\nEmail: hello@itslevii.dev.",
+          "downloadURL": "https://github.com/Leviidev/Henge/releases/download/0.3/Henge.ipa",
+          "size": 9036911,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "dynamic-codesigning",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Henge can use the volume buttons as the trackpad's mouse buttons. Receiving those presses needs the camera active; no video is recorded, saved or shown.",
+          "NSLocalNetworkUsageDescription": "Henge uses the local network to pair with this iPhone for JIT, without a computer."
+        }
+      }
+    },
+    {
+      "name": "Utsuro",
+      "bundleIdentifier": "com.utsuro.app",
+      "developerName": "Leviidev",
+      "subtitle": "Run Xbox One games on iOS and iPadOS",
+      "localizedDescription": "Utsuro:\n\nAn Xbox One (Durango) translation layer for macOS, later iOS. It does not emulate the console's hardware: it runs the console's own Windows-derived userland (ntdll, kernelx, combase, vccorlib, the CRT) as x86-64 under FEXCore and supplies what the hardware and the system partitions would have supplied.\n\nStatus: three Xbox One titles run on the Mac build today: Minecraft: Xbox One Edition (1.2.0.0), Rocket League (1.0.4.2) and Sonic Mania (1.0.4.2). They boot, render through Metal, take controller / keyboard / mouse input, play sound (Rocket League has none yet) and can be played. Worlds and options are saved and loaded again (see Saves). iOS builds exist but have not been tested on a phone yet.\n\nShowcase:\n\nScreenshots are straight from the Mac harness (UTSURO_DUMPFRAMES), not mock-ups.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.utsuro.app.png",
+      "tintColor": "#6e67e6",
+      "category": "games",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/Leviidev/Utsuro@main/docs/brand/wordmark.png",
+        "https://cdn.jsdelivr.net/gh/Leviidev/Utsuro@main/docs/screenshots/minecraft.png",
+        "https://cdn.jsdelivr.net/gh/Leviidev/Utsuro@main/docs/screenshots/rocket-league.png",
+        "https://cdn.jsdelivr.net/gh/Leviidev/Utsuro@main/docs/screenshots/sonic-mania.png"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-11-01T18:28:08Z",
+          "localizedDescription": "Running Games::\n\nMinecraft: Xbox One Edition - 60 FPS Rocket League - 60 FPS Sonic Mania - 60 FPS.\n\nThese are all confirmed to be running games, everything else is unconfirmed.\n\nSideload Utsuro.ipa and open the app. Import your Xbox One Dump, enable JIT and get to playing!\n\nLinks:\n\nEmail: hello@itslevii.dev.",
+          "downloadURL": "https://github.com/Leviidev/Utsuro/releases/download/0.1.0/Utsuro.ipa",
+          "size": 5423119,
+          "minOSVersion": "17.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "dynamic-codesigning",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Utsuro uses the local network to pair with this iPhone for JIT, without a computer."
+        }
+      }
+    },
+    {
+      "name": "Beat Saber",
+      "bundleIdentifier": "com.devz.beatsaber",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Unofficial non-VR port of Beat Saber 1.29.1 for iPhone and iPad, with touch controls and custom songs. Built from your own Steam copy; no game files included",
+      "localizedDescription": "Beat Saber for iPhone and iPad (unofficial, non-VR):\n\nAn unofficial flat-screen port of the PC version of Beat Saber 1.29.1 to iOS and iPadOS, played with touch instead of a VR headset. It runs your own copy of the game.\n\nThe app contains no game files. No game code, no music, no art, no levels: you add those yourself, from the copy of Beat Saber you own on Steam. This repository, and the app published from it, only contain the port's own code, the tools to convert your copy, and the open-source and runtime parts listed under Credits.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/placeholder.png",
+      "tintColor": "#6156e2",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.29.1",
+          "date": "2026-11-14T12:59:15Z",
+          "localizedDescription": "First release of the unofficial, non-VR iPhone and iPad port of Beat Saber 1.29.1.\n\nThis app contains no game files. It needs your own copy of Beat Saber 1.29.1 from Steam, converted on a Mac with tools/import_game.sh and copied to the device as the GameData folder. See the README for the steps.\n\n• Touch controls (swipe to swing the sabers), a fixed menu camera, custom songs with an in-game BeatSaver browser.\n• The game's code runs from your files in the HybridCLR interpreter; Unity's engine runs natively.\n• Install BeatSaber.ipa with your sideloading tool (AltStore, SideStore, .).\n\nThe app contains runtime parts of Unity 2019.4.28f1 and HybridCLR (MIT); see Credits in the README. Unofficial fan project, not affiliated with Beat Games, Meta or Unity. Use at your own risk.",
+          "downloadURL": "https://github.com/DevZer0D4Y/BeatSaber-iOS/releases/download/v1.0.0/BeatSaber.ipa",
+          "size": 24245891,
+          "minOSVersion": "12.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Berserk",
+      "bundleIdentifier": "com.devz.berserk",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Native iPhone and iPad port of Berserk: Millennium Falcon Hen (PS2), built with PS2Apple's static recompiler. Bring your own disc",
+      "localizedDescription": "Berserk for iOS:\n\nBerserk: Millennium Falcon Hen Seima Senki no Shou (PS2, 2004) as a native iPhone and iPad app. The game's code is translated ahead of time and compiled for ARM64: no emulator, no interpreter, no JIT. Built with PS2Apple's static recompiler.\n\nNo game files are included. You need your own copy of the game as an ISO.\n\nFeatures:\n\n• Native ARM64 code for the game (EE), its IOP modules and its VU microprograms; the GS is drawn with Metal.\n• Widescreen 16:9 without stretching the 3D view, with menus and HUD optionally kept at 4:3.\n• Internal resolution 1×, 2× or 3×, at a fixed 30 FPS.\n• On-screen controls you can move, resize (50-150 %) and hide; Bluetooth controllers work too.\n• Cheats: infinite health, infinite EXP.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.devz.berserk.png",
+      "tintColor": "#b05451",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-19T19:19:40Z",
+          "localizedDescription": "Native iPhone and iPad port of Berserk: Millennium Falcon Hen Seima Senki no Shou (PS2, SLPM-65688). The game's code runs as compiled ARM64: no emulator, no interpreter, no JIT.\n\n• Widescreen 16:9 without stretching, with menus and HUD optionally kept at 4:3.\n• Internal resolution 1×, 2× or 3×, fixed 30 FPS.\n• On-screen controls you can move, resize and hide; Bluetooth controllers.\n• Cheats: infinite health, infinite EXP.\n\nYou need your own ISO of the Japanese release. For English or Italian, apply Wesker90's v1.1 patch to your ISO and select the patched ISO.\n\nThe IPA is unsigned: sign and install it with AltStore, SideStore, Sideloadly, ESign or similar. Requires iOS or iPadOS 18 or later.\n\nApp name: Berserk · Bundle ID: com.devz.berserk SHA-256 of Berserk-iOS-1.0.0.ipa: f7d19385ce833b7e5bcd60aebfbc5f85e248b7477420d21cb176d599776a4a00.",
+          "downloadURL": "https://github.com/DevZer0D4Y/Berserk-iOS/releases/download/v1.0.0/Berserk-iOS-1.0.0.ipa",
+          "size": 22557049,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Find wireless gamepads so you can play with a controller."
+        }
+      }
+    },
+    {
+      "name": "Halo 3",
+      "bundleIdentifier": "com.devz.halo3",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Halo 3 (Xbox 360) running natively on iOS",
+      "localizedDescription": "Halo 3 for iOS:\n\nHalo 3 (Xbox 360) running natively on iOS. The game's code is statically recompiled to ARM and its graphics are translated to Metal; there is no emulator. Campaign, multiplayer menus, Forge and Theater work, with touch controls or a controller.\n\nThis is an iOS port of halo-3-recomp by George Hunter Shipman.\n\nNo game files are included. You need your own copy of Halo 3 for Xbox 360, dumped from your own disc (how to dump it).\n\nRequirements:\n\n• iPhone or iPad on iOS 17 or later, with about 6 GB free. Tested on an iPhone 16 Pro Max.\n• A sideloading app: ESign, AltStore, SideStore or Sideloadly.\n\n• Install the IPA:.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.devz.halo3.png",
+      "tintColor": "#ac6135",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-11-29T06:58:21Z",
+          "localizedDescription": "Halo 3 on iPhone and iPad, built on halo-3-recomp (static recompilation of the Xbox 360 game).\n\nRequirements:\n\n• iPhone or iPad on iOS 17 or later, with plenty of free space (the game files are about 5 GB). Tested on an iPhone 16 Pro Max.\n• A sideloading app: ESign, AltStore, SideStore or Sideloadly.\n• Your own dump of Halo 3, Europe/Canada disc, with no title update. This IPA was built from that disc's default.xex, SHA-1 4b2413dc59781982469292c9a08cf13f0528a341. Other discs and versions are untested and may not start.\n\n1. Install the IPA:\n\nDownload Halo3.ipa below and sign it with your sideloading app. The signature must keep the app's two entitlements, extended virtual addressing and increased memory limit: the game needs a 4 GB address space and won't start without them.\n\n2. Open the app once:\n\nLaunch Halo 3. With no game files it shows \"Copy your own Halo 3 files into this app's folder\". That's expected: the app has now created its folder. Close it.\n\nYou need the disc's contents as plain files. From an ISO of your disc, on a Mac or PC with Python 3:\n\nextract-xiso and xdvdfs work too. If you copied the disc with a modded console (Aurora/FSD, XeXMenu), you already have the files.\n\ndefault.xex goes at the top of the app's folder. Everything else from the disc goes inside a folder named game:\n\nDon't add a default_patched.xex or any title update files: the app would load them instead, and this build doesn't match them.\n\nPick one:\n\n• Mac: connect the iPhone, open it in Finder → Files tab, and drag default.xex and the game folder onto Halo 3.\n• Windows: in the Apple Devices app (or iTunes) → your iPhone → Files / File Sharing → Halo 3 → add default.xex and the game folder.\n• On the iPhone: put the files on a USB drive or in iCloud Drive, then in the Files app copy them into On My iPhone → Halo 3.\n\nThe copy is about 5 GB, so give it a few minutes.\n\n6. Play:\n\nOpen Halo 3. The first launch after an install says \"Preparing shaders\" for a moment, then the game starts. Later launches are quicker.\n\nTroubleshooting.\n\n• \"Copy your own Halo 3 files.\" still appears: default.xex isn't at the top of the folder, or game/maps is missing (often an extra folder level, such as game/Halo3-files/maps).\n• The app closes right away: check that the signature kept both entitlements, and that the disc is the Europe/Canada version.\n• Each run writes h3recomp.log into the app's folder: attach it to bug reports.\n\nFeatures:\n\n• Metal renderer with Xbox 360 EDRAM emulation tuned for Apple GPUs, shaders prepared ahead of time.\n• 30 fps, like the console.\n• On-screen gamepad; physical controllers with five layouts (hold L3 + R3 for a second to switch: standard, A/B + X/Y swapped, bumpers and triggers swapped, both, sticks swapped).\n• Automatic saving: every campaign checkpoint goes into Resume Solo Game, so progress survives iOS closing the app. Continue with Resume Solo Game; starting a new campaign replaces it, as on the console.\n\nSome graphical glitches remain on iPhone. They come from translating the Xbox 360's GPU to Apple's, not from the game, and they don't affect saving or progress:\n\n• Lighting patches on faces and objects. Halo 3 lights characters in a second pass that only draws where its depth exactly matches the first pass. The Xbox 360 guarantees bit-identical depth; Apple's GPU compiler and floating-point hardware can't promise that, so some triangles lose their lighting. Strict vertex math and a depth tolerance reduce it, but a bit-exact match can't be guaranteed on every GPU and iOS version.\n• Square artifacts in a few cutscenes. The 360's on-chip EDRAM is emulated on top of Apple's tile-based GPUs, and newer chips (A15 / M2 and later) handle compressed 32×32 tiles differently.\n• Forge. Objects can look unlit or flicker for a moment while a new shader is built.\n\ntools/recompile.sh on a Mac with your own default.xex in private/, then ios/build.sh. See ios/README.md.",
+          "downloadURL": "https://github.com/DevZer0D4Y/Halo3-iOS/releases/download/ios-v0.1.0/Halo3.ipa",
+          "size": 15250976,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "JoJo ASBR",
+      "bundleIdentifier": "com.devz.jojoasbr",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "JoJo's Bizarre Adventure: All-Star Battle R (Switch) running natively on iPhone and iPad at 60 fps. Bring your own game; no game files included",
+      "localizedDescription": "JoJo's Bizarre Adventure: All-Star Battle R for iPhone:\n\nThe Switch version of All-Star Battle R (010017A0128C4000) running natively on iPhone and iPad, built on nxnative. It is not an emulator: the game's own code runs on the Apple chip, and its graphics run on Metal.\n\nBring your own game. This repository has no game files and no keys. The app is built on your Mac from your own copy.\n\nFeatures:\n\n• 60 fps (the Switch runs at 30).\n• Resolution slider, 50 % to 100 % of 1080p.\n• Fewer stutters: effects are prepared before you play.\n• JoJo touch controls with a fighting-game layout, plus controller support.\n• Controls editor: move any button, set the opacity; every change saves by itself.\n• Themed launcher.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.devz.jojoasbr.png",
+      "tintColor": "#be8061",
+      "category": "games",
+      "versions": [
+        {
+          "version": "2.3.3",
+          "date": "2026-12-07T17:56:09Z",
+          "localizedDescription": "JoJo's Bizarre Adventure: All-Star Battle R (Switch) running natively on iPhone and iPad.\n\nFeatures:\n\n• 60 fps (the Switch runs at 30).\n• Resolution slider, 50 % to 100 % of 1080p.\n• Fewer stutters: effects are prepared before you play.\n• JoJo touch controls with a fighting-game layout, plus controller support.\n• Controls editor: move any button, set the opacity; every change saves by itself.\n• Themed launcher.\n• Your files, when you want: import the game, the 2.3.3 update and DLC on the phone.\n\nNot tested on an iPhone yet. On an M1 Mac it held a steady 60 fps at 1080p.\n\nHow to play:\n\nYou need.\n\n• An iPhone with an A17 Pro chip or newer, or an iPad with M1 or newer, on iOS 26 or later.\n• Your own dump of the game (.nsp, .nsz, .xci or .xcz) and your console's prod.keys.\n• The 2.3.3 update, recommended. The app also accepts the game at 1.0.0, but that is untested.\n• About 5 GB free, besides the dumps.\n\n1. Install the app. Download JoJoASBR-iOS.ipa below and sideload it with ESign, AltStore, SideStore, Sideloadly or similar. Keep Increased Memory Limit on.\n\n2. Copy your files to the phone. Put the game, the update and prod.keys in the Files app.\n\n3. Import them. Open the app and, under Game files, pick the game, the update and prod.keys together. Keep the app open until it is ready.\n\n4. Tap Play. You can add the update or DLC later the same way.\n\nTouch controls: tap the gear in-game, then Edit touch controls to move buttons and set the opacity. Pause the match first.\n\nInstalling a newer version over this one keeps your game files and saves. Deleting the app removes them.",
+          "downloadURL": "https://github.com/DevZer0D4Y/JoJoASBR-iOS/releases/download/v1.0/JoJoASBR-iOS.ipa",
+          "size": 65859652,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Plays Nintendo Switch 2 controllers over Bluetooth while you hold Sync on one.",
+          "NSLocalNetworkUsageDescription": "Finds other players on this Wi-Fi for local play.",
+          "NSPhotoLibraryAddUsageDescription": "Saves the screenshots you take in the game to your photo library."
+        }
+      }
+    },
+    {
+      "name": "JoJo Eyes of Heaven",
+      "bundleIdentifier": "com.devz.jojoeoh",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "JoJo's Bizarre Adventure: Eyes of Heaven (PS3) as a native iPhone app: static recompilation to ARM64, Metal. Bring your own copy of the game",
+      "localizedDescription": "JoJo's Bizarre Adventure: Eyes of Heaven for iOS:\n\nJoJo's Bizarre Adventure: Eyes of Heaven (PS3, 2015) as a native iPhone app. The game's PowerPC and SPU code is translated ahead of time and compiled for ARM64, and its graphics are drawn with Metal: no emulator, no JIT. Built on the ps3recomp toolkit.\n\nBring your own game. This repository has no game files, no firmware files and no keys.\n\nFeatures:\n\n• 30 fps, the speed of the PS3 game, with evenly spaced frames.\n• Story mode, versus fights, menus, cutscenes, music, voices and sound effects.\n• Resolution 50-100 % with MetalFX upscaling, SMAA and 4× anisotropic filtering.\n• JoJo touch controls: move any button, resize each one from 50 % to 200 %, set the opacity.\n• Bluetooth controllers.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.devz.jojoeoh.png",
+      "tintColor": "#ce9d69",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-27T15:39:27Z",
+          "localizedDescription": "First public build of JoJo's Bizarre Adventure: Eyes of Heaven for iOS: the PS3 game's PPU and SPU code statically recompiled to ARM64, drawn with Metal. No emulator, no JIT.\n\nNo game files are included. You need your own copy of the game (see below).\n\nWhat you need:\n\n• The Japanese disc BLJS10318, version 1.00, as a PS3_GAME folder or an ISO. This IPA only runs that disc's program.\n• The disc's EBOOT.BIN decrypted to EBOOT.elf with RPCS3 on a computer: Utilities › Decrypt PS3 Binaries. The app has no PS3 keys, so it cannot do this step itself.\n• An iPhone 16 or newer, iOS 17 or later. Older phones may not start it.\n• About 9 GB free.\n\n• Sign and install the IPA with your usual tool (ESign, AltStore, SideStore, Sideloadly, .).\n• Open the app once, then copy the game in with the Files app (On My iPhone → JoJo Eyes of Heaven):.\n\n• jojo/vfs/PS3_GAME/. (the disc's PS3_GAME folder), or tap Choose ISO. in the app.\n• jojo/EBOOT.elf (the decrypted program).\n\n• Tap Check again. The first start installs the game's data, as on a PS3, and takes a few minutes.\n\nIn this build:\n\n• 30 fps, as on the PS3.\n• Resolution 50-100 % with MetalFX upscaling, SMAA, 4× anisotropic filtering.\n• JoJo touch controls: move and resize every button, set the opacity.\n• Bluetooth controllers.\n• ISO import on the phone, including encrypted ISOs with their .dkey file.\n\nKnown issues:\n\n• Tested on one iPhone model so far.\n• Short frame drops can happen the first time a new effect or stage appears, while its shaders are made.\n• The phone gets warm in long sessions.\n• The game is in Japanese only.\n\nLogs: Documents/logs/latest.log. Building from source: see the README.",
+          "downloadURL": "https://github.com/DevZer0D4Y/JoJoEoH-iOS/releases/download/v0.1.0/JoJoEoH-iOS.ipa",
+          "size": 141070354,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "MCXONE",
+      "bundleIdentifier": "com.devz.mcxone",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Static recompiler and iOS runtime for your own copy of Minecraft: Xbox One Edition. Bring your own game files; none included",
+      "localizedDescription": "MCXONE for iOS:\n\nA static recompiler and iOS runtime that turns your own copy of Minecraft: Xbox One Edition into a native ARM64 iPhone / iPad app. The x86-64 code is translated to C ahead of time; there is no interpreter or JIT. Graphics run on Metal.\n\nNo game files or game code are included in this source repository. To run the app, you still need the Mount folder from your own copy of the game.\n\nUnofficial. Not affiliated with or endorsed by Mojang or Microsoft.\n\nBuild from source (optional):\n\nYou need a Mac with Xcode (and its Metal toolchain), Python 3.12 with pip install capstone==5.0.7, and your own extracted Mount folder.\n\n• Clone this repository.\n• Have your Mount folder at hand. The build reads these three files from it:.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.devz.mcxone.png",
+      "tintColor": "#59af60",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.1",
+          "date": "2026-11-30T10:32:16Z",
+          "localizedDescription": "First public source release. No game files, and no prebuilt IPA: an IPA contains the translated game executable, so you build it from your own copy.\n\nBuild with your own game files:\n\n• On a Mac with Xcode: pip install capstone==5.0.7.\n• Copy ucrtbase, msvcp140, vcruntime140, vcruntime140_1, concrt140 and vccorlib140 (.dll) from your Windows System32 into recomp/sysdlls/.\n• MOUNT=\"/absolute/path/to/Mount\" sh recomp/build_ios.sh.\n• The app is build-xr/ios/MCXONE.ipa. It is for your own devices; don't share it.\n\nTutorial: you have your IPA, now what?:\n\nThis release has no IPA to download. These steps start from the MCXONE.ipa you built above.\n\n1. Install it.\n\n• Sign and install the IPA with your usual sideloading tool, such as AltStore, SideStore or Sideloadly.\n• Keep the Increased Memory Limit and Extended Virtual Addressing entitlements if your certificate allows them.\n• If iOS asks, trust your certificate in Settings \u003e General \u003e VPN \u0026 Device Management, and turn on Settings \u003e Privacy \u0026 Security \u003e Developer Mode.\n\n2. Open it once.\n\n• \"Game files not found\" is expected. The app creates its Mount folder. Close the app.\n\n3. Copy your game files.\n\n• Put your own Mount folder on the device (USB drive, cloud storage or file sharing from a computer).\n• In Files, copy everything inside it to On My iPhone (or iPad) \u003e MCXONE \u003e Mount:.\n\n• Wait for the copy to finish. Use the same game files you built from.\n\n4. Play.\n\n• Open the app again. It starts in Menu pad mode; tap Play touch for gameplay controls, or connect a controller.\n\nIf it doesn't work.\n\n• Still \"Game files not found\": check for a nested Mount/Mount folder.\n• Crash or black screen: check that the copy finished, then read MCXONE/mcxr.log.\n• Updating: install over the existing app. Deleting the app deletes your saves; back up userdata first.\n\nIncluded:\n\n• Touch controls: Menu pad and gameplay layouts, plus physical controller support.\n• Fit and Fill display modes.\n• iPhone and iPad, iOS / iPadOS 16.4 or later.\n\nThe README has the full guide and troubleshooting.",
+          "downloadURL": "https://github.com/DevZer0D4Y/MCXONE-iOS/releases/download/v0.1/MCXONE.ipa",
+          "size": 34867894,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "MCSM",
+      "bundleIdentifier": "com.devz.mcsm",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Minecraft: Story Mode (Switch) recompiled for iPhone and iPad. Bring your own game",
+      "localizedDescription": "Minecraft Story Mode for iOS:\n\nA static recompilation of Minecraft: Story Mode - The Complete Adventure (Nintendo Switch) into a native iPhone / iPad app. The game's own AArch64 code is lifted to C ahead of time and compiled for iOS; its NVN graphics run on Metal, its services on a small Horizon runtime. It is not an emulator.\n\nNo game files are included, and none are in this repository. You need your own copy of the game (the Switch version, 1.0.0, title 010059C002AC2000) and the keys of your own console. The recompiled code is built on your Mac from your files, and the IPA it makes holds that code: it is for your own device; don't share it.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.devz.mcsm.png",
+      "tintColor": "#546db6",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-11-13T18:03:00Z",
+          "localizedDescription": "Minecraft: Story Mode recompiled for iPhone and iPad. No game files included: bring your own game and prod.keys. Bundle ID com.devz.mcsm.",
+          "downloadURL": "https://github.com/DevZer0D4Y/MinecraftStoryMode-iOS/releases/download/v0.1.0/MCSM-iOS.ipa",
+          "size": 17903749,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Persona 4 Golden",
+      "bundleIdentifier": "com.devz.persona4golden",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Persona 4 Golden (Switch) statically recompiled to a native iOS app. Bring your own game files",
+      "localizedDescription": "Persona 4 Golden for iOS:\n\nA static recompilation of Persona 4 Golden (Nintendo Switch) into a native iPhone / iPad app. The game's own AArch64 code is lifted to C ahead of time and compiled for iOS; its NVN graphics run on Metal, its services on a small Horizon runtime. It is not an emulator.\n\nNo game files are included, and none are in this repository. You need your own copy of the game (the Switch version, 1.0.0, title 010062B01525C000) and the keys of your own console. The recompiled code is built on your Mac from your files, and the IPA it makes holds that code: it is for your own device; don't share it.\n\nFeatures:\n\n• Locked 60 fps (or the game's original 30, in the launcher).",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.devz.persona4golden.png",
+      "tintColor": "#cebf09",
+      "category": "games",
+      "versions": [
+        {
+          "version": "build2_1",
+          "date": "2026-10-29T06:14:01Z",
+          "localizedDescription": "Bug fixes and performance fixes, solved several crashes and visual/graphical glitches.",
+          "downloadURL": "https://github.com/DevZer0D4Y/P4G-iOS/releases/download/build2_1/Persona4Golden-iOS-0.1.1.ipa",
+          "size": 17250693,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Skate 2",
+      "bundleIdentifier": "com.devz.skate2",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Skate 2 (Xbox 360) recompiled for iPhone and iPad. Bring your own disc",
+      "localizedDescription": "Skate 2 for iPhone and iPad:\n\nA static recompilation of Skate 2 (Xbox 360, 2009) for iOS. The game's PowerPC code is translated ahead of time to C++ and compiled for arm64, and runs on a runtime that provides the Xbox 360 kernel, audio, input and graphics (Vulkan on Metal through MoltenVK).\n\nNo game content is included. You need your own copy of the Xbox 360 game.\n\nRequirements:\n\n• An iPhone or iPad with an A15 Bionic or newer (iPhone 13, iPad mini 6th generation and later) and iOS 15 or later.\n• Skate 2 for Xbox 360: a disc image (ISO/XISO) or the extracted disc.\n• Free space for the game: about 6.5 GB for an extracted disc, or the size of the image for an ISO.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.devz.skate2.png",
+      "tintColor": "#ab7945",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-10-24T11:29:29Z",
+          "localizedDescription": "Skate 2 (Xbox 360) for iPhone and iPad.\n\nNo game content is included. Copy your own extracted disc into the app's game folder, or pick a disc image with Choose ISO. See the README for the supported disc and the setup.\n\n• Install Skate2-iOS.ipa with AltStore, SideStore, Sideloadly, ESign or TrollStore; the IPA is unsigned and the tool signs it.\n• Runs at the console's 30 FPS on an A15 or newer.\n• On-screen gamepad with a Flick-It right stick, hidden while a controller is connected.\n\nSHA-256: ce56ddba3e471f41a2d5d0b99956aacc3c5f8caa733aa5ddbc2c8f3d634c5d93.",
+          "downloadURL": "https://github.com/DevZer0D4Y/Skate2-iOS/releases/download/v1.0.0/Skate2-iOS.ipa",
+          "size": 29098040,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Free Riders",
+      "bundleIdentifier": "com.devz.freeridersrecompiled",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Sonic Free Riders (Xbox 360) recompiled for iPhone and iPad, with touch, tilt and controller support. Bring your own disc",
+      "localizedDescription": "Sonic Free Riders for iPhone and iPad:\n\nA static recompilation of Sonic Free Riders (Xbox 360 Kinect, 2010) for iOS, based on Free Riders Recompiled by YuutaTsubasa. The game's PowerPC code is translated ahead of time to C++ and compiled for arm64, and runs on a runtime that provides the Xbox 360 kernel, audio, input, the Kinect and graphics (Vulkan on Metal through MoltenVK). No Kinect is needed: races are played with touch controls, tilt or a controller.\n\nNo game content is included. You need your own copy of the Xbox 360 game.\n\nRequirements:\n\n• An iPhone or iPad with an A15 Bionic or newer (iPhone 13, iPad mini 6th generation and later) and iOS 15 or later.\n\n• About 4 GB of free space while installing; the game takes about 2 GB afterwards.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.devz.freeridersrecompiled.png",
+      "tintColor": "#4dbecb",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-10-24T14:41:25Z",
+          "localizedDescription": "The first release of Sonic Free Riders for iPhone and iPad.\n\nNo game content is included. You need your own Sonic Free Riders (USA, Europe) Xbox 360 disc image or the disc's files.\n\n• Install SonicFreeRiders-iOS-1.0.0.ipa with AltStore, SideStore, Sideloadly, ESign or TrollStore.\n• Copy your disc image or folder to the device, open the app, choose Install from a disc image or folder, and pick it.\n• Press Start game.\n\nNeeds an A15 Bionic or newer and iOS 15 or later. See the README for controls and settings.\n\nWhat's in it:\n\n• Full races at 60 fps on recent iPhones; on slower devices races keep real time by drawing fewer frames.\n• Touch controls for every race action (left stick, A/B/X/Y, LB/RB, RT, right stick, START), tilt to steer, and MFi, Xbox and PlayStation controllers.\n• The race map lines up with the racers on wide phone screens.\n• Racers no longer fall short on Dolphin Resort's big jump or fall out of Metropolis Speedway when frames are skipped.\n• The launcher scrolls with a swipe and keeps its layout after switching apps.\n\nBased on Free Riders Recompiled by YuutaTsubasa.\n\nSHA-256 of the IPA: b64947df0aadc9aa00322ae74039f045f07c11a848feab44bde4380e4335da6d.",
+          "downloadURL": "https://github.com/DevZer0D4Y/SonicFreeRiders-iOS/releases/download/v1.0.0/SonicFreeRiders-iOS-1.0.0.ipa",
+          "size": 28855977,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.increased-memory-limit"
+        ],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "Sonic Generations",
+      "bundleIdentifier": "com.devz.sonicgenerations",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Sonic Generations (Xbox 360) recompiled for iPhone and iPad: 60 FPS, touch controls, HedgeModManager mods",
+      "localizedDescription": "Sonic Generations for iPhone and iPad:\n\nA static recompilation of Sonic Generations (Xbox 360, 2011) for iOS, based on Sonic Generations Recompiled by Player124413. The game's PowerPC code is translated ahead of time to C++ and compiled for arm64, and runs on the ReXGlue runtime (derived from Xenia), which provides the Xbox 360 kernel, audio, input and graphics (Vulkan on Metal through MoltenVK). It runs at 60 FPS, with touch controls and a HedgeModManager-style mod loader.\n\nNo game content is included. You need your own copy of the Xbox 360 game.\n\nRequirements:\n\n• An iPhone or iPad on iOS 15 or later (developed and tested on an iPhone 16 Pro Max).\n• Sonic Generations for Xbox 360: a disc image (ISO/XISO) or a folder with the disc's filesdefault.xex has SHA-256 b892fc6cf18062908bde392b9845b41b67ad755dfec88c686e4c4647fcb62d76.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.devz.sonicgenerations.png",
+      "tintColor": "#5da699",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-10-25T10:57:01Z",
+          "localizedDescription": "Sonic Generations (Xbox 360) for iPhone and iPad.\n\n• Unsigned IPA: install it with AltStore, SideStore, Sideloadly, ESign or TrollStore.\n• No game content is included: give the app your own disc image (Choose ISO) or extracted disc files (Files → Sonic Generations → game/).\n• 60 FPS, on-screen touch controls with a layout editor, controller support.\n• HedgeModManager mods: tap MODS in game. Windows DLL/code and PC-only shaders/Havok files are skipped; the rest of a mod loads.\n• iOS 15 or later.\n\nSee the README for setup and settings.",
+          "downloadURL": "https://github.com/DevZer0D4Y/SonicGenerations-iOS/releases/download/v1.0.0/Sonic-Generations-iOS.ipa",
+          "size": 43488206,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "The Choicer Voicer",
+      "bundleIdentifier": "com.devz.thechoicervoicer",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Unofficial iPhone and iPad port of The Choicer Voicer that runs the game from your own copy, built on a patched Godot 4.4.1",
+      "localizedDescription": "The Choicer Voicer for iOS:\n\nAn unofficial iPhone and iPad port of The Choicer Voicer, YeahMaybe's voice-matching party game made with Godot 4. The app is a patched Godot 4.4.1 engine for iOS that runs the game from your own copy of it: you buy the game on itch.io, copy its Windows .exe into the app's folder, and the app plays it with working microphone input, touch controls and full-screen display.\n\nThe game is not included. This repository and its IPA contain only the engine patches, a small launcher screen, iOS layout fixes and the build script; the release IPA's icon is the game's logo. Buy the game from YeahMaybe on itch.io to play.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.devz.thechoicervoicer.png",
+      "tintColor": "#2db5b5",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-10-23T16:41:25Z",
+          "localizedDescription": "1.0.0:\n\nFirst iOS release, for The Choicer Voicer versions made with Godot 4.0 to 4.4 (tested with 0.5.1).\n\nThe game is not included. Buy it from YeahMaybe on itch.io, then copy the Windows version's .exe into Files → On My iPhone → The Choicer Voicer and reopen the app.\n\n• Runs the game from your own .exe or .pck, read straight from the file.\n• Microphone input works on iOS, with the permission requested at launch.\n• Full screen on every iPhone and iPad, in either landscape orientation; dub mode's TV and remote keep their PC layout and pack videos keep their proportions.\n• Two-finger tap as right click.\n• The game's \"open folder\" buttons open the folder in the Files app.\n• Packs, recordings and saves in the app's folder in the Files app.\n\nKnown issues: the 3D studio's lighting is flatter than on PC (no VoxelGI on Godot's Mobile renderer), and versions of the game made with Godot 4.5 or later don't load yet.\n\nInstall: sign and install the IPA with ESign, AltStore, SideStore or Sideloadly. Needs iOS 15+.\n\nUnofficial fan project, not affiliated with or endorsed by YeahMaybe. Apart from the game's logo as its icon, it contains no part of the game; it must not be sold.",
+          "downloadURL": "https://github.com/DevZer0D4Y/TheChoicerVoicer-iOS/releases/download/1.0.0/TheChoicerVoicer-iOS.ipa",
+          "size": 28257735,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "The Choicer Voicer listens to your voice to score how well you match each clip."
+        }
+      }
+    },
+    {
+      "name": "UT2004",
+      "bundleIdentifier": "com.devz.ut04",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Nothing from the game or from OldUnreal's binaries is stored in this repository",
+      "localizedDescription": "UT2004 for iOS:\n\nNothing from the game or from OldUnreal's binaries is stored in this repository. You need OldUnreal's macOS patch (OldUnreal-UT2004Patch3374-macOS.dmg.\n\n(OldUnreal's free installer, or your own copy).\n\nBuild:\n\nOptional build settings: BUNDLE_ID (default com.devz.ut04), VERSION, BUILD, SIGN_ID/PROFILE for signing, and ICON=\u003c1024x1024 png\u003e for an app icon (none is included here). PLATFORM=macos DEPS=deps-mac ./build.sh. builds the same layout for macOS, for testing on a Mac.\n\nRuntime switches: UT2004_RENDER_SCALE (default 0.667 of the native resolution), UT2004_RES=WxH, UT2004_STACKDUMP=\u003cseconds,.\u003e (thread stack dumps), UT2004_FORCE_BC_DECODE=1 (CPU DXT path).\n\ntools/is_extract.py extracts the game data from OldUnreal's UT2004 ISO (InstallShield cabinets) without running any installer.\n\nGame data on the device:\n\nCopy these folders into Files \u003e On My iPhone \u003e UT2004 \u003e UT2004: Animations, KarmaData, Maps, Music, Sounds, StaticMeshes, Textures (Help and Speech optional). Do not copy the original System folder.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.devz.ut04.png",
+      "tintColor": "#9e7234",
+      "category": "other",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-11-14T13:43:31Z",
+          "localizedDescription": "Unreal Tournament 2004 running natively on iPhone/iPad, built from OldUnreal's patch 3374.\n\nInstall: sideload UT2004-iOS-0.1.0-7.ipa (it is ad-hoc signed; re-sign with your own certificate).\n\nGame data is not included. Copy Animations, KarmaData, Maps, Music, Sounds, StaticMeshes and Textures (Help and Speech optional) into Files \u003e On My iPhone \u003e UT2004 \u003e UT2004. Do not copy the original System folder.\n\nChanges in this build:\n\n• Full-screen rendering at 2/3 of native resolution, with the whole frame visible.\n• Track Stats enabled by default (most servers require it) and internet net speed raised to 20000 (online frame rate is no longer held near 60).\n• Metal pipeline cache moved out of the read-only app bundle (fixed map-load crashes).\n• New app icon; bundle ID is now com.devz.ut04 (installs as a new app; copy the game data again).",
+          "downloadURL": "https://github.com/DevZer0D4Y/UT2004-iOS/releases/download/v0.1.0-7/UT2004-iOS-0.1.0-7.ipa",
+          "size": 47939681,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.increased-memory-limit"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Used to find and join UT2004 LAN games.",
+          "NSMicrophoneUsageDescription": "UT2004 voice chat in online games."
+        }
+      }
+    },
+    {
+      "name": "UT3",
+      "bundleIdentifier": "com.devz.ut3",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Unreal Tournament 3 (Xbox 360) recompiled for iPhone and iPad. Bring your own disc",
+      "localizedDescription": "Unreal Tournament 3 for iPhone and iPad:\n\nA static recompilation of Unreal Tournament 3 (Xbox 360, 2008) for iOS. The game's PowerPC code is translated ahead of time to C++ and compiled for arm64, and runs on a runtime that provides the Xbox 360 kernel, audio, input and graphics (Vulkan on Metal through MoltenVK).\n\nNo game content is included. You need your own copy of the Xbox 360 game.\n\nRequirements:\n\n• An iPhone or iPad with an A15 Bionic or newer (iPhone 13, iPad mini 6th generation and later) and iOS 15 or later.\n• Unreal Tournament 3 for Xbox 360: a disc image (ISO/XISO) or the extracted disc.\n• Free space for the game: about 6 GB for an extracted disc, or the size of the image for an ISO.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.devz.ut3.png",
+      "tintColor": "#c53f39",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-10-23T15:22:08Z",
+          "localizedDescription": "First release of Unreal Tournament 3 for iPhone and iPad.\n\nNo game content is included: you need your own Xbox 360 copy of Unreal Tournament 3.\n\nHow to play:\n\n• Install it with AltStore, SideStore, Sideloadly, ESign or TrollStore (the IPA is unsigned; the tool signs it).\n• Dump your own Unreal Tournament 3 disc to an ISO/XISO and put it in the Files app.\n• Open UT3, tap Choose ISO and pick the image. It is checked, then copied into the app (a few minutes).\n• Play with a Bluetooth controller (Xbox, PlayStation, MFi) or the on-screen controls, which hide while a controller is connected.\n\nRequirements:\n\n• iPhone or iPad with an A15 Bionic or newer, iOS 15 or later.\n\n• Free space for the disc image.\n\nNotes:\n\n• Up to 60 FPS, with a steady 30 FPS fallback when the device cannot keep up (a warm phone, heavy scenes).\n• The first matches can stutter while effects are prepared for the GPU; later sessions are smoother.\n• Settings are in ut3.toml in the app's folder in Files. See the README for details.\n\nSHA-256 of UT3-iOS.ipa: 1140f82eea83e8595bdb96dda0fe997d4a0a91dbee14d7b9acabd64e487b4feb.",
+          "downloadURL": "https://github.com/DevZer0D4Y/UT3-iOS/releases/download/v0.1.0/UT3-iOS.ipa",
+          "size": 28522420,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "inFAMOUS 2",
+      "bundleIdentifier": "com.devz.infamous2",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "inFAMOUS 2 (PS3) as a native iPhone app: static recompilation to ARM64, Metal. Bring your own copy of the game",
+      "localizedDescription": "inFAMOUS 2 for iOS:\n\ninFAMOUS 2 (PS3, 2011) as a native iPhone app. The game's PowerPC (PPU) and SPU code is translated ahead of time and compiled for ARM64, and the RSX is drawn with Metal: no emulator, no interpreter, no JIT. Built on erikomis/infamous2-recomp (the macOS port) and the ps3recomp toolkit.\n\nNo game or firmware files are included. You need your own copy of the game.\n\nWork in progress: it boots, plays the logos, menus, the intro comic, cutscenes and gameplay in the prologue and New Marais. See Status.\n\nFeatures:\n\n• Native ARM64 code for the game's PPU threads, its SPU programs and SPURS job modules; firmware (liblv2, libsysmodule, libsre) in LLE, also translated.\n• Widescreen that fills the phone's screen (hor+ camera, HUD kept at 16:9), with a switch to turn it off.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.devz.infamous2.png",
+      "tintColor": "#eb0808",
+      "category": "games",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-05T12:34:06Z",
+          "localizedDescription": "First public build of inFAMOUS 2 for iOS: the PS3 game's PPU and SPU code statically recompiled to ARM64, drawn with Metal. No emulator, no JIT.\n\nNo game files are included. You need your own copy of the game (see below).\n\nWhat you need:\n\n• inFAMOUS 2, European disc BCES01143, version 01.00, as a folder dump. This IPA only runs that executable.\n• The disc's EBOOT.BIN decrypted to EBOOT.elf with RPCS3 (rpcs3 --decrypt PS3_GAME/USRDIR/EBOOT.BIN, after installing the PS3 firmware in RPCS3).\n• iOS 17 or later, A12 or newer. Tested on an iPhone 16 Pro Max.\n• About 10 GB free with the English dub.\n\n• Sign and install the IPA with your usual tool (ESign, AltStore, SideStore, Sideloadly, .).\n\n• infamous2/vfs/PS3_GAME/. (the disc's PS3_GAME folder).\n• infamous2/vfs/PS3_GAME/USRDIR/EBOOT.elf (the decrypted executable).\n\n• Open the app. The first start installs the game's HDD data, as on a PS3.\n\nIn this build:\n\n• Widescreen that fills the screen (HUD kept at 16:9), switchable.\n• Resolution 50-100 % with MetalFX upscaling, SMAA, 4× anisotropic filtering.\n• Frame rate: Up to 30 or Steady 20 (touch panel).\n• On-screen DualShock with a layout editor and haptic rumble; Bluetooth controllers work.\n• Game language follows the device language.\n• Shader warm-up and a Metal pipeline archive to cut hitches after the first run.\n\nKnown issues:\n\n• Gameplay renders about 17-25 fps on an iPhone 16 Pro Max; 30 is reached in menus and movies, not in play.\n\n• No heartbeat rumble on the European disc yet.\n\nLogs: Documents/logs/latest.log. Building from source: see the README.",
+          "downloadURL": "https://github.com/DevZer0D4Y/inFAMOUS2-iOS/releases/download/v0.1.0/inFAMOUS2-iOS.ipa",
+          "size": 32796293,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "KILL la KILL IF",
+      "bundleIdentifier": "org.nxnative.0100a3f00c536000",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "KILL la KILL -IF- on iPhone and Mac, natively through nxnative: resolution up to 200 %, fixed fades, and importing your own dump on the iPhone",
+      "localizedDescription": "KILL la KILL -IF- for iPhone:\n\nThis fork of nxnative adds Kill la Kill The Game - IF (0100A3F00C536000, 1.0.0) and lets the iPhone app import the game from your own dump. The game runs natively on Apple silicon: its own code on the chip, its graphics on Metal.\n\n• Fades fixed above 100 %: the menus and intro logos no longer darken only the top-left of the screen.\n• Import on the iPhone: the launcher opens even without the game. Under Game files, pick your own .nsp, .nsz, .xci or .xcz together with your console's prod.keys in the Files picker; the app unpacks the game into itself (about 6.5 GB) and Play turns on. A dump of another version is refused with a message.\n• The launcher has the game's colours and title.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/org.nxnative.0100a3f00c536000.png",
+      "tintColor": "#c93438",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-11-14T21:29:12Z",
+          "localizedDescription": "KILL la KILL -IF- (0100A3F00C536000, 1.0.0) on iPhone and Mac, on top of nxnative.\n\nWhat's new.\n\n• Fades fixed above 100 %: the menus, the intro logos and the opening fade over the whole screen instead of only its top-left part.\n• Import on the iPhone: the launcher opens without the game; under Game files pick your own .nsp / .nsz / .xci / .xcz and prod.keys together. The app unpacks the game into itself (about 6.5 GB, keep the app open until it finishes) and Play turns on. A dump of another version is refused with a message.\n• The launcher in the game's colours, with its title.\n\nHow to play:\n\nYou need.\n\n• Your console's prod.keys.\n• About 7 GB free on the device besides the dump (the game data is 6.5 GB).\n\n1. Install the app. Download KillLaKill-iOS.ipa below and sideload it with ESign, AltStore, SideStore, Sideloadly or a similar tool. Keep the Increased Memory Limit entitlement if your tool asks: the game needs it.\n\n2. Dump the game and keys from your Switch (a console that runs homebrew):\n\n• prod.keys: with Lockpick_RCM; it is saved to switch/prod.keys on the SD card.\n• The game: with nxdumptool, as an NSP or XCI. If the app later says the dump has a personalized ticket, dump it again with the ticket made common (nxdumptool's remove console specific data option).\n\n3. Put both files on the iPhone: in the Files app (iCloud Drive, On My iPhone, or a USB drive all work). AirDrop from a Mac also works: save them to Files.\n\n4. Import them in the app. Open KILL la KILL IF. The launcher opens without the game; scroll to Game files and tap Choose your game dump and prod.keys. In the picker tap Select, choose both the dump and prod.keys, and confirm. The app reads the dump where it is and unpacks the game into itself: keep the app open and the screen on until the status says Ready (several minutes). Then you can delete the dump from Files to get its space back.\n\n• Shortcut: put the dump and prod.keys in the app's own folder (Files → On My iPhone → KILL la KILL IF) and the launcher offers Import. from this app's folder.\n\n5. Tap PLAY. Controllers: any MFi / Xbox / PlayStation controller, or the on-screen buttons. Resolution in the launcher sets the render size (85 % by default; lower it if the phone runs hot, raise it for a sharper picture).\n\nIf something goes wrong.\n\n• \"No program in that file\": you picked an update or DLC; pick the base game.\n• \"prod.keys not found\": select prod.keys together with the dump in the same pick.\n• Installing a newer IPA over the old one keeps the imported game and your saves; deleting the app removes them.\n\nTested on the Mac (Apple silicon, 60 fps at 100 % and 130 %) and on iPhone.",
+          "downloadURL": "https://github.com/DevZer0D4Y/klk-ios/releases/download/klk-1.0/KillLaKill-iOS.ipa",
+          "size": 30520407,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "name": "PhoneBox",
+      "bundleIdentifier": "net.oxog.phonebox.deskpanel",
+      "developerName": "DevZer0D4Y",
+      "subtitle": "Turn an iPhone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 115 widgets for system stats, AI coding, media and automation. USB or paired Wi-Fi. No cloud required",
+      "localizedDescription": "Quick start.\n\nPhoneBox pairs a full-screen Android app (or the iOS app in ios/) with a small desktop agent. Build your panel in a browser-based visual editor: 123 widgets, 30 templates, multiple pages and a live preview. Connect several phones with their own layouts, or switch one phone between paired computers.\n\nWhat you can do:\n\nTap an AI session for its model, timing and token details. Opt in to Claude Code permission prompts to answer Allow or Deny from the phone. Optional CodexBar integration adds quota providers and a cost overview.\n\nA tour with demo data: notifications, permission prompts and automatic page switching. Watch the MP4.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/net.oxog.phonebox.deskpanel.png",
+      "tintColor": "#9bb330",
+      "category": "developer",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/DevZer0D4Y/phonebox-iOS@main/docs/screenshots/home.png",
+        "https://cdn.jsdelivr.net/gh/DevZer0D4Y/phonebox-iOS@main/docs/screenshots/work.png"
+      ],
+      "versions": [
+        {
+          "version": "0.9.19",
+          "date": "2026-11-18T11:00:53Z",
+          "localizedDescription": "Unsigned iOS build of claude/pensive-knuth-heuwpx (d89c0ad2bc0a423d7703cfb42f3a9d9e2f8bc53c). Sign it with your own certificate (.p12 + .mobileprovision) in a signer app, then install. PhoneBox-unsigned-noext.ipa leaves out the iOS 18 Control Center control, for signers that can't sign app extensions.",
+          "downloadURL": "https://github.com/DevZer0D4Y/phonebox-iOS/releases/download/ios-latest/PhoneBox-unsigned-noext.ipa",
+          "size": 448514,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "With automatic brightness or \"night screen when the room is dark\" on, PhoneBox measures the room's light with the front camera's exposure meter. No picture is kept or sent.",
+          "NSLocalNetworkUsageDescription": "PhoneBox connects to the PhoneBox agent on your computer over Wi-Fi.",
+          "NSLocationWhenInUseUsageDescription": "The weather widgets show the weather where your phone is. Only an approximate location is used.",
+          "NSMicrophoneUsageDescription": "The Dictation widget listens while its microphone button is on, and types what you say on your computer.",
+          "NSSpeechRecognitionUsageDescription": "The Dictation widget turns what you say into text for your computer."
+        }
+      }
+    },
+    {
+      "name": "Project Midas",
+      "bundleIdentifier": "com.rebelancap.projectmidas",
+      "developerName": "rebelancap",
+      "subtitle": "Project Midas (GoldenEye 007) for iPhone \u0026 Apple Vision Pro",
+      "localizedDescription": "Project Midas:\n\nThis is a video game about Jimothy's presumed-dead best friend Jarvis turns out to be alive, and in possession of a space laser he intends to point at a city - so Jimothy goes to the Cuban jungle and drops Jarvis off a satellite dish.\n\nProject Midas is a work-in-progress PC port of GE, built from the N64 decompilation. It runs on Windows and Linux and reads its game data from your own copy of the US cart.\n\nAI Disclaimer:\n\nClaude was used in the making of this project. If you don't agree with this, please do not download either the executables or the source.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.rebelancap.projectmidas.png",
+      "tintColor": "#397f42",
+      "category": "games",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-24T16:51:27Z",
+          "localizedDescription": "Project Midas 1.1.0 for iPhone, iPad and Apple Vision Pro, based on Project Midas 1.1.0 by murkantor: Co-Op, new multiplayer modes, teams and a lot of new options.\n\nBefore you update:\n\n• Your progress carries over. The game has a new save file, midas.sav. Your 1.0.3 progress is imported automatically the first time 1.1.0 starts, and the old file is kept. Settings and profiles stay as they are.\n\nWhat's new in 1.1.0:\n\nMultiplayer.\n\n• New modes: King of the Hill, Pad Intentions, Capture the Flag and Swop'n'Pop.\n• Up to four teams, with Green and Gold added.\n• New pages to choose which arenas Random can pick, the match music and the cheats.\n• A head picker on character select, names above players and height arrows on the radar.\n\nSolo.\n\n• Co-Op: play the solo missions in split screen with 2 to 4 players, one controller each.\n\n• New options: Cheat Hints, Skip Intro, Cutscene Actions, More Guard Heads, More Bullet Holes, Random Blood for the Paintball cheat, and a Fixes page.\n• Best times to the hundredth of a second.\n\nControls and text.\n\n• Gyro aiming with controllers that have a gyro, adjustable rumble and an outer dead zone setting.\n• HD Font: the game's text drawn from your own font files. It does nothing until you add them; the README says where they go.\n\nFixed in the game.\n\n• Guards no longer think too often at high frame rates, which made them harder than on the N64.\n• Grenades slide the right distance at high frame rates.\n• See-through surfaces such as foliage draw in the right order.\n• The right animation when strafing with two guns, Trevelyan no longer floats at the end of Cradle, and more. The full list is in Project Midas's changelog.\n\nGood to know:\n\n• In 3D on Apple Vision Pro, split screen and Co-Op are shown flat on the panel.\n• Not in the iOS and visionOS builds: Vulkan and HDR rendering, a separate window for each player, and mirrored arenas.\n• With the original N64 graphics, the edges of fences and trees are slightly harder than before.\n• On a fresh install, Shoot-Through Fix is now off in solo play, as in Project Midas 1.1.0. Existing installs keep their setting, and you can change it on the Fixes page.\n\nAdd the SideStore / AltStore source (the app then updates when new versions ship):\n\niPhone / iPad: https://raw.githubusercontent.com/rebelancap/all-ports/main/apps-ios.json Apple Vision Pro: https://raw.githubusercontent.com/rebelancap/all-ports/main/apps-visionos.json\n\nOn Apple Vision Pro, first install SideStore onto the headset with.\n\nthen add the source in SideStore.\n\nOr download projectmidas-1.1.0-iOS.ipa / projectmidas-1.1.0-visionOS.ipa below and sideload it yourself.\n\nYou bring the game:\n\nThe app ships with no game data: no ROM, textures, audio or Xbox 360 content. You supply your own GoldenEye 007 (USA) / NTSC-U cartridge dump (sha1 abe01e4aeb033b6c0836819f549c791b26cfde83; .z64, .n64 or .v64). On first launch, tap Choose ROM., AirDrop the file to the device, share it from Files to Project Midas, or copy it into Files → Project Midas. Your own copy of the Xbox 360 XBLA remaster is optional.\n\nCredits:\n\nBuilt on Project Midas by murkantor and contributors (MIT), and the GoldenEye 007 decompilation. Full credits are in the README. GoldenEye 007 belongs to Rare, Nintendo and the Bond rights holders; this project is not affiliated with any of them.",
+          "downloadURL": "https://github.com/rebelancap/Project-Midas-ios/releases/download/v1.1.0/projectmidas-1.1.0-iOS.ipa",
+          "size": 7075486,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "com.apple.developer.team-identifier",
+          "get-task-allow",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Project Midas can connect to Bluetooth game controllers.",
+          "NSBluetoothPeripheralUsageDescription": "Project Midas can connect to Bluetooth game controllers.",
+          "NSLocalNetworkUsageDescription": "Project Midas uses the local network to find and play with other players on the same Wi-Fi."
+        }
+      }
+    },
+    {
+      "name": "VisionDrop",
+      "bundleIdentifier": "com.rebelancap.visiondrop.receiver",
+      "developerName": "rebelancap",
+      "subtitle": "18.5 Gbps drag-and-drop file transfer between Mac and Apple Vision Pro over the Developer Strap",
+      "localizedDescription": "VisionDrop:\n\nDrag-and-drop file transfer between a Mac and Apple Vision Pro over the USB-C Developer Strap - at 18.5 Gbps sustained (2.3 GB/s, writing to disk). A 25 GB file lands in about 10 seconds.\n\nDrop files - or whole folders - on the Mac app and they appear in Files → On My Vision Pro → VisionDrop. Pick files or folders on the headset and they.\n\nUSB/WiFi badge that tells you which path you're actually on (measured by the receiving end, not guessed); cancel buttons; and a persisted, clearable transfer history.\n\nNo network configuration required - plug in the strap and drop. No WiFi toggling, no DHCP, no static IPs, no bridge setup.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.rebelancap.visiondrop.receiver.png",
+      "tintColor": "#75ade1",
+      "category": "other",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-08-03T02:04:25Z",
+          "localizedDescription": "Folder transfers, a fix for home-network path selection, and an honest USB/WiFi badge.\n\n• Folders: drop a folder on the Mac (or pick one on the headset) and the whole tree transfers as one batch - rebuilt on arrival, aggregate progress with file count.\n• Path race fix: an idle Developer Strap NIC silently drops the first SYNs of a new connection (~2 s to complete a handshake) and could lose every race to WiFi. The race now waits it out, and background keep-warm pings prevent it entirely.\n• Honest badge: the receiver reports which interface class each transfer actually landed on, so fast WiFi can never show a green cable.\n\nUpdate both sides - this release adds wire-format fields.\n\nMac: download VisionDrop-1.0.1.zip (signed + notarized), unzip, drop into /Applications. Allow the Local Network permission prompt on first launch.\n\nRequires a Developer Strap (Gen 2 for full USB4 speed). No network configuration needed - plug in and drop.",
+          "downloadURL": "https://github.com/rebelancap/VisionDrop/releases/download/v1.0.1/VisionDropReceiver-1.0.1.ipa",
+          "size": 2373335,
+          "minOSVersion": "2.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "com.apple.developer.team-identifier",
+          "get-task-allow",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "VisionDrop receives files from your Mac over the USB link or local network."
+        }
+      }
+    },
+    {
+      "name": "NightFire",
+      "bundleIdentifier": "com.rebelancap.nightfire",
+      "developerName": "rebelancap",
+      "subtitle": "007: NightFire (the original Xbox version) for iPhone \u0026 Apple Vision Pro",
+      "localizedDescription": "007: NightFire for iPhone \u0026 Apple Vision Pro:\n\nThe original Xbox version of 007: NightFire (2002), on foot and behind the wheel, running natively on iPhone, iPad and Apple Vision Pro. This is a static recompilation, not an emulator: the game's x86 code is translated ahead of time into C++ and compiled for Apple silicon, and the Xbox's graphics, sound and system layers are reimplemented on top of Vulkan (via MoltenVK) on Metal.\n\nBuilt on 007Nightfire-XBERecomp and XboxXBE-Recomp by TGP482, a Windows port this one takes its renderer and most of its features from.\n\nOn Apple Vision Pro there is a stereoscopic 3D mode: the game on a big screen that stays put in your room, drawn once for each eye, with real depth.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.rebelancap.nightfire.png",
+      "tintColor": "#3177be",
+      "category": "games",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/rebelancap/nightfire-recomp-ios@main/docs/screenshots/vision-pro-the-exchange.jpg"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-22T09:41:46Z",
+          "localizedDescription": "The original Xbox version of 007: NightFire (2002) for iPhone, iPad and Apple Vision Pro. First public release. It is a static recompilation, not an emulator: the game's own code runs natively, drawn through Vulkan on Metal.\n\nWhat's in it:\n\n• The on-foot and the driving missions, up to 120 fps, with adjustable field of view and render resolution, anti-aliasing and ambient occlusion.\n• Touch controls that follow the game, with separate layouts for on foot, driving, mounted guns, menus and films, all movable. MFi, Xbox and PlayStation controllers start on NightFire's own twin-stick style. Gyro aim on iPhone and iPad.\n• Apple Vision Pro: a window, or a stereoscopic 3D mode on a big screen that stays put in your room (needs a controller).\n• The title, loading and pause menu pictures in a higher resolution, made from the game's own. Settings → Graphics turns them off.\n• 19 achievements, Unlock All Codes, auto aim you can switch off, and a skip for the intro films.\n\nAdd the SideStore / AltStore source (the app then updates when new versions ship):\n\niPhone / iPad: https://raw.githubusercontent.com/rebelancap/all-ports/main/apps-ios.json Apple Vision Pro: https://raw.githubusercontent.com/rebelancap/all-ports/main/apps-visionos.json\n\nOn Apple Vision Pro, first install SideStore onto the headset with.\n\nOr download nightfire-1.0.0-iOS.ipa / nightfire-1.0.0-visionOS.ipa below and sideload it yourself.\n\nRequires iOS 15 or later, or visionOS 26.5 or later.\n\nYou bring the game:\n\nYou need to provide your own game data: a disc image (.iso) of the original Xbox version, USA or Europe, or the folder you extracted it to. The app asks for it on first launch. The PlayStation 2, GameCube and PC versions do not work, and we cannot help you find a copy.\n\nKnown limitations:\n\n• Films and the front-end menus look soft: they are 640×480 on the disc.\n• The first visit to a place can stutter while the graphics driver prepares its effects.\n• Not tested: split-screen multiplayer, and the mini helicopter gadget with touch controls. The game was tested with the USA disc.\n\nCredits:\n\nBuilt on 007Nightfire-XBERecomp and XboxXBE-Recomp by TGP482, with work from nightfire-recomp by hk21x (all MIT). Full credits are in the README. 007: NightFire was developed by Eurocom and published by Electronic Arts; this project is not affiliated with any of the rights holders.",
+          "downloadURL": "https://github.com/rebelancap/nightfire-recomp-ios/releases/download/v1.0.0/nightfire-1.0.0-iOS.ipa",
+          "size": 16355155,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "application-identifier",
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.developer.team-identifier",
+          "get-task-allow",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSMotionUsageDescription": "NightFire uses the motion sensors for gyro aiming, when you turn it on."
         }
       }
     }
