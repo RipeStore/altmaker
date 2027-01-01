@@ -566,7 +566,108 @@
     },
     "https://github.com/rebelancap/Project-Midas-ios",
     "https://github.com/rebelancap/VisionDrop",
-    "https://github.com/rebelancap/nightfire-recomp-ios"
+    "https://github.com/rebelancap/nightfire-recomp-ios",
+    {
+      "url": "https://github.com/Rdiger-36/GiggleTube",
+      "prerelease": true
+    },
+    "https://github.com/Maestro2903/eevee",
+    "https://github.com/Gr3nSkyDragon/novel_surgeon",
+    "https://github.com/itsmrcx/Peek-Network-Scanner",
+    {
+      "url": "https://github.com/Gr3nSkyDragon/PokeUDS",
+      "prerelease": true
+    },
+    "https://github.com/RubenTorney/tarkh",
+    "https://github.com/maksim-katafalk/MangaLibApp",
+    "https://github.com/brandomoore/Plozz",
+    {
+      "url": "https://github.com/Mizauka/ValenceClient",
+      "prerelease": true
+    },
+    "https://github.com/SmitroniX/wavechord-releases",
+    "https://github.com/paravisium/glimium",
+    "https://github.com/vdcoolok/divine",
+    "https://github.com/hhhhhahajnzannzj/chess-helper",
+    "https://github.com/ed3k-protocol/qDonkey",
+    "https://github.com/sqmrak/yoko",
+    "https://github.com/bibekpanditdev/mochy-ios",
+    "https://github.com/upchr/meow",
+    "https://github.com/shibten/SOLBE",
+    {
+      "url": "https://github.com/mizorewww/timetracker",
+      "prerelease": true
+    },
+    "https://github.com/nulldev85/NullSports",
+    {
+      "url": "https://github.com/wshuai190/liyue",
+      "prerelease": true
+    },
+    "https://github.com/SuperFes/Miscord",
+    "https://github.com/flyingsquirrel0419/BitChord",
+    {
+      "url": "https://github.com/nxfu/serein-bridge",
+      "prerelease": true
+    },
+    "https://github.com/aryanwf/quire",
+    "https://github.com/Rico-Rodriguez/Glimmie",
+    "https://github.com/Antonio-Reikashi/NW-Emuji",
+    "https://github.com/ptrinh/LocationLoop-iOS",
+    "https://github.com/ff-on-anything/xi-on-anything",
+    "https://github.com/RickyUKI/Eroko",
+    "https://github.com/dmtr5140/Cadence",
+    "https://github.com/tranducvuong03/Cataclysm-DDA-iOS",
+    "https://github.com/excelano/blick-ios",
+    "https://github.com/malikhan96/WireCamSender",
+    {
+      "url": "https://github.com/Yello4/GameBanana-4-iOS",
+      "prerelease": true
+    },
+    "https://github.com/sofyan-rs/yoru-comic-app",
+    "https://github.com/nickalie/ngterm",
+    "https://github.com/dracu-lah/TMPlayer",
+    "https://github.com/SomJsA/DeadSpace2-PC2ARM64",
+    "https://github.com/sara-sarsh/penpad",
+    "https://github.com/9nndr/motive-arabic",
+    "https://github.com/dupitydumb/Audion",
+    "https://github.com/margbug01/MySpotify",
+    "https://github.com/grail-studio/grail",
+    "https://github.com/ZONGRUICHD-Rd/iDroidmony",
+    "https://github.com/Venom93Pu/openhoyi-iOS",
+    "https://github.com/mizaawa/mewhub",
+    "https://github.com/saschb2b/The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond",
+    "https://github.com/lei-ctyh/MacroHardTodo",
+    {
+      "url": "https://github.com/is-hp-is-mad/Flutify",
+      "prerelease": true
+    },
+    "https://github.com/HKL95/iRich",
+    "https://github.com/Senyucishi/satlink705",
+    "https://github.com/DaffaAgradhyasto/CineAniPlex",
+    {
+      "url": "https://github.com/dexedrne/Cards-May-Cry",
+      "prerelease": true
+    },
+    "https://github.com/Blueturboguy07/labband",
+    "https://github.com/kuteo-git/Mytube-Mobile",
+    "https://github.com/wzgrx/PureLive",
+    "https://github.com/SuInk/snowremote",
+    "https://github.com/bsk498/kioku-custom-bsk",
+    "https://github.com/funnycups/Luker",
+    "https://github.com/thebothyt/bloxStudio",
+    {
+      "url": "https://github.com/astral-app/astral",
+      "prerelease": true
+    },
+    "https://github.com/forwardemail/mail.forwardemail.net",
+    "https://github.com/heing8848/osmium-next",
+    "https://github.com/bradytachy/AnnoyingNoise",
+    "https://github.com/VynavinV/Clai_TALOS",
+    "https://github.com/zhengnanli/sightline",
+    "https://github.com/awsl1414/mm3a-studio",
+    "https://github.com/Jaswanth0811/LyricSync",
+    "https://github.com/gccammelli/pandy",
+    "https://github.com/GeoPortApp/geoport-ios"
   ],
   "index": [
     "https://download.videolan.org/pub/videolan/vlc-iOS/"
