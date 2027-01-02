@@ -9,9 +9,9 @@
   "patreonURL": "https://ripestore.github.io/",
   "tintColor": "#6156e2",
   "featuredApps": [
-    "com.dexedrne.CardsMayCry",
-    "com.arbelonson.ozen.Ozen",
-    "com.emp0ry.mirushin"
+    "app.eroko.reader",
+    "com.owlens.app",
+    "app.mangatan.mangatan"
   ],
   "apps": [
     {
@@ -357,11 +357,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "6.4.29",
-          "date": "2026-12-29T14:42:59Z",
-          "localizedDescription": "Stores \u0026 Browse:\n\n• Redesigned Stores with a browsable Discover page and a dedicated desktop layout.\n• Reopen Stores directly on the page where you left off.\n\n• Install and update dictionaries directly through Stores.\n\nReader \u0026 Text Display:\n\n• Suppress duplicate manga OCR lines while preserving printed furigana.\n• Separate vertical manga readings from underlines and preserve Japanese verb pronunciations.\n• Distinguish novel volumes from chapters and correct the display of illustrated pages.\n• Prevent audiobook highlights from clipping vertical text containing furigana.\n\nDictionaries \u0026 Media:\n\n• Upgraded to Japanese dictionary revision 4 while keeping older cached data accessible offline.\n\nDownloads:\n\n• The manatan-app and manatan-launcher archives are updater payloads, not the normal manual install path.\n• The legacy Manatan archives are one-time migration assets for older clients.\n• Android requires Android 8.0 or newer. Choose ARM64 for a 64-bit Android system, or ARM32 for a 32-bit Android system.\n• ARM32 support is experimental.",
-          "downloadURL": "https://github.com/KolbyML/Manatan/releases/download/v6.4.29/Manatan-v6.4.29-iOS.ipa",
-          "size": 158393261,
+          "version": "6.4.30",
+          "date": "2027-01-02T05:21:05Z",
+          "localizedDescription": "Media Details \u0026 Library:\n\n• Redesigned desktop media details with larger covers, learning statistics, and related titles.\n• Media categories now display side by side on desktop and inside tabs on mobile.\n• Individual library categories can now be protected using a shared passcode or biometric authentication.\n• Restored manual tracking privacy controls, defaulting adult titles to private and tracking immediately without extra confirmation prompts.\n\n• Failed library updates can now be retried directly from the update summary, and library covers remain sharp when adjusting items per row.\n\nReading \u0026 Dictionary:\n\n• Streamlined manga reader controls across desktop and mobile, with layout adjustments to avoid cutouts and keep text boxes within bounds.\n• Restored in-browser text selection, dictionary lookups, and unified speech bubbles for web sentence extraction.\n• Edge-panned words remain tappable, and Cyrillic text remains readable in Japanese dictionary entries.\n• Local word audio files are kept strictly separated by language.\n\nVideo \u0026 Subtitles:\n\n• Subtitle cards now center cleanly, anchor during track transitions, and smoothly track playback across gaps.\n• Added Discover feeds alongside language and Shorts filters for mobile video browsing.\n\nDownloads:\n\n• The manatan-app and manatan-launcher archives are updater payloads, not the normal manual install path.\n• The legacy Manatan archives are one-time migration assets for older clients.\n• Android requires Android 8.0 or newer. Choose ARM64 for a 64-bit Android system, or ARM32 for a 32-bit Android system.\n• ARM32 support is experimental.\n\n• Firefox store updates require Mozilla validation/review. The Firefox ZIP is an unsigned submission package, not an installable signed XPI; use the AMO listing.",
+          "downloadURL": "https://github.com/KolbyML/Manatan/releases/download/v6.4.30/Manatan-v6.4.30-iOS.ipa",
+          "size": 161001389,
           "minOSVersion": "16.1"
         }
       ],
@@ -1241,10 +1241,10 @@
       "versions": [
         {
           "version": "2.1.0",
-          "date": "2027-01-01T06:52:25Z",
+          "date": "2027-01-02T04:50:22Z",
           "localizedDescription": "This is a nightly release created automatically with GitHub Actions workflow.",
           "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/nightly/OpenParsec.ipa",
-          "size": 2040812,
+          "size": 2046139,
           "minOSVersion": "15.0"
         }
       ],
@@ -3757,10 +3757,10 @@
       "versions": [
         {
           "version": "1.0",
-          "date": "2027-01-01T03:01:47Z",
+          "date": "2027-01-02T01:46:55Z",
           "localizedDescription": "",
-          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1933/Non-Jailbroken.ipa",
-          "size": 146255146,
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1939/Non-Jailbroken.ipa",
+          "size": 146254551,
           "minOSVersion": "17.0"
         }
       ],
@@ -4391,7 +4391,7 @@
       "bundleIdentifier": "com.atebits.Tweetie2",
       "developerName": "NeoFreeBird",
       "subtitle": "A modified Twitter app, with branding reverts, BHTwitter and other QoL modifications",
-      "localizedDescription": "NeoFreeBird:\n\nThe ultimate way to tweak your Twitter/X experience. Open the NeoFreeBird settings by holding the Twitter/X icon at the top of the main feed. See Opening the settings.\n\nOpening the settings:\n\nHold down the Twitter/X icon at the top of the main feed (the home timeline). The NeoFreeBird settings page opens.\n\nThere is no NeoFreeBird entry in Twitter's own Settings and privacy menu, in Privacy and safety, or in the iOS Settings app. If you cannot find the settings, you are most likely looking in the wrong place.\n\nWhich build do I need?:\n\nDEB packages contain only the tweak, not the app, so they cannot change the app icon or name. This is intended behaviour for now. Use an IPA or TIPA build if you want the full NeoFreeBird branding.",
+      "localizedDescription": "NeoFreeBird:\n\nThe ultimate way to tweak your Twitter/X experience. Open the NeoFreeBird settings by holding the Twitter/X icon at the top of the main feed. See Opening the settings.\n\nOpening the settings:\n\nHold down the Twitter/X icon at the top of the main feed (the home timeline). The NeoFreeBird settings page opens.\n\nYou can also open Twitter's own settings from the side menu and tap NeoFreeBird at the top of the list. There is no entry in the iOS Settings app.\n\nWhich build do I need?:\n\nDEB packages contain only the tweak, not the app, so they cannot change the app icon or name. This is intended behaviour for now. Use an IPA or TIPA build if you want the full NeoFreeBird branding.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.atebits.Tweetie2.png",
       "tintColor": "#3b82f6",
       "category": "social",
@@ -4906,11 +4906,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.7.157",
-          "date": "2026-12-26T19:09:51Z",
-          "localizedDescription": "Automatic build of the test-17d298 branch on 2026-12-26.\n\n• iPhone Duo in portrait: the video goes edge to edge and the clock no longer pushes it down.\n• Settings: a search field at the top finds any setting.\n• Discover: option to show the channels Twitch recommends first (Settings → General, off by default).\n• iPad and Mac: move around a zoomed video with two fingers on the trackpad, no click needed.\n• Channel pages: a Retry button when Twitch doesn't answer, instead of an empty list.\n\n• A channel points chest already there when you open a stream is claimed automatically.\n\n• Apple TV: Following asks you to sign in again when your Twitch sign-in is no longer valid, instead of an endless error.\n\n• Other improvements and fixes.",
-          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-529/TwitchUnblock-Test-1.7.157.ipa",
-          "size": 5718836,
+          "version": "1.7.159",
+          "date": "2027-01-02T00:12:08Z",
+          "localizedDescription": "Automatic build of the test-17d298 branch on 2027-01-02.\n\n• One more contributor in Settings → About, for the smoother rewinding.\n• Rewinding a live past the part the stream can rewind: the last picture stays on screen while the recording loads, the bar stays on the moment picked instead of jumping to 0:00, and a spinner shows if it takes a moment.\n• Dragging the progress bar is faster, and a jump that misses is tried again.",
+          "downloadURL": "https://github.com/TwitchUnblock/TwitchUnblock/releases/download/test-531/TwitchUnblock-Test-1.7.159.ipa",
+          "size": 5728984,
           "minOSVersion": "16.0"
         }
       ],
@@ -5120,7 +5120,7 @@
       "bundleIdentifier": "io.linuxserver.sealskinisolation",
       "developerName": "selkies-project",
       "subtitle": "A self-hosted platform for streaming containerized desktop applications to your browser, providing secure workload isolation and remote file handling",
-      "localizedDescription": "SealSkin runs desktop applications in isolated containers on a server you control and streams them to any browser or phone. A browser extension turns every link, file, download, and text selection into something you open remotely instead of locally, so nothing from the web ever runs on the device in front of you. With nothing installed, the server's own web app does the same from any browser. It is built on Selkies and the LinuxServer.io application images.\n\nRead the documentation or visit sealskin.app.\n\nClients:\n\ncarries the extension zips, the APK, the IPA, and the server as a static executable for Linux on x86_64 and ARM64.\n\nServer:\n\nThe server ships as the.",
+      "localizedDescription": "SealSkin runs desktop applications in isolated containers on a server you control and streams them to any browser or phone. A browser extension turns every link, file, download, and text selection into something you open remotely instead of locally, so nothing from the web ever runs on the device in front of you. With nothing installed, the server's own web app does the same from any browser. It is built on Selkies and the LinuxServer.io application images.\n\nvisit sealskin.app.\n\nClients:\n\ncarries the extension zips, the APK, the IPA, and the server as a static executable for Linux on x86_64 and ARM64.\n\nServer:\n\nThe server ships as the.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/io.linuxserver.sealskinisolation.png",
       "tintColor": "#a64b99",
       "category": "developer",
@@ -5826,10 +5826,10 @@
       "versions": [
         {
           "version": "1.1",
-          "date": "2027-01-01T20:35:02Z",
+          "date": "2027-01-02T01:48:02Z",
           "localizedDescription": "The nightly release is generated after each commit to develop and contains the newest engine and screenpack files. It is intended for testing and may contain regressions or changes not yet covered by the stable documentation.",
           "downloadURL": "https://github.com/ikemen-engine/Ikemen-GO/releases/download/nightly/Ikemen_GO-dev-ios.ipa",
-          "size": 56765630,
+          "size": 56766475,
           "minOSVersion": "17.0"
         }
       ],
@@ -5907,11 +5907,11 @@
       ],
       "versions": [
         {
-          "version": "2.16.0",
-          "date": "2027-01-01T06:02:39Z",
-          "localizedDescription": "• fix(player): wait for a lost connection, sort films after the episodes.",
-          "downloadURL": "https://github.com/narrrl/proton-stream/releases/download/v2.16.0/proton-stream-2.16.0-ios.ipa",
-          "size": 29816226,
+          "version": "2.16.1",
+          "date": "2027-01-02T03:25:05Z",
+          "localizedDescription": "• fix(library): show a first season without a season number as Season 1.\n• fix(library): list extras apart from the seasons, and join a season behind an OVA.\n\n• fix(ui): keep the page in place when another part of a franchise is opened.",
+          "downloadURL": "https://github.com/narrrl/proton-stream/releases/download/v2.16.1/proton-stream-2.16.1-ios.ipa",
+          "size": 29816714,
           "minOSVersion": "17.0"
         }
       ],
@@ -6672,11 +6672,11 @@
       ],
       "versions": [
         {
-          "version": "0.7.483",
-          "date": "2026-12-29T23:47:59Z",
-          "localizedDescription": "Added:\n\n• Choose a commit, a branch comparison or local edits for code review. You and your agent can narrow the review to files or folders and select a linked Git worktree inside the workspace. Preview the comparison in the apps or with dieter card review --preview.\n\nFixed:\n\n• A review in a shared checkout now asks for a target when none is specified. Committed work can be reviewed even if the current checkout is clean or contains someone else's edits.\n• Empty selections and files outside the current comparison no longer mark earlier findings resolved. Dieter explains when no reviewer ran.",
-          "downloadURL": "https://github.com/dbpprt/dieter/releases/download/v0.7.483/Dieter-iOS.ipa",
-          "size": 72051050,
+          "version": "0.7.484",
+          "date": "2027-01-01T21:17:39Z",
+          "localizedDescription": "Changed:\n\n• The minimum app and daemon version is 0.7.484. Earlier daemons reject the new reviewer setting during sync.",
+          "downloadURL": "https://github.com/dbpprt/dieter/releases/download/v0.7.484/Dieter-iOS.ipa",
+          "size": 72059137,
           "minOSVersion": "18.0"
         }
       ],
@@ -7729,7 +7729,7 @@
       "bundleIdentifier": "com.gigaionllc.airclone",
       "developerName": "GigaionLLC",
       "subtitle": "All your clouds in one file manager",
-      "localizedDescription": "Airclone is free and open source. There is no Airclone account, and your files never pass through us: they go directly between your device and the clouds you use. The work underneath is done by rclone, a well-known free program that is normally used by typing commands. With Airclone you don't need to know any of them.\n\nPick the style you know:\n\nAirclone can look and work like the file manager you are used to. You pick a style the first time you open it. Any style runs on any computer, and you can change it any time in Settings → Appearance. Here is the same folder in all three.\n\nWindows Style, like Windows Explorer:\n\nTabs at the top, the usual buttons below them, and your folders and clouds on the left.",
+      "localizedDescription": "Airclone is free and open source. There is no Airclone account, and your files never pass through us: they go directly between your device and the clouds you use. The work underneath is done by rclone, a well-known free program that is normally used by typing commands. With Airclone you don't need to know any of them.\n\nPick the style you know:\n\nAirclone can look and work like the file manager you are used to. You pick a style the first time you open it. Any style runs on any computer, and you can change it any time in Settings → Appearance. Here is the same folder in all three. The older Airclone look was removed in 1.5.0; if you used it, Airclone opens in Windows Style and nothing else in your settings changes.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.gigaionllc.airclone.png",
       "tintColor": "#2072c7",
       "category": "utilities",
@@ -7740,11 +7740,11 @@
       ],
       "versions": [
         {
-          "version": "1.4.2",
-          "date": "2026-12-28T03:13:43Z",
-          "localizedDescription": "New for everyone:\n\n• iCloud: the Apple ID is cleaned up. Airclone removes spaces around the Apple ID and writes an e-mail Apple ID in lower case, as Apple wants it. A phone number only loses the spaces around it.\n• The keyboard leaves a password alone. Password, key and token fields no longer autocorrect, suggest words, or change quotes, dashes and capitals, also while the text is shown.\n• A clear message when Apple refuses an iCloud sign-in. Airclone says that Apple refused the sign-in and keeps what you typed in the form. Apple can refuse a correct password too; it does not mean the password is wrong. A password made for a single app does not work, and web access to iCloud has to be on.\n\n1.4.1 was not published in the Microsoft Store. This version brings its news there too:\n\n• \"Sign in again\" for an iCloud sign-in that Apple has ended.\n• The rclone version in Settings under About.\n• Undo a rename or a move, folder sizes in the list, and marks for hidden characters in file names.\n• Airclone opens faster and needs less memory after big folders.\n• \"Continue where I left off\" and the side bar that stays as you left it, with \"Show the open folder in the side bar\".\n• The command line program airclone-cli.exe in the Store package (run it by its full path; it is not added to your command line), and Assistant access for your own AI program.",
-          "downloadURL": "https://github.com/GigaionLLC/Airclone/releases/download/v1.4.2/airclone-ios-unsigned.ipa",
-          "size": 46966805,
+          "version": "1.5.0",
+          "date": "2027-01-02T01:38:36Z",
+          "localizedDescription": "Airclone v1.5.0:\n\nIn short.\n\n• Android: changed files that kept their size are copied now. A two-way task with a folder of the phone needs its first sync again, once.\n• Every replaced version of a file is kept, not only the last one.\n• The older Airclone look is gone. Airclone now looks like Windows, macOS or Linux; if you used the older look, it opens in Windows Style and nothing else in your settings changes.\n• You can choose the rclone version, in every build.\n• Very large S3 folders load in parts.\n• New: Keep file details, and a new QR code scanner.\n\nThree styles, and the older Airclone look is gone:\n\nThe older Airclone look is gone. Airclone now looks like Windows, macOS or Linux: choose Windows Style, macOS Style or Linux Style, each in light and dark. (The iPhone and iPad version has Windows Style and Linux Style; macOS Style is not in that build.).\n\nIf you used the older Airclone look, Airclone opens in Windows Style and shows once that the older look is gone. The page suggests Windows Style as well. You can pick another style at any time in Settings → Appearance. Nothing else in your settings changes: your clouds, saved tasks, connections, folders and other preferences stay as they are. Tabs were not brought back in the older look after a restart, so there were none to carry over; in Windows, macOS and Linux Style, tabs continue as before.\n\nIf you already chose Windows, macOS or Linux Style, it stays your choice.\n\nAndroid: changed files of the same size:\n\nSince Android was first supported (July 2026), Airclone there compared files on the phone by size only. A file that was changed without changing its size (on the phone or in the cloud) was not copied, and a sync reported success while the old file stayed. Move was not affected, nor was a quick copy of a folder. Where your phone allows file times to be set, Airclone now compares them and keeps them.\n\n• A two-way task with a folder of the phone needs its first sync again, once. It does not run by itself until you have started it. Files deleted on one side since the last run come back. Every file that this run replaces is kept, on each side, in a folder Airclone kept \u003cdate and time\u003e, a new one for every attempt. The result and the task's history name it, and the task leaves exactly these folders alone from then on. Look there: a newer time can belong to an older copy.\n• With Skip newer, from the phone to the cloud: files that an older Airclone copied to this phone carry the time of the copy and can look newer than they are.\n• One-way transfers need nothing. Files that had once been copied to the phone by Airclone carry the time of that copy. Where the storage has checksums they are checked against them at every run and not sent again; where it has none (an encrypted remote), a sync or copy back sends each of them once more. Such a file replaces what is in the cloud, so a dry run or Skip newer first helps where files were also edited there. Photos and other files made on the phone are not sent again.\n• A copy from the phone now replaces a file of the same size that was changed in the cloud, as the computer versions do.\n• Some older phones (seen on Android 8) do not allow file times to be set. There Airclone compares checksums where both sides have them; where not, the transfer window and the result say that only the size is compared. A two-way task made before keeps comparing by size until you use \"Do the first sync again\". \"Keep file details\" is not offered for a copy to such a phone, and a saved task that has it on copies without the details.\n\nFixed: your files:\n\n• Two-way tasks run from the command line, including Windows schedules that run while Airclone is closed: a task whose first run was never made in the app was run as a first run at every run, with the winner saved in the task (the left side unless you changed it). That could bring back deleted files and replace newer ones. It is now not run at all. Open Airclone and run the task once; after that the schedule works as usual.\n• Replaced files: backups and \"Keep replaced files\" kept only the last replaced copy of a file, because each one had the same name. Now every one is kept, with its date and time in the name (report.replaced-20261230-141502123.pdf), until you clean up. Each takes up space in your storage. Clean up old versions counts age from the replacement; before, it used the file's own age and could delete a copy replaced the same day. Copies kept by older versions stay as they are, and for those the file's own age still counts.\n• Clean up old versions could delete a file of yours named like a kept copy (notes.replaced.txt beside notes.txt). Names without a date are now left alone unless you tick Delete these too.\n• Clean up old versions refused altogether above 500. Now it deletes the 500 oldest, says before you confirm how many there are in all, can be run again for the rest and has a Stop button.\n• Edit on a saved task: a folder of the phone (or of a disk other than your home folder) came up as \"Not chosen yet\" and the task could not be saved. Both places are now filled in.\n\nVery large S3 folders:\n\nOn an S3 connection, a very large folder now loads in parts instead of waiting for the whole listing. The first 5,000 items appear after a few seconds, more load as you scroll or press Load more, up to 100,000. Stop stops loading and keeps the rows already shown, and Name starts with asks S3 for that prefix.\n\nIt works for S3 connections, including ones saved by earlier versions of Airclone; other clouds keep the normal listing. While the listing is only part of the folder, sorting, search and Select all cover only the loaded files, and the notice in the file area says so.\n\nAlso new:\n\n• Keep file details (metadata). A new box in the transfer window, off unless you tick it. It does what rclone's --metadata does: permissions, owner, extra attributes and cloud details are copied with the file, where both sides support them. A later change to these details alone is not copied.\n• Use this choice for new tasks remembers the box for new transfer windows. Saved tasks stay as they are. Copies started without that window, such as paste or drag and drop, do not use it.\n• Web UI: exporting your config, as a file or a QR code, now works. Importing is done in the app on the computer, so those buttons are gone there.\n\nA new QR code scanner:\n\n• It uses the camera only, not the microphone or your photos.\n• Android: if you refuse the camera once, Try again asks you again.\n• On Android, Google's scanning library is gone.\n\nAlso fixed:\n\n• A normal start of the engine no longer leaves a warning \"no answer from the engine for core/version\" in the problem report. A start that really fails is still reported, with its cause.\n• Deleting a folder in a large S3 folder: Airclone no longer lists the whole parent folder to check that the deleted folder is gone, so deleting it is quick.\n• Settings on a phone: changing light or dark, or the style, now updates the open page at once.\n• Saved tasks: the options window of Edit and New task says Save, not Run, and Edit no longer offers a dry run that would be saved with the task. The empty list no longer says \"Press Split\" on a phone.\n• Import QR Config: after a large import, the list of what was imported did not scroll, so the rows below the screen and the Done button could not be reached.\n• Phones: in Saved tasks the text of a task was squeezed to one letter per line and its buttons were out of reach.\n• Android: the problem report no longer lists a missing extra file attribute as an error.\n• Copy / Move / Sync selection. works with single files. It failed for every selected file (\"It is not there any more\"), on all systems. Folders were not affected.\n• Android: Settings no longer shows -DEV after the version of the built-in rclone.\n• Android: after some system changes, such as turning on bold text, Back could leave the app although a window or folder was open.\n• Web UI: on storage that moves files itself, a move that would replace files now says that the browser cannot do it, where it could stay listed under Transfers without ever starting. Copy and then delete the originals, or move them in the app on the computer.\n• When an AI assistant ran a saved two-way or dry-run task, the Assistant's activity list could show a good run as failed.\n• A two-way task whose first run failed and then succeeded with Retry was still asked for its first run.\n• If you pressed Stop just as the first run of a two-way task finished, or closed the Tasks window while it ran, the task could ask for that first run again.",
+          "downloadURL": "https://github.com/GigaionLLC/Airclone/releases/download/v1.5.0/airclone-ios-unsigned.ipa",
+          "size": 114810386,
           "minOSVersion": "15.0"
         }
       ],
@@ -10665,10 +10665,10 @@
       "versions": [
         {
           "version": "0.1.8",
-          "date": "2026-12-31T15:28:06Z",
-          "localizedDescription": "ios 0.1.8-nightly.20261231.117:\n\n• perf(mobile): reuse Gradle build results between checkouts (#581) (cf152062).\n• fix(mobile): make the player panels consistent and easier to read (#580) (62a718dd).\n• build(deps-dev): bump grpc-js to 1.14.7 to clear a security alert (#579) (74c9c24d).\n• build(deps-dev): bump the development-dependencies group across 1 directory with 4 updates (#578) (bb06110d).\n• build(deps): bump thiserror (#573) (abe8bb8f).\n\nChanges since ios/v0.1.8-nightly.20261229.114.",
-          "downloadURL": "https://github.com/conduit-media/conduit/releases/download/ios/v0.1.8-nightly.20261231.117/conduit-0.1.8-nightly.20261231.117-ios-unsigned.ipa",
-          "size": 47717499,
+          "date": "2027-01-01T22:57:04Z",
+          "localizedDescription": "ios 0.1.8:\n\n• perf(mobile): reuse Gradle build results between checkouts (#581) (cf152062).\n• fix(mobile): make the player panels consistent and easier to read (#580) (62a718dd).\n• build(deps-dev): bump grpc-js to 1.14.7 to clear a security alert (#579) (74c9c24d).\n• build(deps-dev): bump the development-dependencies group across 1 directory with 4 updates (#578) (bb06110d).\n• build(deps): bump thiserror (#573) (abe8bb8f).\n• fix(mobile): block taps behind player panels and restore title navigation (#576) (fc4c98c7).\n• feat(mobile): refine playback info and track panels (#575) (b4ee4f3b).\n• fix(mobile): keep the resume pill clear of scrolling streams (#570) (26cdbb73).\n• fix(mobile): refine playback controls and scroll to top (#569) (921941cc).\n• fix(mobile): keep subtitles above playback controls (#565) (2fa164d8).\n• feat(mobile): add opt-in compact player controls (#567) (7d084032).\n• feat(mobile): put brightness and volume feedback at the sides (#566) (1827ca39).\n• fix(mobile): prevent video recovery during iOS Control Center (#563) (650c3a74).\n• feat: scroll to the top when tapping the Conduit logo (#564) (ef26fa7f).\n• fix(mobile): stop shows with thousands of episodes crashing the app (#555) (b9f9991c).\n• feat(mobile): swipe the sides of the player for brightness and volume (#554) (015bd5ac).\n• feat(mobile): slide screens open and back, and switch tabs at once (#553) (830f0753).\n• feat(mobile): make the mini player follow your finger (#551) (1f979a52).\n\nChanges since ios/v0.1.7.",
+          "downloadURL": "https://github.com/conduit-media/conduit/releases/download/ios/v0.1.8/conduit-0.1.8-ios-unsigned.ipa",
+          "size": 47717489,
           "minOSVersion": "15.0"
         }
       ],
@@ -11388,17 +11388,17 @@
       "bundleIdentifier": "com.owlens.app",
       "developerName": "jeetdoesthings",
       "subtitle": "🦉 OwLens is a native iOS cinema camera that captures Bayer RAW still frames and processes them on the GPU into grading-friendly 10-bit Log video, with manual camera controls",
-      "localizedDescription": "OwLens:\n\n🦉 OwLens is a native iOS cinema camera that captures Bayer RAW still frames and processes them on the GPU into grading-friendly 10-bit Log video, with manual camera controls.\n\nWhat's new in v2.4.1:\n\n• Added portrait recording support (3:4 Open Gate and 9:16 Vertical) using a clockwise MOV display transform that keeps native sensor dimensions and chroma sampling intact, with matching portrait stereo orientation and preview/focus coordinates.\n• Added a portrait HUD with bottom shutter controls, horizontal monitoring tools, scaled exposure deck and portrait resolution labels.\n• Added an orientation lock toggle beside remaining time (starts locked in landscape on first launch, remembers the last locked orientation and relocks on background).\n• Automatically holds the current orientation while recording or saving when unlocked, then restores automatic rotation once idle.",
+      "localizedDescription": "OwLens:\n\n🦉 OwLens is a native iOS cinema camera that captures Bayer RAW still frames and processes them on the GPU into grading-friendly 10-bit Log video, with manual camera controls.\n\nWhat's new in v2.4.2:\n\n• Added preview-only 3D .cube LUT monitoring (recordings remain untouched Log) with support for LOG or 709 input space, DOMAIN_MIN/DOMAIN_MAX, and a 0-100% strength slider.\n• Replaced the left-rail 709 tap with the PREVIEW LUT drawer (long-press still quick-toggles on/off), featuring an anchored scrollable ACTIVE dropdown and an OPTIONS menu with multi-file .cube import, recursive folder import, remove selected, and remove all.\n• Added a fast UTF-8 byte parser, compact .lutbin binary caching for instant LUT switching (including 65³ LUTs), UTF-8 BOM handling, NSFileCoordinator access for iCloud Drive/Files folders, and live Importing X/Y. progress.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.owlens.app.png",
       "tintColor": "#6058e8",
       "category": "photo-video",
       "versions": [
         {
-          "version": "2.4.1",
-          "date": "2027-01-01T06:34:43Z",
-          "localizedDescription": "• Added portrait recording support (3:4 Open Gate and 9:16 Vertical) using a clockwise MOV display transform that keeps native sensor dimensions and chroma sampling intact, with matching portrait stereo orientation and preview/focus coordinates.\n• Added a portrait HUD with bottom shutter controls, horizontal monitoring tools, scaled exposure deck and portrait resolution labels.\n• Added an orientation lock toggle beside remaining time (starts locked in landscape on first launch, remembers the last locked orientation and relocks on background).\n• Automatically holds the current orientation while recording or saving when unlocked, then restores automatic rotation once idle.\n\nThe portrait movie transform passed ten synthetic track-geometry checks alongside the orientation-lock, stereo-orientation, 11 regression tests and offline Metal checks. Live portrait controls, focus alignment, orientation relock, stereo direction and sustained 4K 4:2:2 cadence/sync still need on-device verification.\n\nUnsigned IPA for sideloading. Sign with your own Apple ID before installing.\n\nSHA-256 a22012f3ea446f925f8dcfc67ca8ae8746b30be923d94b61c81e63af0e29dc87.",
-          "downloadURL": "https://github.com/jeetdoesthings/OwLens/releases/download/v2.4.1/OwLens-v2.4.1-Build72-unsigned.ipa",
-          "size": 1338862,
+          "version": "2.4.2",
+          "date": "2027-01-02T05:28:10Z",
+          "localizedDescription": "• Added preview-only 3D .cube LUT monitoring (recordings remain untouched Log) with support for LOG or 709 input space, DOMAIN_MIN/DOMAIN_MAX, and a 0-100% strength slider.\n• Replaced the left-rail 709 tap with the PREVIEW LUT drawer (long-press still quick-toggles on/off), featuring an anchored scrollable ACTIVE dropdown and an OPTIONS menu with multi-file .cube import, recursive folder import, remove selected, and remove all.\n• Added a fast UTF-8 byte parser, compact .lutbin binary caching for instant LUT switching (including 65³ LUTs), UTF-8 BOM handling, NSFileCoordinator access for iCloud Drive/Files folders, and live Importing X/Y. progress.\n\nThe release passed 11 regression tests, 3 CubeLUT unit tests (including recursive folder import and Metal 3D texture upload), a GPU 3D LUT sampling test, and offline Metal parity checks. Live 65³ folder import was verified on iPhone 12 Pro; sustained 4K 4:2:2 cadence/sync still need on-device verification.\n\nUnsigned IPA for sideloading. Sign with your own Apple ID before installing.\n\nSHA-256 6cd9c1fd7b6c172ebdf7604e3230d927e089f83a4501b86e8420a8d7ef9e68d7.",
+          "downloadURL": "https://github.com/jeetdoesthings/OwLens/releases/download/v2.4.2/OwLens-v2.4.2-Build73-unsigned.ipa",
+          "size": 1467708,
           "minOSVersion": "17.0"
         }
       ],
@@ -11460,8 +11460,8 @@
       "name": "Floe Agent",
       "bundleIdentifier": "org.floeagent.ios",
       "developerName": "JiangNanGenius",
-      "subtitle": "Floe Agent · Use your own model to create files you can open and edit",
-      "localizedDescription": "Build an interactive checklist on iPad. Turn a workshop schedule and supply list into an offline web page. Check off paper and brushes, watch the count reach 2, then ask Floe to add a reset button to the same page.\n\nSee Floe at work:\n\nFloe is an open-source AI workspace. Connect a model that supports tools, start a task on iPad and choose an empty project. You can do this exercise without installing Linux.\n\n• Create the page. Ask \"Save an offline page as index.html in the current folder for our Saturday workshop at 10 am. Add checkboxes for paper, brushes and a water bottle. Show the number of items packed at the top. Keep everything in this one file.\".",
+      "subtitle": "Floe Agent is an open",
+      "localizedDescription": "Floe Agent · Open-source AI workspace:\n\nConnect your own model and work with project files on iPad, iPhone, Android, Mac, Windows or Linux. Ask Floe to create a document, spreadsheet or web page. Open the result, check it and keep editing the same file.\n\nTry it on iPad. Turn a workshop supply list into an offline web page. Check off paper and brushes, watch the count change, then ask Floe to add a reset button. Follow the walkthrough →.\n\nSee Floe at work:\n\nConnect a model that supports tools, start a task on iPad and choose an empty project. You can do this exercise without installing Linux.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/org.floeagent.ios.png",
       "tintColor": "#3665ed",
       "category": "developer",
@@ -11768,9 +11768,9 @@
         {
           "version": "1.0.6",
           "date": "2026-10-08T13:11:34Z",
-          "localizedDescription": "iPad and Mac: the Library, Downloads, Upcoming, profiles, Settings and the pages of modules, manga, Simkl and Jellyfin now look like Home, with one title's artwork filling the page. Settings \u003e General \u003e Full-Screen Design brings the old pages back.\n\niCloud sync: in the TestFlight version, Settings \u003e Backup \u0026 Restore can keep your progress, My Library, settings and modules the same on your devices. It is off by default. Make a backup before you turn it on. It needs an Apple signature that sideloaded copies don't have, so it isn't available there.\n\nMy Library: it opens on a list of everything, its lists and collections sit in a row under the title, and holding a title moves or removes it. Libraries and backups saved by old versions load again, and restoring a backup no longer adds titles twice.\n\nSearch: movies and shows can be searched with Simkl without signing in. AniList and MyAnimeList stand in for each other when one can't be reached.\n\nUpcoming: the last days, your list status and a country filter.\n\nFixes: streams show in Control Center again, subtitles show in Picture in Picture, your subtitle language is kept over several episodes, closing Video Details no longer closes the player, and module files can be added on sideloaded copies.\n\nDownloads: Shirox.ipa (iPhone, iPad), Shirox-macOS.dmg (Mac), Shirox-Catalyst.dmg (Mac, Catalyst build).",
+          "localizedDescription": "Novels: the reader shows the pictures in a chapter, in their place in the text, while scrolling and while turning pages. Some modules leave pictures out, and their chapters still have none.\n\nPlayer: in the new player, pressing the middle of the picture pauses and plays, even with the controls hidden. If you prefer the buttons there as in the old player, turn on Play Buttons in the Middle in Settings \u003e Player.\n\nDownloads: Shirox.ipa (iPhone, iPad), Shirox-macOS.dmg (Mac), Shirox-Catalyst.dmg (Mac, Catalyst build).",
           "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
-          "size": 28634192,
+          "size": 28838458,
           "minOSVersion": "15.0"
         }
       ],
@@ -13881,11 +13881,11 @@
       ],
       "versions": [
         {
-          "version": "0.1.0",
-          "date": "2027-01-01T14:07:15Z",
-          "localizedDescription": "Files:\n\nThe files are not signed. A tool such as Sideloadly, AltStore or SideStore signs them with your own Apple account: how to install them. The app needs a YT Zero server of version 2026.12.13 or newer.\n\nWhat it can do:\n\nWatching.\n\n• Full screen that follows the finger, and a small player that rests in any corner.\n\n• Remaining time instead of the elapsed one with a tap on the clock.\n\nFinding.\n\n• Feed, Shorts, subscriptions, channels, search, playlists, history and likes of your server.\n• Discover: videos of channels you do not follow yet, chosen by what you watch and like. Off until you switch it on, because words from your titles go to YouTube through your server.\n• Choice of what follows a video: the same channel, all subscriptions, Discover or both by turns.\n• Videos put off to a later time, with optional reminders.\n• YouTube links from the share sheet, the clipboard and Safari.\n\nDevices and look.\n\n• Layout of its own for the iPad and an app for the Apple TV.\n• Tab bar, accent color and app icon to choose.\n• Settings that sync through iCloud, which needs a paid developer account when the app is sideloaded.\n• English and German.\n\nKnown problems:\n\n• On a real Apple TV, opening \"Accent color\" in the settings ends in a black page, and the settings cannot be used afterwards. Most of the app for the Apple TV was tried in the simulator only.\n• 1440p and 2160p need a device that decodes AV1, because the server streams them only in that format: iPhone 15 Pro, iPad Pro with M4, iPad Air with M3, iPad mini with A17 Pro, Apple TV 4K of the 4th generation, or newer. All others stream up to 1080p.\n\nSpecial thanks:\n\nTo YT Zero by Mateusz Pełka. Without this server there would be no GiggleTube.",
-          "downloadURL": "https://github.com/Rdiger-36/GiggleTube/releases/download/v0.1.0/GiggleTube-0.1.0.ipa",
-          "size": 4643977,
+          "version": "0.1.2",
+          "date": "2027-01-02T01:44:03Z",
+          "localizedDescription": "The files are not signed. How to install them.\n\nNew Features:\n\n• feat: add end cards, collaborations and a steady start page.",
+          "downloadURL": "https://github.com/Rdiger-36/GiggleTube/releases/download/v0.1.2/GiggleTube-0.1.2.ipa",
+          "size": 4779652,
           "minOSVersion": "26.1"
         }
       ],
@@ -13910,15 +13910,16 @@
         "https://cdn.jsdelivr.net/gh/Maestro2903/eevee@main/docs/draw.webp",
         "https://cdn.jsdelivr.net/gh/Maestro2903/eevee@main/docs/routines.webp",
         "https://cdn.jsdelivr.net/gh/Maestro2903/eevee@main/docs/home.webp",
-        "https://cdn.jsdelivr.net/gh/Maestro2903/eevee@main/docs/phone.webp"
+        "https://cdn.jsdelivr.net/gh/Maestro2903/eevee@main/docs/phone.webp",
+        "https://cdn.jsdelivr.net/gh/Maestro2903/eevee@main/docs/android.webp"
       ],
       "versions": [
         {
-          "version": "0.31.0",
-          "date": "2027-01-01T18:22:28Z",
-          "localizedDescription": "New.\n\nChanged.\n\n• Settings \u003e iPhone on the Mac is now Settings \u003e Phone.",
-          "downloadURL": "https://github.com/Maestro2903/eevee/releases/download/v0.31.0/Eevee-0.31.0-iPhone-unsigned.ipa",
-          "size": 3291982,
+          "version": "0.32.0",
+          "date": "2027-01-02T04:06:44Z",
+          "localizedDescription": "New on Android.\n\n• It answers to \"Eevee\" while it's open. The phone does the listening, and nothing is sent until it hears its name or something close.\n• Mail, music, routines and usage have their own pages.\n• The phone's own apps. Timers, directions, the flashlight, and calls and messages that wait for you to press the last button.\n• Faster ways in. Hold the power button, a Quick Settings tile, a widget, Share \u003e Eevee from other apps, and talking while another app is in front.\n\nChanged.\n\n• Dictation ends with a stop button instead of a tick, on both phones.\n• Without the Mac, a bare \"yes\" on the phone only counts for a card from the last two minutes that you haven't talked past. \"Send it\" and the button always work.\n• \"Go ahead\" no longer approves an older card once Eevee has asked you something newer, on the Mac too. Say \"send it\" or \"run it\", or press the button.\n• A card that takes someone off an event says who.\n\nLighter.\n\n• Eevee's helper on the Mac needs about a third of the memory it used to once it has searched your files: some 150 MB at rest, where it kept over 400. What it uses for searching leaves memory after five quiet minutes.\n• Listening for its name takes less of the processor when there's sound in the room, and the character isn't drawn while its window is covered.\n• On Android, the phone's recognition only works when there's sound, and the character is drawn half as often and comes to rest.\n\nFixed.\n\n• The list of models on the phone no longer shows your main AI twice while the Mac is off.\n• Blank lines made of unusual characters can't push part of a request out of sight on a card.\n\nAlso new since 0.31.0:\n\nNew.\n\n• A strip of the folder's photos and films under the one you're looking at, on the iPhone and Android. Slide it to skim, tap one to go there, or swipe the big picture and the strip follows. A tall picture stays between the buttons and the strip, and a tap lets it fill the screen.\n\nChanged.\n\n• Everything else from your Mac opens in the phone's own apps. On Android, a PDF, song or spreadsheet opens in the app you have for it. On the iPhone it opens in Apple's Quick Look, and from there in any other app.\n\nFixed.\n\n• The iPhone's terminal draws full-screen programs such as Claude Code correctly, where old lines used to stay on the screen. A swipe now scrolls inside them, on Android too.\n• Coming back to a terminal on the phone no longer types stray characters into the program that's running.\n• Previews of text files are readable when the Mac is in dark mode.\n• A Finder alias can no longer show a phone a preview of a file in a place Eevee never reads.\n• Files without a preview, such as zip archives, no longer hold up Eevee on the Mac.\n• A double tap on a photo zooms in on the iPhone.",
+          "downloadURL": "https://github.com/Maestro2903/eevee/releases/download/v0.32.0/Eevee-0.32.0-iPhone-unsigned.ipa",
+          "size": 4342992,
           "minOSVersion": "18.0"
         }
       ],
@@ -13941,10 +13942,10 @@
       "bundleIdentifier": "com.gr3nskydragon.novelsurgeon.mobile",
       "developerName": "Gr3nSkyDragon",
       "subtitle": "A free, offline app for planning, writing, editing, and publishing novels on Windows and Mac",
-      "localizedDescription": "Novel Surgeon:\n\nPlan, write, edit, and publish a novel in one app, for Windows, Mac, and Linux. No account and no cloud: a book is a folder of Markdown chapters on your own computer.\n\nWhat it does:\n\n• Plan: outline and scene cards, more than 60 story structures and your own, a Story Bible with relationships and maps you can draw in the app, idea boards, Plot Grid, Plotlines, Timeline with a calendar you can invent, and Story Graph. A research library keeps links, pictures, and files with the book. A shelf of books can share one series.\n• Write: one chapter at a time or the whole book as one page, with notes, footnotes, a thesaurus, dictation, sprints, goals, and a minimal mode. Ctrl+P goes to anything, does anything, and searches every book.",
+      "localizedDescription": "Novel Surgeon:\n\nPlan, write, edit, and publish a novel in one app, for Windows, Mac, and Linux. No account and no cloud: a book is a folder of Markdown chapters on your own computer.\n\nWhat it does:\n\n• Plan: outline and scene cards, more than 60 story structures and your own, a Story Bible with relationships and maps, star charts, and solar systems you can draw in the app, idea boards, Plot Grid, Plotlines, Timeline with a calendar you can invent, and Story Graph. A research library keeps links, pictures, and files with the book. A shelf of books can share one series.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.gr3nskydragon.novelsurgeon.mobile.png",
       "tintColor": "#b79167",
-      "category": "utilities",
+      "category": "entertainment",
       "versions": [
         {
           "version": "0.9.0",
@@ -14043,11 +14044,11 @@
       ],
       "versions": [
         {
-          "version": "2.5.2",
-          "date": "2027-01-01T19:01:55Z",
-          "localizedDescription": "1. Android Live Screen Share, Screen-to-Web \u0026 Calibrated Barge-In (PR #70):\n\n• Seamless Screen-to-Voice Handoff: Switch back and forth between Live Screen Share and Live Voice without dropping the active conversation or wiping KV cache (measured 96.7% KV cache reuse returning from Screen Share to Voice on Galaxy S24 Ultra).\n• Live Voice Web Search with Clickable Sources: Trigger web searches by voice in both Live mode and Live Screen Share, with clickable source links displayed directly in the live session and overlay.\n• Calibrated Barge-In \u0026 Mute Recovery: Improved hands-free speech interruption and acoustic echo rejection so interrupting TTS mid-sentence cleanly stops playback and queues your new request, and muting/unmuting the microphone never stalls thinking.\n\n2. Native Windows x86_64 quanta_core \u0026 Critical x86_64 VNNI Fix (PR #70):\n\n• Standalone quanta_core-windows-x86_64.exe (Zero DLL Dependencies): Native Windows x86_64 (AVX2 + FMA + F16C) build compiled statically with LLVM Clang (MSYS2 CLANG64), 8 MiB stack, WinSock2 WSAPoll, FILE_FLAG_DELETE_ON_CLOSE zero-orphan MFlashKV spill files, and Win64-safe unaligned AVX2 SIMD loads/stores across the entire engine.\n• Fixed x86_64 L1 GEMM VNNI Dispatch (Windows \u0026 Linux): Separated EVEX AVX-512-VNNI (tvq_avx512vnni_panel_4x2) from VEX AVX-VNNI (tvq_avxvnni_panel_4x2) in quanta_core/tarkh_fmt.hpp, preventing #UD / SIGILL (0xC000001D) on Intel Ice Lake / Tiger Lake and AMD Zen 4 (Ryzen 7000 / EPYC 9004) CPUs during B \u003e= 9 prefill.\n• Native Windows CI Verification: All 5 C++20 engine unit test suites (test_tarkh_fmt 0-ULP, test_mflash_kv, test_http_disconnect, test_tarkh_container, test_pool_dynamic_threads) plus tarkh-desktop-windows-x86_64.exe (84/84 Rust tests) pass natively on windows-latest.\n\n3. Community Fixes (Issues #65 \u0026 #62):\n\n• Fixed #65 (0-ULP Prewarm Cancel KV Rollback \u0026 Position-0 System Prompt Invariant): Cancelling /v1/kv/prewarm mid-layer now restores a lightweight pre-chunk PrefixCheckpoint in both RAM K4V4 and MFlashKV K4V4 (verified 0-ULP in Gate 6p) instead of wiping cached_ids_, and keeps enforceResponseLanguage invariant at position 0 across prewarm, captioned/captionless image sends, text follow-ups, and Continue.\n• Fixed #65 (In-Place Continue After \u003cthink\u003e Truncation): When a response hits max_tokens inside \u003cthink\u003e, tapping Continue now resumes in place via continue_final_message: true + reasoning_content on local/embedded engines, keeping the full thinking draft and KV cache intact.\n• Fixed #65 (Repeat \u0026 Presence Penalty Controls + Qwen4 Auto Anti-Loop): Added persisted Repeat Penalty (1.00-1.50, repeat_last_n=256) and Presence Penalty (Auto or 0.00-2.00) controls in Settings (Auto applies 1.0 with Think ON and 0.6 with Think OFF on Qwen4/Qwen3.5 when temperature \u003e 0, and 0.0 in greedy mode or on MiniCPM/Inkling).\n\nChecksums (Tarkh-v2.5.2-arm64.apk):\n\n(Windows x86_64 quanta_core + Desktop, Linux x86_64, Raspberry Pi 5 ARM64, macOS arm64, and iOS arm64 release artifacts are built and attached automatically by GitHub Actions.).",
-          "downloadURL": "https://github.com/RubenTorney/tarkh/releases/download/v2.5.2/Tarkh-iOS-arm64-unsigned.ipa",
-          "size": 12717348,
+          "version": "2.5.3",
+          "date": "2027-01-02T01:13:35Z",
+          "localizedDescription": "1. Universal Multi-SoC Auto-Adaptation \u0026 Mali/Exynos Vulkan Unlock (PR #72):\n\n• Universal ARM64 CPU Microarchitecture Classifier (All-Big-Core \u0026 Big.LITTLE): Parses /proc/cpuinfo CPU part IDs in both quanta_core and Android EngineProcess to unlock all Big cores on MediaTek Dimensity 8400/9300/9400 (All-Big-Core), Snapdragon 8 Elite (2+6), and Snapdragon 8s Gen 4 (previously capped at 2-4 threads), with zero-stall adaptive 7T prefill/ViT, 6T decode, and Fast Cool Eco across every flagship SoC.\n• ARM Mali, Immortalis \u0026 Samsung Exynos Xclipse Hybrid Vulkan Prefill Unlock: Fixes the offset-128 weight encoding bug in the mobile UMA canary and the non-saturating DP4A capability probe, adds explicit compute-to-host cache barriers for Mali sliced L2, and verifies Plain8 + TVQ2-DP4A at 0-ULP live on startup before enabling vendor-balanced Hybrid Vulkan Prefill (with automatic safe CPU fallback on broken drivers and clean exclusion of desktop AMD Ryzen iGPUs).\n• OEM-Aware RAM \u0026 QuantaExpertPool Auto-Tuning + 8K BinKV-Q4: Accounts for Xiaomi HyperOS/MIUI, OPPO ColorOS/OnePlus OxygenOS, Samsung One UI, and AOSP lmkd reclaim behavior so 9 GiB models on 12 GB phones cleanly activate QuantaExpertPool at 15K context instead of thrashing UFS mmap, and enables adaptive BinKV-Q4 starting at 8K context.\n\n2. Hard Thinking Budget \u0026 Live Mode Polish (PR #72):\n\n• Hard Thinking Budget (Auto / 512 / 1K / 2K / 4K / 8K / Unlimited): Enforces a clean \u003c/think\u003e transition inside quanta_core once reasoning hits the configured cap (with Auto reserving at least 25% of max_tokens for the final answer) and caps speculative draft overshoot to 0 tokens at the budget boundary (verified on Galaxy S24 Ultra: thinking_budget=48 -\u003e exact reasoning_tokens=48).\n\n3. Community Diagnostics \u0026 Laptop PL2 Polish (Issues #65, #71):\n\n• Intel/AMD Laptop PL2 Turbo Polish (#71): Raises laptop Max-mode thermal ceiling to 96 C so normal 15-second Intel/AMD PL2 turbo bursts no longer trigger false thread shedding, and wires quantized KV by default for MiniCPM5-15B in tarkh-desktop.\n• Clearer Engine Logs \u0026 Multimodal KV Protection (#65): Adds distinct [tarkh-minicpmo5] / [minicpmo5-vision] log tags and protects live multimodal KV caches from system-only /v1/kv/prewarm resets.\n\nChecksums (Tarkh-v2.5.3-arm64.apk):\n\n(Windows x86_64 quanta_core + Desktop, Linux x86_64, Raspberry Pi 5 ARM64, macOS arm64, and iOS arm64 release artifacts are built and attached automatically by GitHub Actions.).",
+          "downloadURL": "https://github.com/RubenTorney/tarkh/releases/download/v2.5.3/Tarkh-iOS-arm64-unsigned.ipa",
+          "size": 12735436,
           "minOSVersion": "16.0"
         }
       ],
@@ -14574,11 +14575,11 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "0.5.0",
-          "date": "2027-01-01T18:59:53Z",
-          "localizedDescription": "Features:\n\n• engine: rearrange, extract and join pages, with one history for pages and lines.\n• core: make new files out of pages: reorder, rotate, crop, insert, extract, split and merge.\n\nOther:\n\n• app: arrange pages by touch.",
-          "downloadURL": "https://github.com/aryanwf/quire/releases/download/v0.5.0/Quire-0.5.0.ipa",
-          "size": 8627595,
+          "version": "0.5.1",
+          "date": "2027-01-01T23:10:47Z",
+          "localizedDescription": "Fixes:\n\n• update: keep the update page in Settings open.\n\nOther:\n\n• app: open the update page by touch.",
+          "downloadURL": "https://github.com/aryanwf/quire/releases/download/v0.5.1/Quire-0.5.1.ipa",
+          "size": 8627799,
           "minOSVersion": "17.0"
         }
       ],
@@ -14727,11 +14728,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.12.5",
-          "date": "2027-01-01T17:49:51Z",
-          "localizedDescription": "New:\n\n• Discover now offers Standard and Compact layouts. Standard shows three portrait covers per row by default. Compact fits four on wider phones.\n\nImprovements:\n\n• Subscriptions now has two tabs. Updates brings activity from all sites together, while My subscriptions lets you search and manage subscriptions by site.\n• Update checks now show progress and a Cancel button that stays available when you switch tabs.\n• Pinch and pan in one motion when viewing photos or playing videos in the native player. Drag with one finger while zoomed in and double-tap to reset.\n\nFixes:\n\n• Adding the same subscription again now preserves your notes, notification settings and check history.\n\nPlugin updates:\n\n• X 0.0.35 lets you find accounts you follow by username or display name and subscribe directly from your following list or an account's posts. Sign in and refresh existing subscriptions to see available reposts and their original authors.",
-          "downloadURL": "https://github.com/RickyUKI/Eroko/releases/download/v0.12.5/Eroko-0.12.5.ipa",
-          "size": 22995524,
+          "version": "0.12.6",
+          "date": "2027-01-02T05:29:06Z",
+          "localizedDescription": "New:\n\n• Update multiple plugins in Site Management or update one from the site's More menu. Both views show the same available versions and installation progress.\n• Restore a bundled plugin in site settings. Review the current and bundled versions before confirming.\n\nImprovements:\n\n• App upgrades now use the same version checks for bundled plugins and official online updates. Newer online versions, personal plugins and local edits are preserved.\n\n• Discover, site feeds and search results now show \"Refreshed\" on success. You still get a separate notice if some sites fail to refresh.",
+          "downloadURL": "https://github.com/RickyUKI/Eroko/releases/download/v0.12.6/Eroko-0.12.6.ipa",
+          "size": 23030392,
           "minOSVersion": "18.0"
         }
       ],
@@ -14794,10 +14795,10 @@
       "versions": [
         {
           "version": "2027.01.01",
-          "date": "2027-01-01T18:23:37Z",
-          "localizedDescription": "Download the IPA:\n\nDownload the Cataclysm-iOS-.-unsigned.ipa file from the Assets section below.\n\nThis IPA is unsigned. Sign and install it with a sideloading tool such as AltStore or Sideloadly using your Apple ID.\n\nGame version: cdda-experimental-2027-01-01-1717 SHA-256: 65c97ac1676f8c157ddb5efdb9be484bc4267220f6288a0be8f1785569778de5.",
-          "downloadURL": "https://github.com/tranducvuong03/Cataclysm-DDA-iOS/releases/download/ios-build-406/Cataclysm-iOS-cdda-experimental-2027-01-01-1717-build-406-unsigned.ipa",
-          "size": 342986419,
+          "date": "2027-01-02T03:34:23Z",
+          "localizedDescription": "Download the IPA:\n\nDownload the Cataclysm-iOS-.-unsigned.ipa file from the Assets section below.\n\nThis IPA is unsigned. Sign and install it with a sideloading tool such as AltStore or Sideloadly using your Apple ID.\n\nGame version: cdda-experimental-2027-01-01-2112 SHA-256: d7f7646833a0aac11ba6dde07e70491dd585b96ac9f37e84b49b16ed913ed209.",
+          "downloadURL": "https://github.com/tranducvuong03/Cataclysm-DDA-iOS/releases/download/ios-build-407/Cataclysm-iOS-cdda-experimental-2027-01-01-2112-build-407-unsigned.ipa",
+          "size": 342987655,
           "minOSVersion": "15.0"
         }
       ],
@@ -14997,17 +14998,18 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.3.0",
-          "date": "2027-01-01T06:56:52Z",
-          "localizedDescription": "iOS:\n\nAndroid 签名证书 SHA-256 为 b1131e0bc8aa0d121b259ed7e67829bfd241bd8a48764b37675487ddac720956。iOS 请在重签前核对 IPA 的文件校验值。.\n\nAndroid average FPS gain over 1.2.1:\n\nRedmi Pad, Adreno 610, system GLES, 540p, AA off. Chapter 10 combat averaged 21.13 → 27.21 FPS with a 30 FPS cap. Chapter 13 averaged 21.38 → 24.03 FPS during area transitions with a 60 FPS cap. Both figures measure frame rate. Brief stutters remain.\n\nEach chapter used the same save and inputs. Combat had two runs per version. Shots fired and damage taken varied. Chapter 13 had one old and three new runs. The worst frame gap fell from 267 ms to 123-145 ms, while the 95th percentile rose from 78 ms to 89 ms.\n\nThe baseline was the public 1.2.1 APK. To restore the tablet after testing, we kept Android versionCode 121 on test packages. The two combat runs and the final Chapter 13 run differed from build 131 only in versionCode and signature data. The first two Chapter 13 runs also used an earlier diagnostic export filter with the same native libraries. The final run alone reached 23.83 FPS (+11.5%). Results apply only to this tablet and these routes. No iOS hardware benchmarks were run.\n\n• Both launchers now sync 26 in-game settings. Preview brightness in the game and confirm to keep it. DV users can toggle vertical swipes on the punch button.\n• Android improves texture streaming, character skinning and combat audio. The Adreno 610 upload path addresses white streaks and menu flicker. Audio headroom defaults to −3 dB. A 432p option is available. Heavy fights and fire effects may still cause frame drops.\n• On Android 11 and later, the launcher can read an existing local game folder. It only asks for broad shared-storage access after you select the custom folder option and confirm. The existing import and SD card options work without it. Tap Import error · View details to copy a diagnostic summary.\n• On iOS, Game Settings → All Settings → Performance testing → Unverified optimizations is off by default. Save and relaunch to test texture decoding, skinning and audio mixing together. These changes have only been tested offline. If you see artifacts or hear distortion, turn the switch off, relaunch and include its previous state in your report.\n• This free project requires your own PC game files. Back up saves before updating and keep the same signing method and container on iOS.\n• How to get Severed.marker. The source supplement builds on the earlier host sources and local inputs. It excludes the original game and generated game code.",
-          "downloadURL": "https://github.com/SomJsA/DeadSpace2-PC2ARM64/releases/download/R1.3.0/SomJs-DS2-arm64-iOS-1.3.0-R1.3.0-LC.ipa",
-          "size": 40449606,
+          "version": "1.4.0",
+          "date": "2027-01-02T03:39:30Z",
+          "localizedDescription": "1.4.0 · Mod Test \u0026 Input Fix Pro:\n\nAndroid / iOS · Build 208 · 正式版.\n\nEnglish:\n\n• Restored the Android touch aiming and menu hooks lost during United integration. This addresses slow swipes and a missing input path for gyro aiming. Added the missing 1000% and 1250% aim steps.\n• Set controller and mouse sensitivity in the launcher. Changes to these two options in the game are discarded. The other 24 supported options still sync. Restart the game after changing axis inversion.\n• Tested touch aiming in Chapter 10 on a Redmi tablet. The device reported no gyroscope. Physical gyro input and on-device iOS behavior still need testing. The source supplement is partial.",
+          "downloadURL": "https://github.com/SomJsA/DeadSpace2-PC2ARM64/releases/download/R1.4.0/SomJs-DS2-arm64-iOS-1.4.0-R1.4.0-LC.ipa",
+          "size": 41371936,
           "minOSVersion": "15.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {
+          "NSLocalNetworkUsageDescription": "Pair with the player you select on your local Wi-Fi for one session. Only use a trusted network.",
           "NSMotionUsageDescription": "When you turn on gyro controls, rotating your device adjusts the in-game camera."
         }
       }
@@ -15193,7 +15195,7 @@
       "bundleIdentifier": "com.example.openhoyi.ipad",
       "developerName": "Venom93Pu",
       "subtitle": "A native SwiftUI control center for HOYI espresso machines on iPad \u0026 iPhone",
-      "localizedDescription": "OpenHOYI for iOS \u0026 iPadOS:\n\nA native SwiftUI control center for HOYI espresso machines on iPad \u0026 iPhone.\n\nOpenHOYI for iOS \u0026 iPadOS is an independently built, pure Swift / SwiftUI client designed to turn an iPad into a clear countertop espresso console while adapting cleanly to iPhone portrait and landscape screens. One Universal installer covers both iPad and iPhone using just 1 free Apple ID signing slot. Zero third-party analytics - your passwords and API keys never leave your device.\n\nScreenshots:\n\nCaptured directly from the native app on iPad landscape and iPhone portrait, showcasing both Studio Light and OLED Dark themes.",
+      "localizedDescription": "OpenHOYI for iOS \u0026 iPadOS:\n\nA native SwiftUI control center for HOYI espresso machines on iPad \u0026 iPhone.\n\nOpenHOYI for iOS \u0026 iPadOS is an independently built, pure Swift / SwiftUI client designed to turn an iPad into a clear countertop espresso console while adapting cleanly to iPhone portrait and landscape screens. One Universal installer covers both iPad and iPhone using just 1 free Apple ID signing slot. Zero third-party analytics - your machine passwords and API keys stay local to your device by default.\n\nScreenshots:\n\nCaptured directly from the native app on iPad landscape and iPhone portrait, showcasing both Studio Light and OLED Dark themes.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.example.openhoyi.ipad.png",
       "tintColor": "#3b82f6",
       "category": "lifestyle",
@@ -15203,11 +15205,11 @@
       ],
       "versions": [
         {
-          "version": "0.13.0",
-          "date": "2027-01-01T16:12:38Z",
-          "localizedDescription": "安装包与校验（Universal · iPad + iPhone · 单免费 Apple ID 名额）:\n\n• 未签名 IPA：OpenHOYI-v0.13.0-unsigned.ipa（29.29 MiB / 30,716,900 bytes）.\n\n• SwiftPM 全量单元测试（8 个 Target）：757 / 757 PASS（0 failures）.\n• 双模拟器分片 Mock XCUITest（iPad Pro 11\" M5 + iPhone 18 Pro Max）：M9ExtractionLabUITests 3/3、M8ShotVideoCaptureUITests 3/3、M2SettingsAndBackupUITests 4/4（10 / 10 用例，20 / 20 设备运行全绿）.\n\n• OpenSpec 严格校验 \u0026 Web Share v3：Active 35 / 35 PASS、Archived 29 / 29 PASS、Web Share v3 17 / 17 PASS、plutil -lint Config/Info.plist: OK.\n• 全量公开仓隐私与安全审计：PUBLIC_SAFETY_AUDIT_OK: 0 findings.",
-          "downloadURL": "https://github.com/Venom93Pu/openhoyi-iOS/releases/download/v0.13.0/OpenHOYI-v0.13.0-unsigned.ipa",
-          "size": 30716900,
+          "version": "0.14.3",
+          "date": "2027-01-02T05:14:56Z",
+          "localizedDescription": "OpenHOYI v0.14.3:\n\n• 未签名 Universal IPA（iPad + iPhone，1 个免费 Apple ID 名额）：OpenHOYI-v0.14.3-unsigned.ipa（30.27 MiB）.\n\n• Web Share v3 跨端测试 17 / 17 PASS，双端官网中英文 I18N_PARITY_OK.\n\n• OpenSpec 严格校验 Active 37 / 37 PASS \u0026 Archived 33 / 33 PASS；公开仓隐私安全审计 0 findings.",
+          "downloadURL": "https://github.com/Venom93Pu/openhoyi-iOS/releases/download/v0.14.3/OpenHOYI-v0.14.3-unsigned.ipa",
+          "size": 31736211,
           "minOSVersion": "17.0"
         }
       ],
@@ -15232,11 +15234,11 @@
       "category": "other",
       "versions": [
         {
-          "version": "2.10.2",
-          "date": "2027-01-01T13:57:54Z",
-          "localizedDescription": "Slash command highlighting:\n\nSlash commands now use bold text in the theme's accent color in both the composer and chat history, without a background fill or extra letter spacing. Completing /pla to /plan keeps the same style and places the cursor after a single space, ready for the task description.\n\nCommand behavior and workspace permissions are unchanged.\n\n📦 Downloads:\n\nmacOS note: MewHub-2.10.2-macos.zip is currently unsigned. On first launch, right-click MewHub.app → Open, or run xattr -cr MewHub.app.\n\nSHA-256 checksums: SHA256SUMS.txt (combined) and per-platform SHA256SUMS-{android,ios,windows,linux,macos,workpack}.txt.",
-          "downloadURL": "https://github.com/mizaawa/mewhub/releases/download/v2.10.2/MewHub-2.10.2-ios-unsigned.ipa",
-          "size": 18298979,
+          "version": "2.10.3",
+          "date": "2027-01-02T04:28:49Z",
+          "localizedDescription": "UI Polish, Linux Smoothness, and Engine Reliability Fixes:\n\n• Expanded card corner clipping: Removed the solid rectangular background behind sticky collapsible work headers and added explicit anti-aliased corner clipping to all expanded card bodies, preventing background bleed outside the top and bottom 16px rounded corners over the gradient canvas.\n• Desktop sidebar defaults \u0026 action bar layout: Cloud projects on desktop now default to collapsed while still allowing multiple projects to stay expanded simultaneously (mobile keeps single-accordion behavior). The top \"New Work / New Project\" CTAs now share equal expanded widths with uniformly sized trailing icon buttons flush to the right edge.\n• Linux Wayland / KDE Plasma smoothness: Suppressed redundant Mesa/NVIDIA double-vsync waits on Wayland sessions (opt out with MEWHUB_LINUX_VSYNC=1; X11 and user-supplied environment variables are preserved), synced opaque region hints on scale-factor and map events, simplified card shadows, scoped sidebar hover repaints per item, and isolated/calmed Linux spinner animations to cut unnecessary frame commits.\n• Reliable tool call completion: Unified terminal status normalization across Codex App-Server, Codex Exec, Claude Code, OpenCode, the event Hub, and the client reducer, flushing unclosed tools on message rollover, subagent completion, crashes/EOF, and turn boundaries. Expanded the Hub buffer with delta-shedding for critical events and added client-side sequence gap recovery plus terminal catch-up reconciliation.\n• Reliable /compact: Added cold-worker startup with proper placeholder cleanup on errors or cancellations, detached asynchronous StartCompact for Claude Code and OpenCode, thread/compacted detection with grace-period completion for Codex, and client-side duplicate guards, async status toasts, and a 60-second request timeout.\n\n📦 Downloads:\n\nmacOS note: MewHub-2.10.3-macos.zip is currently unsigned. On first launch, right-click MewHub.app → Open, or run xattr -cr MewHub.app.\n\nSHA-256 checksums: SHA256SUMS.txt (combined) and per-platform SHA256SUMS-{android,ios,windows,linux,macos,workpack}.txt.",
+          "downloadURL": "https://github.com/mizaawa/mewhub/releases/download/v2.10.3/MewHub-2.10.3-ios-unsigned.ipa",
+          "size": 18313480,
           "minOSVersion": "15.0"
         }
       ],
@@ -15451,23 +15453,24 @@
       "bundleIdentifier": "com.dexedrne.CardsMayCry",
       "developerName": "dexedrne",
       "subtitle": "Real-time combat for Kingdom Hearts Chain of Memories on GBA. Chain direct attacks, dodge cancel and fight in the air. Includes offline patchers and source",
-      "localizedDescription": "Fight in real time in Kingdom Hearts Chain of Memories for Game Boy Advance. In Sora's regular encounters and solo duels, swing directly, roll out of an attack and jump into an air combo. Sora's deck HUD stays off and you can keep attacking without stocking cards, winning a card comparison or reloading.\n\nNew in Preview 08 · Leon teaches launchers, air steps, counters, Style, Cure and Drive. Press A through both lessons. Each CP upgrade adds time to Drive.",
+      "localizedDescription": "Cards May Cry:\n\nPlay Kingdom Hearts Chain of Memories as Roxas or Sora with real-time combat. Launch an enemy, chase it through the air and finish with lightning. In regular fights and solo duels you can attack, dodge and cast directly, without drawing or reloading cards.\n\nPlay · Controls · Combos · Style, Cure and Drive · Build from source · Classic card editor.\n\nPlay:\n\nYou need your own clean US GBA copy of Chain of Memories (32 MiB, game code B8CE). The patcher and iPhone app run locally. Back up your battery save before updating.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.dexedrne.CardsMayCry.png",
-      "tintColor": "#a35f21",
+      "tintColor": "#c6653c",
       "category": "games",
       "screenshotURLs": [
         "https://cdn.jsdelivr.net/gh/dexedrne/Cards-May-Cry@main/screenshots/action/Strike.png",
         "https://cdn.jsdelivr.net/gh/dexedrne/Cards-May-Cry@main/screenshots/action/Air-combo.png",
         "https://cdn.jsdelivr.net/gh/dexedrne/Cards-May-Cry@main/screenshots/action/Dodge.png",
-        "https://cdn.jsdelivr.net/gh/dexedrne/Cards-May-Cry@main/screenshots/action/Finisher.png"
+        "https://cdn.jsdelivr.net/gh/dexedrne/Cards-May-Cry@main/screenshots/action/Finisher.png",
+        "https://cdn.jsdelivr.net/gh/dexedrne/Cards-May-Cry@main/screenshots/action/Roxas-Title.png"
       ],
       "versions": [
         {
           "version": "2.0.0",
-          "date": "2027-01-01T21:34:24Z",
-          "localizedDescription": "Leon now teaches real-time combat. Advance both lessons with A. The Roxas patch changes his name in dialogue, redraws movement in five directions and updates his dialogue and HP portraits.\n\n• Style grades your combo. Mix up hits to earn 3 points. Taking damage costs 5. At B (8 points), choose Cure or Drive.\n• Every 25 CP gained adds 0.2 seconds to Drive, up to three extra seconds.\n• On iPhone, LT and RT send L and R. Use Up + RT to launch or Down + RT in the air to slam. Tap the game picture to pause in full-screen landscape.\n• Turn on Skip story cutscenes in Pause to skip supported events and fast-forward movies. Combat lessons stay on.\n\nGBA · Open the offline HTML patcher from the ZIP with your own clean US B8CE game or apply the Action BPS. For Roxas, apply Roxas.bps to the standard Preview 08 output.\n\niPhone · Sign the unsigned IPA and import your game. Standard Previews 04 through 07 upgrade locally. Back up your save first.\n\nAutomated mGBA checks covered both lessons, the following Leon dialogue, the opening through Traverse Town, counter recovery, Cure and CP bonuses. Full story progression and hands-on controller play remain unverified. Downloads contain no ROM, save or battle voice recordings.",
-          "downloadURL": "https://github.com/dexedrne/Cards-May-Cry/releases/download/iphone-build-28/Cards-May-Cry.ipa",
-          "size": 4439404,
+          "date": "2027-01-02T04:23:17Z",
+          "localizedDescription": "Finish an air combo with a spell. Launch with Up + Heavy, hold Attack, then tap Magic when AIR MAGIC + appears. You dive and cast on landing. Choose Fire with no direction, Thunder with Up or Blizzard with Down. On a controller, use Jump + Heavy together for Magic.\n\nA clean hit raises the spell one tier. Tap Heavy while the spell strikes to queue your follow-up. Release Attack during a combo and you fall normally again.\n\nAutomated GBA tests covered all three elements, their boosted casts, follow-up attacks and landing after each swing.\n\niPhone · The unsigned IPA upgrades standard Preview 11 imports automatically. Signing and controls.\n\nGBA · Open the offline patcher in the ZIP with a clean US copy of the game, or use the Action BPS. Apply the optional Roxas patch after Action. No game ROM is included.",
+          "downloadURL": "https://github.com/dexedrne/Cards-May-Cry/releases/download/iphone-build-43/Cards-May-Cry.ipa",
+          "size": 7865912,
           "minOSVersion": "16.0"
         }
       ],
@@ -15487,11 +15490,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "0.1.35",
-          "date": "2027-01-01T10:58:54Z",
-          "localizedDescription": "LabBand 0.1.35. A MIDI file now opens as notes in your song. Repaired:\n\n• Import in an open song: a MIDI file comes in as notes, with an instrument for each track, the drums and the track names. Before, Android made a sound of it, and the iPhone could not open it.\n• You can change the notes at once. One Undo takes the whole import back.\n• Android: a MIDI file with a wrong ending or no ending works too. On an iPhone the name must end with .mid, .midi or .kar.\n• Places that take only a sound, like Uploads or a sampler pad, now tell you when your file is a MIDI file. New:.\n• Android: you can open a MIDI file from your file app with LabBand. It opens as a new project. Good to know:.\n• A song with music in it keeps its tempo, and the notes follow it. An empty new song takes the tempo of the file.\n• A MIDI file has notes, but no sound. LabBand plays them with its own instruments, so they can sound different from before.\n• A MIDI file that became a sound in an older version stays a sound. Import the file again to get the notes. If something does not work, tap the bug button and tell us.",
-          "downloadURL": "https://github.com/Blueturboguy07/labband/releases/download/v0.1.35/LabBand-0.1.35.ipa",
-          "size": 70307101,
+          "version": "0.1.38",
+          "date": "2027-01-02T04:52:31Z",
+          "localizedDescription": "LabBand 0.1.38. Retune can now move many notes at a time. New:\n\n• Retune: hold a note to choose more than one, or tap Select All in the menu with the three dots. Move them together, or tap To Key to put each one on its nearest right note. One Undo takes it all back.\n• If your song has no key, the button says To Semitone.\n• You can cut out a very short piece of a recording, for example a hard P, and turn it down. The zoom in the Studio goes much closer for this.\n• On an Android tablet, LabBand turns with auto rotate. Only Video Mix stays upright. Better:.\n• An export ends with the last track that you can hear. A muted track or an endless loop does not make the file longer.\n• A plain cut in a recording does not click any more, also where the two parts have a different gain.\n• The Metronome shows its Start button on small phones too. If something does not work, tap the bug button and tell us.",
+          "downloadURL": "https://github.com/Blueturboguy07/labband/releases/download/v0.1.38/LabBand-0.1.38.ipa",
+          "size": 70345265,
           "minOSVersion": "16.0"
         }
       ],
@@ -15556,11 +15559,11 @@
       ],
       "versions": [
         {
-          "version": "6.1.7",
-          "date": "2027-01-01T13:45:07Z",
-          "localizedDescription": "发布日期：2027-01-01 · 基于 Flutter 3.50.4 / Dart 3.14.4 / Gradle 9.9.4 / AGP 9.5.3 / Kotlin 2.5.0 / JDK 27 / Android SDK 37.2 / Inno Setup 7.1.1 / sing-box 1.14.13.",
-          "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.7/PureLive-6.1.7-6108-ios-unsigned.ipa",
-          "size": 71268007,
+          "version": "6.1.8",
+          "date": "2027-01-02T03:08:24Z",
+          "localizedDescription": "Highlights:\n\n• Fixed NewVersionDialog (发现新版本) on Android TV (NavigationMode.directional) starting on the invisible outer DialogKeys FocusScope instead of the primary 下载并安装 button.\n\nAndroid TV Two-Stage Browse/Edit Text Fields in LAN Remote (#399 ACCEPTED, thanks @m26nop).\n\n• Pressing OK / Confirm opens TvTextInput.prompt (preserving URL, 6-digit numeric, 4096-character, secret-mask, and stale-target guards), and pressing Back cancels editing and restores focus onto that field row without popping PlaybackRemotePage (touch/desktop inline TextField behavior remains unchanged).\n\nAndroid TV Portrait-Monitor In-Room Play Settings Focus Containment (#400 ACCEPTED, thanks @m26nop).\n\n• Eliminated the portrait-display (1080×1920) focus escape where pressing ↓ at the bottom of short tabs (弹幕屏蔽, 录制, 直播工具) jumped onto the invisible full-screen _keys node (center.dy = 960 \u003e= target.bottom), hid the cursor ring, and deadlocked 4-direction D-Pad input.\n\nDependency Maintenance \u0026 Governance.\n\n• Upgraded sqlite3 to 3.9.6 (91 tracked toolchain/package items, 0 behind).\n• Evaluated and closed #401 (DECLINED) against cold-start autoplay audio/data shock, stale-stream crash-loop resilience, and settings IA budget redlines.",
+          "downloadURL": "https://github.com/wzgrx/PureLive/releases/download/v6.1.8/PureLive-6.1.8-6109-ios-unsigned.ipa",
+          "size": 71274633,
           "minOSVersion": "15.0"
         }
       ],
@@ -15588,11 +15591,11 @@
       ],
       "versions": [
         {
-          "version": "1.0.4",
-          "date": "2027-01-01T14:15:35Z",
-          "localizedDescription": "SnowRemote 1.0.4 in English:\n\n• Rename computers from the desktop device menu. Names stay on this computer by default, with optional account sync for linked devices.\n• Lock screen previews refresh when the computer locks, unlocks or is selected again. The wallpaper keeps its aspect ratio.\n• The MCP authorization page now shows the same device names and online status as the device list.\n• Restored the vertical quick sign-in layout and refined Chinese and English text across platforms.",
-          "downloadURL": "https://github.com/SuInk/snowremote/releases/download/v1.0.4/snowremote-ios-arm64.ipa",
-          "size": 12722802,
+          "version": "1.0.6",
+          "date": "2027-01-02T00:47:22Z",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/SuInk/snowremote/releases/download/v1.0.6/snowremote-ios-arm64.ipa",
+          "size": 13041655,
           "minOSVersion": "18.0"
         }
       ],
@@ -15706,11 +15709,11 @@
       ],
       "versions": [
         {
-          "version": "0.100.0",
-          "date": "2027-01-01T20:38:12Z",
-          "localizedDescription": "astral 0.100.0 beta. astral is below 1.0, so every release is a beta.\n\nAdded:\n\n• tools: warn before a Cloudflare limit is reached (#2427).\n\nFixed:\n\n• core: count only recent addon errors and split the notification log by account (#2422).\n\n4 internal changes (refactors, builds, CI, docs).",
-          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.100.0/astral-0.100.0-slim.ipa",
-          "size": 84460403,
+          "version": "0.104.0",
+          "date": "2027-01-02T05:15:29Z",
+          "localizedDescription": "astral 0.104.0 beta. astral is below 1.0, so every release is a beta.\n\nAdded:\n\n• marketplace: list bundle parts, copy addon links and sort by rating (#2474).\n\n• marketplace: install addons instantly, with a ring that can be stopped (#2471).\n\nFixed:\n\n• web: draw addon pages again (#2472).\n\n3 internal changes (refactors, builds, CI, docs).",
+          "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.104.0/astral-0.104.0.ipa",
+          "size": 111105974,
           "minOSVersion": "18.0"
         }
       ],
@@ -15942,11 +15945,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.0.3",
-          "date": "2027-01-01T04:57:16Z",
-          "localizedDescription": "What's New in v1.0.3:\n\nAutomatically pushes the in-app update popup to Android users on v1.0.0, v1.0.1, and v1.0.2.\n\n• Auto 2-Line Pop-Up Lyrics (Android): Long lines wrap cleanly at word boundaries into 2 balanced lines (stepping font down subtly if needed so lyrics aren't clipped off the sides), preserving full syllable-by-syllable sweep across both lines. Pill height smoothly adapts between 50dp (1 line / ••• dots) and 64dp (2 lines).\n• Tap Disk Opens App Directly (Android): Tapping the spinning album-art Disk in FOUND, LYRICS, or CARD now opens LyricSync directly to the live-synced song instead of opening the square player card.\n• Hold \u0026 Drag to Bottom ✕ Close Box (Android): Dragging the floating bubble slides up a Liquid Glass ✕ Close target at the bottom center (turns red with haptic feedback on hover); drop inside to dismiss cleanly.\n• Version Sync (iOS \u0026 Android): Bumped iOS to 1.0.3 (build 6) and Android to 1.0.3 (versionCode = 21) with all translation, fullscreen, and UI improvements from v1.0.2.\n\nDownloads:\n\nAndroid APK SHA-256: 3a91a55fa6d1e1c6b6b761b7da97b8c8fdf2097d4f6e21bd38493da224b8aa0e.",
-          "downloadURL": "https://github.com/Jaswanth0811/LyricSync/releases/download/v1.0.3/LyricSync-iOS.ipa",
-          "size": 835798,
+          "version": "1.0.4",
+          "date": "2027-01-02T03:49:01Z",
+          "localizedDescription": "What's New:\n\n• Gemini API Key \u0026 Live Verification: Added a Gemini API Key (AI Translation) input and Verify button in Settings on both Android and iOS. Uses the x-goog-api-key header and checks live key validity \u0026 model access across gemini-3.5-flash-lite, gemini-3.8-flash, and gemini-2.5-flash.\n• AI Lyrics Translation: When your Gemini API key is configured, Gemini automatically translates lyrics (and any individual lines) that don't already have an embedded translation into your selected language, with seamless fallback to free Google Translate endpoints.\n• Expanded Translation Languages (130+): Added all 22 Scheduled Indian languages (Hindi, Bengali, Telugu, Marathi, Tamil, Urdu, Gujarati, Kannada, Odia, Malayalam, Punjabi, Assamese, Maithili, Santali, Kashmiri, Nepali, Sindhi, Konkani, Dogri, Manipuri/Meiteilon, Bodo, Sanskrit), regional Indian languages (Bhojpuri, Mizo, Khasi, Tulu), and 100+ global languages with a searchable picker and All / Indian / World filter on both Android and iOS.\n• Backwards-compatible Settings: Existing iOS \u0026 Android preferences are preserved seamlessly on upgrade.\n\nDownloads \u0026 In-App Updates:\n\n• Android (LyricSync.apk): v1.0.4 (versionCode = 22), package com.lyric.sync - updates automatically over v1.0.0, v1.0.1, v1.0.2, and v1.0.3 via in-app updater.\n\n• SHA-256: 61d5f49fa494a545487ff0e7d00077bae834037f1ca6e6238e8876e3981dfc8d.\n\n• iOS (LyricSync-iOS.ipa): v1.0.4 (build 7), unsigned arm64 IPA for AltStore / SideStore / Sideloadly.",
+          "downloadURL": "https://github.com/Jaswanth0811/LyricSync/releases/download/v1.0.4/LyricSync-iOS.ipa",
+          "size": 888639,
           "minOSVersion": "17.0"
         }
       ],
@@ -16022,6 +16025,35 @@
           "NSLocationAlwaysAndWhenInUseUsageDescription": "GeoPort maintains a lightweight background session so simulated GPS stays active while you switch apps or lock your screen.",
           "NSLocationWhenInUseUsageDescription": "GeoPort displays your real position and keeps location simulation responsive."
         }
+      }
+    },
+    {
+      "name": "Liyue",
+      "bundleIdentifier": "com.wshuai.liyue",
+      "developerName": "wshuai190",
+      "subtitle": "Liyue 里乐 · Free, open-source music player for Android, iOS, Windows, macOS and Linux: instant search and playback, offline downloads, synced lyrics",
+      "localizedDescription": "Liyue:\n\nOne music player for your phone and your computer. Android · iOS · Windows · macOS · Linux.\n\nLiyue (里乐, lǐ yuè) is a free and open-source music player. Type the name of a song and it plays. Press download and it is yours offline, with the right title, artist, cover and lyrics. There is no account to create, nothing to set up, and no advertising.\n\nDownload:\n\nThe apps are not signed with a paid developer certificate, so each system asks for confirmation once. See Installation.\n\nFind and play:\n\n• Search that understands songs. Results are ranked by relevance. Full episodes, compilations and talk clips move down; live, karaoke and cover versions are labelled.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.wshuai.liyue.png",
+      "tintColor": "#28c660",
+      "category": "entertainment",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/wshuai190/liyue@main/docs/screenshots/en/android-library.png",
+        "https://cdn.jsdelivr.net/gh/wshuai190/liyue@main/docs/screenshots/en/android-player.png",
+        "https://cdn.jsdelivr.net/gh/wshuai190/liyue@main/docs/screenshots/en/android-lyrics.png"
+      ],
+      "versions": [
+        {
+          "version": "1.2.0",
+          "date": "2027-01-02T04:18:02Z",
+          "localizedDescription": "Faster.\n\n• A song is heard in about a second. Before, it was fetched whole first, which took 5 to 16 seconds.\n• On a slow connection a song starts after a few seconds and plays while the rest is on its way.\n\nBetter.\n\n• While YouTube refuses your network, the same song is looked up and played from another source.\n\n• The radio leaves out charts and whole albums.\n\nBeta: the app is tested in a simulator, and not yet on a real iPhone. Sign and install the IPA with your own Apple ID, see Installation.",
+          "downloadURL": "https://github.com/wshuai190/liyue/releases/download/ios-v1.2.0/Liyue-iOS-1.2.0-unsigned.ipa",
+          "size": 1342213,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
       }
     }
   ]
