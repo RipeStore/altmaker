@@ -9,9 +9,9 @@
   "patreonURL": "https://ripestore.github.io/",
   "tintColor": "#6156e2",
   "featuredApps": [
-    "com.lyricflow.app",
-    "com.snowremote.app",
-    "io.linuxserver.sealskinisolation"
+    "com.example.HetLeen",
+    "dev.teamsheep.app",
+    "com.lazurass.gimme"
   ],
   "apps": [
     {
@@ -8114,11 +8114,11 @@
       ],
       "versions": [
         {
-          "version": "1.18.4",
-          "date": "2026-12-24T08:16:06Z",
-          "localizedDescription": "• 4K without the hunt. Phones that decode AV1 in hardware now offer 1440p and 4K on their own, on iPhone and Android. Settings → Videos → 1440p and 4K turns it off, or on for other phones.\n\n• Fixed: the cat on the progress bar stood still for most songs. It dances to every song again, with calmer dances for calm songs.\n• 23 new characters on the progress bar: more cats, a capybara that laughs, relaxes and, for clearly sad songs, cries, a corgi, a fox, a goose, a panda, a UFO, a boombox and more. Each song brings another one that fits its mood, Home shows the same one, and a sleeping cat takes over when you pause. The cat choice in Settings is gone; Mochi stays everywhere else.\n\n• Fixed: Top songs in your stats could draw songs over each other and leave gaps.\n• Fixed: chapter pictures were cut off and sat under the chapter names.\n• For you skips pages where you've watched everything, instead of looking empty.\n\nWhich file do I need?:\n\nYou need one file: the one for your device. The version is in the release title. Full steps: https://github.com/thenetaji/pawse-music#install",
-          "downloadURL": "https://github.com/thenetaji/pawse-music/releases/download/v1.18.4/Pawse.ipa",
-          "size": 26944587,
+          "version": "1.19.0",
+          "date": "2027-01-02T08:52:09Z",
+          "localizedDescription": "• A real crossfade on iPhone. The song that is ending keeps playing on its own player while the next one starts, so both are heard together, with the equaliser on too. Over AirPlay and CarPlay it still fades out and then in.\n• Closing Pawse fades the music out on iPhone instead of cutting it off.\n• Try again works after a bot check, and when you switch between Wi‑Fi and mobile data a video that failed starts again by itself.\n• Play videos with your account. When YouTube checks for bots, the video offers Use my account. Settings, Experimental can do it after every bot check, or always; it is off unless you turn it on.\n• A video that won't play can be closed in full screen, with buttons to leave full screen or close it. Next is gone from the bot check, where the next video failed too.\n• Tidier buttons for Subscriptions, For you, Subscribe and the row under a video.\n• Videos and YouTube settings are in groups: Home, Distractions, Watching, Music videos, Titles and likes, YouTube AI and Suggestions.\n\nWhich file do I need?:\n\nYou need one file: the one for your device. The version is in the release title. Full steps: https://github.com/thenetaji/pawse-music#install",
+          "downloadURL": "https://github.com/thenetaji/pawse-music/releases/download/v1.19.0/Pawse.ipa",
+          "size": 27018805,
           "minOSVersion": "16.4"
         }
       ],
@@ -12799,13 +12799,23 @@
           "version": "4.8",
           "date": "2026-10-22T05:58:14Z",
           "localizedDescription": "Ranger's Choice chapter 12 is here! Continue the hunt in the newest volume, plus smoother performance on older iPads and fixes.",
-          "downloadURL": "https://github.com/RipeStore/delightgames/releases/download/4.8/com.your-company.DelightGames_4.8.ipa",
-          "size": 184479371,
-          "minOSVersion": "18.0"
+          "downloadURL": "https://github.com/RipeStore/delightgames/releases/download/4.8/Delight_Games_Premium_Library_4.8.ipa",
+          "size": 222938264,
+          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
-        "entitlements": [],
+        "entitlements": [
+          "application-identifier",
+          "aps-environment",
+          "com.apple.developer.icloud-container-environment",
+          "com.apple.developer.icloud-container-identifiers",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.team-identifier",
+          "com.apple.developer.ubiquity-container-identifiers",
+          "com.apple.developer.ubiquity-kvstore-identifier",
+          "com.apple.security.application-groups"
+        ],
         "privacy": {
           "NSUserTrackingUsageDescription": "Tapping Allow will help us to serve relevant ads that are tailored to you."
         }
@@ -14104,11 +14114,11 @@
       ],
       "versions": [
         {
-          "version": "082.7",
-          "date": "2027-01-01T10:04:07Z",
-          "localizedDescription": "Plozz 2027.1.1 (82.7) - 2027-01-01 Apple version 2026.12.27, build 82.7.\n\nWhat to Test:\n\nPlozz 2027.1.1 (82.7).\n\nNew.\n\n• Choose how Dolby Vision Profile 7 plays, or try optional HDR10+ to Dolby Vision conversion.\n• Local trailers can keep playing as you open a title's details.\n• Refresh server metadata and artwork without rebuilding your library.\n\nUpdated.\n\n• Home uses far less CPU and battery while idling after rows finish loading.\n• Network shares scan much faster when nothing has changed.\n• Live TV imports and searches large channel lists faster without stalling the screen.\n• Title detail pages open with coordinated artwork and layout matching iPhone and Apple TV.\n• Media server sessions now identify your Mac.\n\nFixed.\n\n• Hidden Home loading placeholders no longer keep animating in the background after rows load.\n• Shared Plex servers no longer block Watchlist access, and unavailable multi-version copies are skipped cleanly.\n• Shows with regular episode watch history no longer keep an unwatched corner badge.\n• Animated subtitles restore repeated signs after seeks and stay crisp on static lines.",
-          "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/082.7/Plozz-ios-unsigned.ipa",
-          "size": 89185126,
+          "version": "082.8",
+          "date": "2027-01-02T07:52:36Z",
+          "localizedDescription": "Plozz 2027.1.2 (82.8) - 2027-01-02 Apple version 2026.12.23, build 82.8.\n\nWhat to Test:\n\n## tvOS.\n\nPlozz 2027.1.2 (82.8).\n\nNew.\n\n• Control video playback in Plozz from Jellyfin, Emby, Plex or Silo.\n\nUpdated.\n\n• Continue Watching and Upcoming show results sooner while large Trakt histories load.\n• Upcoming keeps showing your previous results while it refreshes.\n• Network shares scan faster and Home loads sooner when you reopen a large library.\n• Live TV starts more smoothly on channels that support rewind.\n• Animated subtitles follow the picture more closely and stay clear of Up Next.\n\nFixed.\n\n• Up Next takes priority at the credits without Skip Credits flashing first or appearing alongside it.\n• Videos converted by your server are less likely to freeze after seeking or resuming.\n• Volume Boost stays on after seeking in HLS video.\n• Xtream channels sort by their channel numbers instead of alphabetically.\n• On Apple TV, focus starts on Home instead of jumping to the sidebar.\n\n## iOS/iPadOS.\n\nPlozz 2027.1.2 (82.8).\n\nNew.\n\n• Control video playback in Plozz from Jellyfin, Emby, Plex or Silo.\n\nUpdated.\n\n• Continue Watching and Upcoming show results sooner while large Trakt histories load.\n• Upcoming keeps showing your previous results while it refreshes.\n• Network shares scan faster and Home loads sooner when you reopen a large library.\n• Live TV starts more smoothly on channels that support rewind.\n• Animated subtitles follow the picture more closely and stay clear of Up Next.\n\nFixed.\n\n• Up Next takes priority at the credits without Skip Credits flashing first or appearing alongside it.\n• Videos converted by your server are less likely to freeze after seeking or resuming.\n• Volume Boost stays on after seeking in HLS video.\n• Xtream channels sort by their channel numbers instead of alphabetically.\n• On iPhone and iPad, playback controls stay visible while you choose an AirPlay device.\n\n## macOS.\n\nPlozz 2027.1.2 (82.8) - 2027-01-02 Apple version 2026.12.27, build 82.8.\n\nWhat to Test:\n\nPlozz 2027.1.2 (82.8).\n\nNew.\n\n• Control video playback in Plozz from Jellyfin, Emby, Plex or Silo.\n\nUpdated.\n\n• Continue Watching and Upcoming show results sooner while large Trakt histories load.\n• Upcoming keeps showing your previous results while it refreshes.\n\nFixed.\n\n• Up Next takes priority at the credits without Skip Credits flashing first or appearing alongside it.\n• Subtitles stay clear of Up Next.",
+          "downloadURL": "https://github.com/brandomoore/Plozz/releases/download/release/082.8/Plozz-ios-unsigned.ipa",
+          "size": 89633162,
           "minOSVersion": "18.0"
         }
       ],
@@ -14421,11 +14431,11 @@
       ],
       "versions": [
         {
-          "version": "1.1.408",
-          "date": "2027-01-01T11:34:39Z",
-          "localizedDescription": "Built from main at 810af9d7221e702a0c9e204d4656b1fb094449cb. Replaced on every push.\n\n• Timetracker.dmg (Mac): signed and notarized, with iCloud sync. Drag the app to Applications.\n• Timetracker.ipa (iPhone, iPad): not signed and without iCloud sync. Sign it with your own Apple account to install it, for example with AltStore or Sideloadly.",
+          "version": "1.1.409",
+          "date": "2027-01-02T08:56:39Z",
+          "localizedDescription": "Built from main at 5106ffbdbc6e30802b5425a19215766ec7e3b640. Replaced on every push.\n\n• Timetracker.dmg (Mac): signed and notarized, with iCloud sync. Drag the app to Applications.\n• Timetracker.ipa (iPhone, iPad): not signed and without iCloud sync. Sign it with your own Apple account to install it, for example with AltStore or Sideloadly.",
           "downloadURL": "https://github.com/mizorewww/timetracker/releases/download/nightly/Timetracker.ipa",
-          "size": 5809490,
+          "size": 5821316,
           "minOSVersion": "26.2"
         }
       ],
@@ -15386,11 +15396,11 @@
       ],
       "versions": [
         {
-          "version": "0.1.209",
-          "date": "2027-01-01T17:26:50Z",
-          "localizedDescription": "• Test the bank file import and the rules page.\n• Watch face widgets, app icon actions, a rules page, bank file types and a check of the SideStore source.\n• Read OFX and QIF files from banks, and let the user set category rules.",
-          "downloadURL": "https://github.com/HKL95/iRich/releases/download/build-209/iRich.ipa",
-          "size": 9889264,
+          "version": "0.1.216",
+          "date": "2027-01-02T09:04:21Z",
+          "localizedDescription": "• README: tapping a card's corner changes its size.",
+          "downloadURL": "https://github.com/HKL95/iRich/releases/download/build-216/iRich.ipa",
+          "size": 9980652,
           "minOSVersion": "26.0"
         }
       ],
@@ -16254,10 +16264,10 @@
       "versions": [
         {
           "version": "0.3.0",
-          "date": "2027-01-01T04:44:28Z",
-          "localizedDescription": "Unsigned test build: install it with SideStore, AltStore or Sideloadly using your own Apple ID (see the README). Keep the app extensions when asked. Nothing has been run on a real iPhone yet, so expect bugs. If you find one, say which version it was in.\n\nVersion: v0.3.0-test59 · build 60 · commit b9f9023 (https://github.com/chadillac3006/Teamsheep/commit/b9f902324cd55ec145a779a6662e79e6fc9e6fd1) · follows PocketTS v1.11.1.\n\nWhat changed:\n\n• New: \"Check for updates now\" asks GitHub at once whether a newer version is out. The button is in the What's new window (Settings, General, About) and under \"Check for updates\" in Settings, General. It says so when you have the newest version, or when GitHub doesn't answer. It works with the check at each opening turned off too, and tells you again about a version you said \"Not now\" to.\n• New: the debug log says what GitHub answered when the app asks for a newer version.\n• Changed: \"Delete this channel?\" is iOS's newer kind of question. On a busy test Mac the older one twice closed before it was answered; why isn't known, and the newer one hasn't done it.\n\nEarlier builds and their changes: CHANGELOG.md.",
-          "downloadURL": "https://github.com/chadillac3006/Teamsheep/releases/download/v0.3.0-test59/Teamsheep.ipa",
-          "size": 8866498,
+          "date": "2027-01-02T09:15:24Z",
+          "localizedDescription": "Unsigned test build: install it with SideStore, AltStore or Sideloadly using your own Apple ID (see the README). Keep the app extensions when asked. Nothing has been run on a real iPhone yet, so expect bugs. If you find one, say which version it was in.\n\nVersion: v0.3.0-test60 · build 61 · commit 22a7bb0 (https://github.com/chadillac3006/Teamsheep/commit/22a7bb0ff6fc1ec4b01791921f22603a1fd5802d) · follows PocketTS v1.11.1.\n\nWhat changed:\n\n• New: choose the channel you connect to. Press and hold a channel and tap \"Join here when connecting\". From then on you come straight into that channel, not into the server's default one. A pin in the list marks it, and the same menu takes it back. The favourite shows it under \"Channel to join\", where you can still type a name.\n• New: it finds the channel again after it was renamed or moved. When it's gone, the app says so and you're in the server's default channel. Before, a favourite's channel that wasn't there was passed over without a word.\n• New: Settings, General, \"Go back to your last channel\" takes you to where you were last on each server. It's off unless you turn it on. A channel you chose comes first.\n• Changed: a favourite's channel, and a link's, is joined at once. Before, you were in the server's default channel for a moment, and the people there saw and heard you come and go.\n\nEarlier builds and their changes: CHANGELOG.md.",
+          "downloadURL": "https://github.com/chadillac3006/Teamsheep/releases/download/v0.3.0-test60/Teamsheep.ipa",
+          "size": 8891044,
           "minOSVersion": "15.0"
         }
       ],
@@ -17709,11 +17719,11 @@
       ],
       "versions": [
         {
-          "version": "17.33.129",
-          "date": "2027-01-02T08:12:43Z",
-          "localizedDescription": "• Fixed the app closing when 360 surround or 360 panorama was turned on. The usage description required for head-orientation data was missing, so the system terminated the app as soon as motion updates started with a capable headphone connected. The description is now included; the motion permission prompt appears on first use. Declining it still allows the surround itself, only head tracking stays off.",
-          "downloadURL": "https://github.com/nununununununununununununu/LyricFlow/releases/download/v17.33.129/LyricFlow.ipa",
-          "size": 19868380,
+          "version": "17.33.138",
+          "date": "2027-01-02T08:35:20Z",
+          "localizedDescription": "• Fixed the tab bar area breaking only on the search tab. Claiming a bottom toolbar search slot competed with the tab bar and the mini player accessory for the same strip, hiding the search bar and letting results run underneath both. The search field now uses the toolbar placement itself, keeping its own glass capsule and round close button while the tab bar and mini player render as on every other tab.",
+          "downloadURL": "https://github.com/nununununununununununununu/LyricFlow/releases/download/v17.33.138/LyricFlow.ipa",
+          "size": 19885610,
           "minOSVersion": "17.0"
         }
       ],
@@ -17739,11 +17749,11 @@
       ],
       "versions": [
         {
-          "version": "1.5",
-          "date": "2027-01-01T13:44:12Z",
-          "localizedDescription": "iPhone · iOS 18 or later · English and Ukrainian.\n\nPark your bike at Het Leen and open Walk → Nearby. Pick the pond, the lookout tower or your bike to see the path on the offline map. When you're ready to ride again, your cycling distance is right where you left it.\n\nWhat changed:\n\n• Nearby shows places in the local guide within 1.6 km. Refresh after moving. Walking times assume 4.5 km/h on mapped paths. Where the map cannot connect two points, you'll see a straight-line distance without an ETA.\n• Back at the bike takes the accuracy of both GPS positions into account. If the signal is weak, check the pin. You decide when to ride again.\n• Undo gives you ten seconds to reverse a skipped stop or an accidental return to cycling.\n• Photo stops take up less room as you ride and expand when you stop.\n• Export GPX and Use as route in Rides can keep your recorded walks and cycling together, or use just the cycling track. Exported recordings contain precise locations and timestamps.\n• The map reuses route layers during mode switches. The app skips hidden map updates and saves walking points incrementally for recovery.\n\nThe simulator checks covered 85 unit tests and 11 interface tests across two runs. Real-world GPS accuracy, battery use and upgrades on a physical iPhone still need testing.\n\nDownload HetLeen-1.5-unsigned.ipa under Assets. If you're updating, export important plans and rides first. Leave the existing app installed and use the same Apple Account and bundle ID settings as before.\n\n• Connect your unlocked iPhone to a Mac or Windows PC by USB. Trust your computer if prompted.\n• In Sideloadly, select your iPhone, drag in the IPA and sign it with your Apple Account. Click Start and wait for installation to finish.\n• If iOS requests Developer Mode, open Settings → Privacy \u0026 Security → Developer Mode, restart and confirm. If asked to trust a developer, verify your own profile under Settings → General → VPN \u0026 Device Management first.\n\nTo verify the download on a Mac, save the IPA and its companion checksum together and run shasum -a 256 -c HetLeen-1.5-unsigned.ipa.sha256 in that folder.",
-          "downloadURL": "https://github.com/MakotoUwu/HetLeen/releases/download/v1.5/HetLeen-1.5-unsigned.ipa",
-          "size": 40228593,
+          "version": "1.6",
+          "date": "2027-01-02T09:28:31Z",
+          "localizedDescription": "iPhone · iOS 18 or later · English and Ukrainian.\n\nStart when you are ready. Ride, park the bikes, take a walk and come back to the same recording. When you save, a map replays the journey and a journal lets you add photos to the places you visited.\n\nWhat changed:\n\n• Atlas keeps red cycle highway markings visible through a translucent route. Try it in flat or perspective view, or choose Blueprint or Contrast in Map \u0026 layers.\n• Live arrivals start from the moment you tap Start ride. Estimates for each upcoming stop learn from your recent cycling speed and moving average. Planned breaks count once. A longer walk moves later estimates back.\n• Continuous sessions keep running when you stop. Move again and your cycling distance and moving time resume. Only the Finish ride control ends the session.\n• Ride recap separates elapsed time, cycling, recorded walking and detected stops. Tap a pin or a journal entry to revisit that point. Reopen a recap in Rides.\n• Photo journal stores reduced-size copies of photos you select on your phone, up to 24 photos or 16 MB per ride. Removing a copy leaves the original in Photos. Journal images stay out of exported GPX files and share cards.\n• Recording preserves delayed GPS batches from the active leg and ignores cached locations from before a start or resume.\n\nA counted stop needs at least 90 seconds of stationary GPS evidence in cycling mode. Gaps, manual pauses and Low power can reduce the count. Use Walk when you leave your bike. Earlier recordings keep their statistics without a retroactive stop count.\n\nDownload HetLeen-1.6-unsigned.ipa from Assets. Export important trips and rides first. Leave the existing app installed, then sign with the same Apple Account and bundle identifier settings in Sideloadly. Select your connected iPhone, drag in the IPA and press Start. Check your saved routes and history after updating.\n\nThe app and upgrade path have been tested in the iOS simulator. Real GPS and an in-place update on a physical iPhone still need field verification. To check your download on macOS, save the matching checksum and run shasum -a 256 -c HetLeen-1.6-unsigned.ipa.sha256 in the same folder.",
+          "downloadURL": "https://github.com/MakotoUwu/HetLeen/releases/download/v1.6/HetLeen-1.6-unsigned.ipa",
+          "size": 40529349,
           "minOSVersion": "18.0"
         }
       ],
@@ -17833,10 +17843,10 @@
       "versions": [
         {
           "version": "2.0.0",
-          "date": "2027-01-02T04:36:38Z",
-          "localizedDescription": "Preview of pull request #2, not merged yet. Build 117 (Profile → Settings → Data status → App version shows 117). IPA from eeecdfc5e8a045e8f6dd8370d6765498f90026dc, ad-hoc signed: sign it with your Apple ID (e.g. Sideloadly) to install. Requires iOS 17+. When this was published: SIMULATOR TESTS NOT FINISHED for these files: checks, lists, binders, artwork, photos, walk didn't, or not yet. This build can ask for: market prices, card pictures and set logos. Not tested on a real iPhone. Contains no card images or catalog; install a locally built asset pack (see README). It installs over the current app, so make a backup first (Profile → Settings → Backup).",
-          "downloadURL": "https://github.com/SensiZukini/PocketArchiveApp/releases/download/pocket-archive-preview-117/PocketArchive-unsigned.ipa",
-          "size": 11312143,
+          "date": "2027-01-02T08:50:50Z",
+          "localizedDescription": "Preview of pull request #2, not merged yet. Build 119 (Profile → Settings → Data status → App version shows 119). IPA from ad5cf3dc9d0698aa8f10386dbd3d0b76ad7dc3b4, ad-hoc signed: sign it with your Apple ID (e.g. Sideloadly) to install. Requires iOS 17+. When this was published: SIMULATOR TESTS NOT FINISHED for these files: checks, lists, binders, artwork, photos, walk didn't, or not yet. This build can ask for: market prices, card pictures and set logos. Not tested on a real iPhone. Contains no card images or catalog; install a locally built asset pack (see README). It installs over the current app, so make a backup first (Profile → Settings → Backup).",
+          "downloadURL": "https://github.com/SensiZukini/PocketArchiveApp/releases/download/pocket-archive-preview-119/PocketArchive-unsigned.ipa",
+          "size": 11319849,
           "minOSVersion": "17.0"
         }
       ],
@@ -18468,10 +18478,10 @@
       "versions": [
         {
           "version": "3.7",
-          "date": "2027-01-01T17:43:55Z",
-          "localizedDescription": "• Power Tools.",
-          "downloadURL": "https://github.com/Lazurass/Gimme-iOS/releases/download/beta-121/Gimme-unsigned.ipa",
-          "size": 3336884,
+          "date": "2027-01-02T09:13:16Z",
+          "localizedDescription": "v3.6  -  What's new:\n\nAd blocking (new).\n\n• Real filter lists - EasyList + EasyPrivacy + uBlock Origin (~60,000 rules) compiled into native WebKit content blockers. Ads and trackers are stopped before they load, on every tab.\n• YouTube ad skipping - in-stream ads are muted, fast-forwarded and skipped automatically; ad segments are also pruned from the player response so many ads never appear at all.\n• Per-site control - tap the shield in the address bar to see how many requests were blocked on the page and toggle blocking for that site. Manage your allowlist in Settings.\n• Automatic filter updates - lists refresh in the background; you can also force an update anytime from Settings.\n\nBrowser.\n\n• Find in Page - search text on any page with match count and next/previous.\n• Desktop mode - request the real desktop version of a site, per tab.\n• Reader mode - clean article view with adjustable text size.\n• Link preview - long-press a link to peek at it without leaving the page.\n• Session restore - tabs, back/forward history and scroll positions now survive app relaunches.\n\nDownloads.\n\n• Video grabber - a floating button appears on pages with video; streamed (HLS) videos are stitched and remuxed on-device into a playable MP4.\n\nPlayer.\n\n• Subtitle \u0026 audio track picker - choose embedded tracks in MKV/MP4 files.\n• Playback speed 0.5×-2×, and double-tap left/right for ±10 seconds with an on-screen indicator.\n• Picture-in-Picture and background audio.\n• Resume watching - playback picks up where you left off.\n\nFixes \u0026 polish.\n\n• Fixed crashes and freezes when opening certain pages and videos.\n• Faster page loads and lower memory use.\n• Lots of small UI polish throughout.",
+          "downloadURL": "https://github.com/Lazurass/Gimme-iOS/releases/download/beta-122/Gimme-unsigned.ipa",
+          "size": 3347592,
           "minOSVersion": "17.0"
         }
       ],
@@ -18603,6 +18613,77 @@
         ],
         "privacy": {
           "NSCameraUsageDescription": "Camera input lets you ride with your body, as with Kinect."
+        }
+      }
+    },
+    {
+      "name": "Ice Cubes",
+      "bundleIdentifier": "com.thomasricouard.IceCubesApp",
+      "developerName": "RipeStore",
+      "subtitle": "Speedy, customizable \u0026 cold",
+      "localizedDescription": "Ice Cubes is a fast, reliable, and beautiful Mastodon client. You can connect to any Mastodon instance and use the various features this app offers.\n\n• Browse your home, federated, and local timeline.\n• Push notifications.\n• Timeline sync.\n• Favorite, bookmark, boost, share, and even quote any toot!\n• Great iPad support with a column dedicated to notifications.\n• You've read it right, this app offers a quote toot feature, Ice Cubes will also embed any other toot link so the content is easily readable.\n• Organize your timeline with lists, add and remove users from lists, and create new lists!\n• Filter your timeline by your lists, followed tags, and more.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.thomasricouard.IceCubesApp.png",
+      "tintColor": "#cd70f6",
+      "category": "social",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/RipeStore/icecube@main/screenshots/screenshot_01.webp",
+        "https://cdn.jsdelivr.net/gh/RipeStore/icecube@main/screenshots/screenshot_02.webp",
+        "https://cdn.jsdelivr.net/gh/RipeStore/icecube@main/screenshots/screenshot_03.webp",
+        "https://cdn.jsdelivr.net/gh/RipeStore/icecube@main/screenshots/screenshot_04.webp",
+        "https://cdn.jsdelivr.net/gh/RipeStore/icecube@main/screenshots/screenshot_05.webp"
+      ],
+      "versions": [
+        {
+          "version": "2.1.6",
+          "date": "2027-01-02T09:06:21Z",
+          "localizedDescription": "• Added notifications for being added to a collection and for collection updates, on supported servers.\n• Fixed custom server emojis appearing as text codes in profile headers and account settings.\n• Fixed blocked and muted account lists repeating entries instead of loading the next page.\n• Fixed unnecessary background activity continuing after posting.\n• Corrected missing text in Polish and Catalan translations.",
+          "downloadURL": "https://github.com/RipeStore/icecube/releases/download/v2.1.6/Ice_Cubes_2.1.6.ipa",
+          "size": 108738335,
+          "minOSVersion": "18.5"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Upload photos \u0026 videos to attach to your Mastodon posts.",
+          "NSPhotoLibraryAddUsageDescription": "Ice Cubes would like to save the selected photo in your photo library.",
+          "NSPhotoLibraryUsageDescription": "Upload photos \u0026 videos to Mastodon"
+        }
+      }
+    },
+    {
+      "name": "Indigo",
+      "bundleIdentifier": "com.adobelabs.bonsai",
+      "developerName": "RipeStore",
+      "subtitle": "A new camera from Adobe Labs",
+      "localizedDescription": "Welcome to Project Indigo, a new camera experience from Adobe Labs. With a custom computational photography pipeline, a natural image look, and full set of manual camera controls, it offers something for professional and casual photographers alike. Also with new controls for computational cameras and a glimpse into the future of AI image processing on our Tech Previews page.\n\nAvailable for iPhone 12 and 13 Pro/Pro Max, and all 14-series or newer iPhones, with initial support for iPads.\n\nFor best experience we recommend using iPhone 15 Pro or newer.\n\nA COMPUTATIONAL PHOTOGRAPHY CAMERA.\n\nInstead of capturing a single photo, for every photo Indigo captures a burst of photos and combines them together to produce a high-quality photo with lower noise and higher dynamic range.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.adobelabs.bonsai.png",
+      "tintColor": "#428ce6",
+      "category": "photo-video",
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/RipeStore/indigo@main/screenshots/screenshot_01.webp",
+        "https://cdn.jsdelivr.net/gh/RipeStore/indigo@main/screenshots/screenshot_02.webp",
+        "https://cdn.jsdelivr.net/gh/RipeStore/indigo@main/screenshots/screenshot_03.webp",
+        "https://cdn.jsdelivr.net/gh/RipeStore/indigo@main/screenshots/screenshot_04.webp",
+        "https://cdn.jsdelivr.net/gh/RipeStore/indigo@main/screenshots/screenshot_05.webp"
+      ],
+      "versions": [
+        {
+          "version": "1.2.2",
+          "date": "2027-01-02T09:11:55Z",
+          "localizedDescription": "iPhone Duo support still needs more baking time - we are working hard on making it happen. We are also working on bringing back AI Playground with some exciting updates. Stay tuned!\n\nNew features:\n\n• Aspect ratio support is finally in Indigo. Select between 4:3 (full sensor), 1:1, 3:2, and 16:9. Optionally, turn on the toggle in the ancillary tools to show the aspect ratio handle: this allows you to quickly drag the viewfinder to the desired aspect ratio. Note that the DNG data is not cropped: we use a DNG crop tag, but the full sensor data is preserved and you can \"uncrop\" the image in Lightroom.\n• Aperture control support (iPhone 18-series only): added a slider in Pro controls to control the 1x lens aperture. Also, the aperture automatically adjusts for close-up shots to maximize image quality (for sufficiently bright scenes).\n\nOther improvements:\n\n• Double-tapping on an image in the filmstrip now zooms in on the double-tapped area.\n• Improved filmstrip photo layout for different photo aspect ratios.\n\n• 'What's New' experience is now full-screen with the version selector for finding information more easily.\n\nBug fixes:\n\n• Indigo now automatically recovers from certain camera session errors.",
+          "downloadURL": "https://github.com/RipeStore/indigo/releases/download/v1.2.2/Project_Indigo_1.2.2.ipa",
+          "size": 225748782,
+          "minOSVersion": "18.5"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Uses the camera to take photos.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Uses location to geotag photos.",
+          "NSLocationWhenInUseUsageDescription": "Uses location to geotag photos.",
+          "NSPhotoLibraryUsageDescription": "Saves captured photos to your photo library."
         }
       }
     }
